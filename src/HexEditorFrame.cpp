@@ -475,8 +475,7 @@ HexEditor* HexEditorFrame::OpenFile(wxFileName filename, bool openAtRight) {
 	if( !filename.GetName().StartsWith(wxT("-buf")) &&
 	      !filename.GetName().StartsWith(wxT("-pid")) )
 		if( filename.IsRelative() ) //Make Relative path to Absolute
-			filename.Normalize();
-
+			filename.Normalize(wxPATH_NORM_DOTS | wxPATH_NORM_TILDE | wxPATH_NORM_ABSOLUTE | wxPATH_NORM_LONG | wxPATH_NORM_SHORTCUT);
 	if(x->FileOpen( filename )) {
 		MyNotebook->AddPage( x, x->GetFileName().GetFullName(), true );
 		x->Show();
