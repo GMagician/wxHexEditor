@@ -45,7 +45,6 @@ if (WIN32)
 	)
 endif()
 
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/bin)
 add_executable(wxHexEditor ${hex_editor_ctrl_sources})
 target_include_directories(wxHexEditor PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(
