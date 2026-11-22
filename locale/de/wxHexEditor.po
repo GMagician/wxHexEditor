@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Frank Dietrich <dietrich.frank@gmail.com>, 2017
 # Guntram Blohm <gbl@bso2001.com>, 2013
@@ -106,7 +106,7 @@ msgstr "Fehlende Datei-Lesezugriffsrechte"
 
 #: src/FAL.cpp:221
 msgid ""
-"Please change file permissons or run this program with Windows UAC "
+"Please change file permissions or run this program with Windows UAC "
 "privileges."
 msgstr ""
 
@@ -120,7 +120,7 @@ msgstr "Datei existiert nicht in Dateipfad "
 
 #: src/FAL.cpp:259
 msgid ""
-"Please change file permissons or run this program with root privileges."
+"Please change file permissions or run this program with root privileges."
 msgstr ""
 
 #: src/FAL.cpp:260
@@ -145,7 +145,7 @@ msgid "For using this function, please install \"gnomesu\" or \"gksu\" tools fir
 msgstr ""
 
 #: src/FAL.cpp:321
-msgid "Please change file permissons or run this program with root privileges"
+msgid "Please change file permissions or run this program with root privileges"
 msgstr "Bitte ändern Sie die Dateirechte oder starten Sie das Programm mit entsprechenden Zugriffsrechten"
 
 #: src/FAL.cpp:337 src/HexEditor.cpp:245 src/HexEditorFrame.cpp:546
@@ -167,7 +167,7 @@ msgid "Access Invalid"
 msgstr "Zugriff ungültig"
 
 #: src/FAL.cpp:467 src/FAL.cpp:477 src/FAL.cpp:487
-msgid "Not Enought RAM"
+msgid "Not Enough RAM"
 msgstr "Nicht genügend RAM"
 
 #: src/FAL.cpp:578
@@ -590,13 +590,13 @@ msgstr "Datei ist nicht geändert. Nichts zu speichern.\n"
 #: src/HexEditor.cpp:393
 #, c-format
 msgid ""
-"There are not enough free disk space.\n"
+"There is not enough free disk space.\n"
 "Required: %s\n"
 "Available: %s"
 msgstr ""
 
 #: src/HexEditor.cpp:395
-msgid "Not Enought Space"
+msgid "Not Enough Space"
 msgstr ""
 
 #: src/HexEditor.cpp:404

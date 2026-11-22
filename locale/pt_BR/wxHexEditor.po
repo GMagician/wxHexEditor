@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # andreacc <a.ricardoaccioly@gmail.com>, 2014
 # Ezequiel Santos <ezequiel.ezb@gmail.com>, 2017
@@ -105,7 +105,7 @@ msgstr "Arquivo não pode ser lido pelas permissões."
 
 #: src/FAL.cpp:221
 msgid ""
-"Please change file permissons or run this program with Windows UAC "
+"Please change file permissions or run this program with Windows UAC "
 "privileges."
 msgstr "Por favor modifique as permissões dos arquivos ou execute este programa como Administrador."
 
@@ -119,7 +119,7 @@ msgstr "Arquivo não existe no caminho:"
 
 #: src/FAL.cpp:259
 msgid ""
-"Please change file permissons or run this program with root privileges."
+"Please change file permissions or run this program with root privileges."
 msgstr "Favor altere permissões do arquivo ou execute-o com privilégios de administrador."
 
 #: src/FAL.cpp:260
@@ -144,7 +144,7 @@ msgid "For using this function, please install \"gnomesu\" or \"gksu\" tools fir
 msgstr "Para acessar essa função, primeiramente instale a ferramenta \"gnomesu\" ou \"gksu\"."
 
 #: src/FAL.cpp:321
-msgid "Please change file permissons or run this program with root privileges"
+msgid "Please change file permissions or run this program with root privileges"
 msgstr "Mude as permissões do arquivo ou execute o programa com privilégios de administrador"
 
 #: src/FAL.cpp:337 src/HexEditor.cpp:245 src/HexEditorFrame.cpp:546
@@ -166,7 +166,7 @@ msgid "Access Invalid"
 msgstr "Acesso inválido"
 
 #: src/FAL.cpp:467 src/FAL.cpp:477 src/FAL.cpp:487
-msgid "Not Enought RAM"
+msgid "Not Enough RAM"
 msgstr "Não há RAM suficiente"
 
 #: src/FAL.cpp:578
@@ -589,13 +589,13 @@ msgstr "Arquivo não foi modificado. Nada para ser salvo.\n"
 #: src/HexEditor.cpp:393
 #, c-format
 msgid ""
-"There are not enough free disk space.\n"
+"There is not enough free disk space.\n"
 "Required: %s\n"
 "Available: %s"
 msgstr "Não há espaço suficiente no disco. Necessário %s Disponível %s"
 
 #: src/HexEditor.cpp:395
-msgid "Not Enought Space"
+msgid "Not Enough Space"
 msgstr "Espaço Insuficiente"
 
 #: src/HexEditor.cpp:404

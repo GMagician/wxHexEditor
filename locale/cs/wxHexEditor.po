@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Lukas <bibo@wordy-rappinghood.net>, 2013
 # Guntram Blohm <gbl@bso2001.com>, 2013
@@ -107,7 +107,7 @@ msgstr "Chybí přístupová práva pro čtení souboru."
 
 #: src/FAL.cpp:221
 msgid ""
-"Please change file permissons or run this program with Windows UAC "
+"Please change file permissions or run this program with Windows UAC "
 "privileges."
 msgstr ""
 
@@ -121,7 +121,7 @@ msgstr "Soubor neexistuje v souborové cestě:"
 
 #: src/FAL.cpp:259
 msgid ""
-"Please change file permissons or run this program with root privileges."
+"Please change file permissions or run this program with root privileges."
 msgstr "Změňte, prosím, práva k souboru, nebo tento program spusťte s odpovídajícími přístupovými právy."
 
 #: src/FAL.cpp:260
@@ -146,7 +146,7 @@ msgid "For using this function, please install \"gnomesu\" or \"gksu\" tools fir
 msgstr ""
 
 #: src/FAL.cpp:321
-msgid "Please change file permissons or run this program with root privileges"
+msgid "Please change file permissions or run this program with root privileges"
 msgstr "Změňte, prosím, práva k souboru, nebo tento program spusťte s odpovídajícími přístupovými právy"
 
 #: src/FAL.cpp:337 src/HexEditor.cpp:245 src/HexEditorFrame.cpp:546
@@ -168,7 +168,7 @@ msgid "Access Invalid"
 msgstr "Přístup neplatný"
 
 #: src/FAL.cpp:467 src/FAL.cpp:477 src/FAL.cpp:487
-msgid "Not Enought RAM"
+msgid "Not Enough RAM"
 msgstr "Není dostatek RAM"
 
 #: src/FAL.cpp:578
@@ -591,13 +591,13 @@ msgstr "Soubor nebyl změněn. Nic k uložení.\n"
 #: src/HexEditor.cpp:393
 #, c-format
 msgid ""
-"There are not enough free disk space.\n"
+"There is not enough free disk space.\n"
 "Required: %s\n"
 "Available: %s"
 msgstr ""
 
 #: src/HexEditor.cpp:395
-msgid "Not Enought Space"
+msgid "Not Enough Space"
 msgstr ""
 
 #: src/HexEditor.cpp:404

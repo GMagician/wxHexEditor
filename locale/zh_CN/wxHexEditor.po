@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # chaol <1403941265@qq.com>, 2017
 # chaol <1403941265@qq.com>, 2017
@@ -107,7 +107,7 @@ msgstr "文件不是可读的权限。"
 
 #: src/FAL.cpp:221
 msgid ""
-"Please change file permissons or run this program with Windows UAC "
+"Please change file permissions or run this program with Windows UAC "
 "privileges."
 msgstr "请修改本软件的文件执行权限或者以Windows管理员身份运行此程序。"
 
@@ -121,7 +121,7 @@ msgstr "文件不存在于这个路径中："
 
 #: src/FAL.cpp:259
 msgid ""
-"Please change file permissons or run this program with root privileges."
+"Please change file permissions or run this program with root privileges."
 msgstr "请更改文件权限或以root权限运行该程序。"
 
 #: src/FAL.cpp:260
@@ -146,7 +146,7 @@ msgid "For using this function, please install \"gnomesu\" or \"gksu\" tools fir
 msgstr "要使用此功能，请先安装\"gnomesu\"或者\"gksu\""
 
 #: src/FAL.cpp:321
-msgid "Please change file permissons or run this program with root privileges"
+msgid "Please change file permissions or run this program with root privileges"
 msgstr "请更改文件权限或以root权限运行该程序"
 
 #: src/FAL.cpp:337 src/HexEditor.cpp:245 src/HexEditorFrame.cpp:546
@@ -168,7 +168,7 @@ msgid "Access Invalid"
 msgstr "访问无效"
 
 #: src/FAL.cpp:467 src/FAL.cpp:477 src/FAL.cpp:487
-msgid "Not Enought RAM"
+msgid "Not Enough RAM"
 msgstr "无足够的内存"
 
 #: src/FAL.cpp:578
@@ -591,13 +591,13 @@ msgstr "文件未发生变化。不需要保存。\n"
 #: src/HexEditor.cpp:393
 #, c-format
 msgid ""
-"There are not enough free disk space.\n"
+"There is not enough free disk space.\n"
 "Required: %s\n"
 "Available: %s"
 msgstr "磁盘空间不足。\n需要:%s\n可用:%s"
 
 #: src/HexEditor.cpp:395
-msgid "Not Enought Space"
+msgid "Not Enough Space"
 msgstr "空间不足。"
 
 #: src/HexEditor.cpp:404
