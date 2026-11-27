@@ -3,4 +3,5 @@ build
 bin
 
 # Visual Studio Code
-.vscode
+.vscode/*
+!.vscode/extensions.json
