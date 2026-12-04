@@ -2897,7 +2897,7 @@ void XORViewDialog::EventHandler(wxCommandEvent &event) {
             XORKey->AppendData(XORtext->GetValue().ToAscii(), XORtext->GetValue().Len());
             EndModal(wxID_OK);
         }
-    } else if (event.GetId() == XORtext->GetId())
+    } else if (radioASCII->GetValue() && event.GetId() == XORtext->GetId())
         XORtext->SetFocus();
     event.Skip();
 }
