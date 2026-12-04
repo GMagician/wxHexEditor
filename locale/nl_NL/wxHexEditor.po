@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: wxHexEditor\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 18:43+0100\n"
+"POT-Creation-Date: 2026-12-04 21:23+0100\n"
 "PO-Revision-Date: 2017-12-21 03:04+0000\n"
 "Last-Translator: Erdem U. Altinyurt <spamjunkeater@gmail.com>\n"
 "Language-Team: Dutch (Netherlands) (http://www.transifex.com/eua/wxhexeditor/"
@@ -918,57 +918,28 @@ msgid "wxHexEditor is a hex editor for HUGE files and devices."
 msgstr "wxHexEditor is een hex editor voor GROTE bestanden en apparaten."
 
 #: src/HexEditorFrame.cpp:125
-msgid "Copyright (C) 2006-2012  Erdem U. Altinyurt"
-msgstr ""
-
-#: src/HexEditorFrame.cpp:127
-msgid "This program is free software; you can redistribute it and/or"
-msgstr ""
-
-#: src/HexEditorFrame.cpp:128
-msgid "modify it under the terms of the GNU General Public License"
-msgstr ""
-
-#: src/HexEditorFrame.cpp:129
-msgid "as published by the Free Software Foundation version 2 of the License."
-msgstr ""
-
-#: src/HexEditorFrame.cpp:130
-msgid "This program is distributed in the hope that it will be useful,"
-msgstr ""
-
-#: src/HexEditorFrame.cpp:131
-msgid "but WITHOUT ANY WARRANTY; without even the implied warranty of"
-msgstr ""
-
-#: src/HexEditorFrame.cpp:132
-msgid "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the"
-msgstr ""
-
-#: src/HexEditorFrame.cpp:133
-msgid "GNU General Public License for more details."
-msgstr ""
-
-#: src/HexEditorFrame.cpp:135
-msgid "You should have received a copy of the GNU General Public License"
-msgstr ""
-
-#: src/HexEditorFrame.cpp:136
-msgid "along with this program; if not, write to the Free Software"
-msgstr ""
-
-#: src/HexEditorFrame.cpp:137
 msgid ""
+"Copyright (C) 2006-2012 Erdem U. Altinyurt\n"
+"\n"
+"This program is free software; you can redistribute it and/or\n"
+"modify it under the terms of the GNU General Public License\n"
+"as published by the Free Software Foundation version 2 of the License.\n"
+"This program is distributed in the hope that it will be useful,\n"
+"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+"GNU General Public License for more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License\n"
+"along with this program; if not, write to the Free Software\n"
 "Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, "
-"USA."
-msgstr ""
-
-#: src/HexEditorFrame.cpp:140
-msgid "mhash used under LGPL licence, Nikos Mavroyanopoulos (c) 1998-2008"
-msgstr ""
-
-#: src/HexEditorFrame.cpp:141
-msgid "Udis86 used under BSD licence, Vivek Thampi (c) 2002-2008"
+"USA.\n"
+"\n"
+"\n"
+"mhash used under LGPL licence, Nikos Mavroyanopoulos (c) 1998-2008\n"
+"Udis86 used under BSD licence, Vivek Thampi (c) 2002-2008\n"
+"\n"
+"home:  wxhexeditor.org  -  diskeditor.net\n"
+"email: spamjunkeater@gmail.com\n"
 msgstr ""
 
 #: src/HexEditorFrame.cpp:215

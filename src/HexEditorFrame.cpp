@@ -121,8 +121,8 @@ HexEditorFrame::HexEditorFrame(wxWindow *parent, int id) : HexEditorGui(parent, 
 #endif // _FSWATCHER_
     wxIcon wxHexEditor_ICON(wxhex_xpm);
     this->SetIcon(wxHexEditor_ICON);
-    license = _("wxHexEditor is a hex editor for HUGE files and devices.\n"
-                "Copyright (C) 2006-2012 Erdem U. Altinyurt\n"
+    license = _("wxHexEditor is a hex editor for HUGE files and devices.") + "\n" +
+              _("Copyright (C) 2006-2012 Erdem U. Altinyurt\n"
                 "\n"
                 "This program is free software; you can redistribute it and/or\n"
                 "modify it under the terms of the GNU General Public License\n"
