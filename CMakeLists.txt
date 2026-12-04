@@ -16,6 +16,7 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(udis86)
 
 find_package(wxWidgets QUIET REQUIRED aui adv net xml core base)
+
 include(${wxWidgets_USE_FILE})
 
 set(hex_editor_ctrl_sources
@@ -63,3 +64,4 @@ target_link_libraries(
 if (WIN32)
     target_link_libraries(wxHexEditor PRIVATE mhash libudis86 ${wxWidgets_LIBRARIES} uxtheme oleacc psapi ws2_32)
 endif()
+

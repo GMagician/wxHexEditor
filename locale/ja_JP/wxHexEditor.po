@@ -8,512 +8,572 @@ msgid ""
 msgstr ""
 "Project-Id-Version: wxHexEditor\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-12-21 02:13+0300\n"
+"POT-Creation-Date: 2026-12-04 18:43+0100\n"
 "PO-Revision-Date: 2017-12-21 03:04+0000\n"
 "Last-Translator: Erdem U. Altinyurt <spamjunkeater@gmail.com>\n"
-"Language-Team: Japanese (Japan) (http://www.transifex.com/eua/wxhexeditor/language/ja_JP/)\n"
+"Language-Team: Japanese (Japan) (http://www.transifex.com/eua/wxhexeditor/"
+"language/ja_JP/)\n"
+"Language: ja_JP\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ja_JP\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: src/HexDialogs.h:70 src/HexEditorGui.h:300 src/HexEditorFrame.cpp:299
-#: src/HexEditorGui.cpp:134 src/HexEditorGui.cpp:938
+#: src/HexDialogs.h:71 src/HexEditorGui.h:354 src/HexEditorGui.cpp:330
+#: src/HexEditorGui.cpp:1131
 msgid "Find"
 msgstr "検索"
 
-#: src/HexDialogs.h:106
+#: src/HexDialogs.h:107
 msgid "Find & Replace"
 msgstr "検索 & 置換"
 
-#: src/HexEditorGui.h:122
-msgid "wxHexEditor Alpha Development version"
-msgstr "wxHexEditor アルファ 開発版"
-
-#: src/HexEditorGui.h:263 src/HexEditorFrame.cpp:301 src/HexEditorGui.cpp:144
-msgid "Go to Offset"
-msgstr "オフセットへ行く"
-
-#: src/HexEditorGui.h:324
-msgid "New wxHexEditor Version!"
-msgstr "新しいバージョンのwxHexEditor !"
-
-#: src/HexEditorGui.h:363 src/HexEditorGui.cpp:210
-msgid "Compare Files"
-msgstr "ファイルの比較"
-
-#: src/HexEditorGui.h:416 src/HexEditorGui.cpp:206
-msgid "Calculate Checksum"
-msgstr "チェックサムを計算する"
-
-#: src/HexEditorGui.h:447
-msgid "Copy Selected Block As"
-msgstr "選択したブロックとしてコピー"
-
-#: src/HexEditorGui.h:474
-msgid "XORView Thru Warning!"
-msgstr "XORView スルー 警告!"
-
-#: src/HexEditorGui.h:523 src/HexEditorGui.cpp:280
-msgid "Preferences"
-msgstr "環境設定"
-
-#: src/HexEditorGui.h:549
-msgid "Disk/Partition Backup Tool"
-msgstr "ディスク/パーティション バックアップツール"
-
-#: src/HexEditorGui.h:575
-msgid "Disk/Partition Restore Tool"
-msgstr "ディスク/パーティション 復元ツール"
-
-#: src/HexEditorGui.h:600
-msgid "Disk/Partition Erase Tool"
-msgstr "ディスク/パーティション 削除ツール"
-
-#: src/HexEditor.h:217 src/HexEditor.h:237
+#: src/HexEditorFrame.h:186 src/HexEditorFrame.h:204
 msgid "Clipboard could not be opened."
 msgstr "クリップボードを開けませんでした。"
 
-#: src/HexEditor.h:217 src/HexEditor.h:237 src/HexEditor.cpp:1562
+#: src/HexEditorFrame.h:186 src/HexEditorFrame.h:204 src/HexEditor.cpp:1600
 msgid "Operation cancelled!"
 msgstr "操作はキャンセルされました!"
 
-#: src/HexEditor.h:217 src/HexEditor.h:237 src/HexEditor.cpp:1562
+#: src/HexEditorFrame.h:186 src/HexEditorFrame.h:204 src/HexEditor.cpp:1600
 msgid "Copy To Clipboard Error"
 msgstr "エラーをクリップボードにコピー"
 
-#: src/FAL.cpp:175
-msgid "Device is not mounted"
-msgstr ""
+#: src/HexEditorGui.h:144
+msgid "wxHexEditor Alpha Development version"
+msgstr "wxHexEditor アルファ 開発版"
 
-#: src/FAL.cpp:175 src/FAL.cpp:221 src/FAL.cpp:240 src/FAL.cpp:252
-#: src/FAL.cpp:272 src/FAL.cpp:286 src/FAL.cpp:310 src/FAL.cpp:321
-#: src/FAL.cpp:337 src/FAL.cpp:430 src/FAL.cpp:438 src/HexDialogs.cpp:707
-#: src/HexDialogs.cpp:2213 src/HexDialogs.cpp:2217 src/HexDialogs.cpp:2666
-#: src/HexEditor.cpp:245 src/HexEditor.cpp:433 src/HexEditor.cpp:473
-#: src/HexEditor.cpp:616 src/HexEditor.cpp:647 src/HexEditorFrame.cpp:616
-#: src/HexEditorFrame.cpp:632 src/HexEditorFrame.cpp:636
-#: src/HexEditorFrame.cpp:1210
+#: src/HexEditorGui.h:317 src/HexEditorGui.cpp:334
+msgid "Go to Offset"
+msgstr "オフセットへ行く"
+
+#: src/HexEditorGui.h:378
+msgid "New wxHexEditor Version!"
+msgstr "新しいバージョンのwxHexEditor !"
+
+#: src/HexEditorGui.h:417 src/HexEditorGui.cpp:213
+msgid "Compare Files"
+msgstr "ファイルの比較"
+
+#: src/HexEditorGui.h:470 src/HexEditorGui.cpp:209
+msgid "Calculate Checksum"
+msgstr "チェックサムを計算する"
+
+#: src/HexEditorGui.h:501
+msgid "Copy Selected Block As"
+msgstr "選択したブロックとしてコピー"
+
+#: src/HexEditorGui.h:528
+msgid "XORView Thru Warning!"
+msgstr "XORView スルー 警告!"
+
+#: src/HexEditorGui.h:581 src/HexEditorGui.cpp:291
+msgid "Preferences"
+msgstr "環境設定"
+
+#: src/HexEditorGui.h:607
+msgid "Disk/Partition Backup Tool"
+msgstr "ディスク/パーティション バックアップツール"
+
+#: src/HexEditorGui.h:633
+msgid "Disk/Partition Restore Tool"
+msgstr "ディスク/パーティション 復元ツール"
+
+#: src/HexEditorGui.h:658
+msgid "Disk/Partition Erase Tool"
+msgstr "ディスク/パーティション 削除ツール"
+
+#: src/FAL.cpp:153 src/FAL.cpp:255 src/FAL.cpp:330
+#, fuzzy, c-format
+msgid "Process ID:%d cannot be open."
+msgstr "プロセスを開くことが出来ません"
+
+#: src/FAL.cpp:153 src/FAL.cpp:192 src/FAL.cpp:236 src/FAL.cpp:255
+#: src/FAL.cpp:266 src/FAL.cpp:288 src/FAL.cpp:306 src/FAL.cpp:330
+#: src/FAL.cpp:341 src/FAL.cpp:360 src/FAL.cpp:456 src/FAL.cpp:464
+#: src/HexDialogs.cpp:695 src/HexDialogs.cpp:2285 src/HexDialogs.cpp:2289
+#: src/HexDialogs.cpp:2732 src/HexEditor.cpp:242 src/HexEditor.cpp:497
+#: src/HexEditor.cpp:555 src/HexEditor.cpp:699 src/HexEditor.cpp:781
+#: src/HexEditor.cpp:1818 src/HexEditorFrame.cpp:548 src/HexEditorFrame.cpp:552
+#: src/HexEditorFrame.cpp:615 src/HexEditorFrame.cpp:631
+#: src/HexEditorFrame.cpp:634 src/HexEditorFrame.cpp:646
+#: src/HexEditorFrame.cpp:1280
 msgid "Error"
 msgstr "エラー"
 
-#: src/FAL.cpp:221 src/FAL.cpp:258 src/FAL.cpp:321
+#: src/FAL.cpp:192
+msgid "Device is not mounted"
+msgstr ""
+
+#: src/FAL.cpp:236 src/FAL.cpp:273 src/FAL.cpp:341
 msgid "File is not readable by permissions."
 msgstr "ファイルは読み取り可能ではありません。"
 
-#: src/FAL.cpp:221
+#: src/FAL.cpp:236
 msgid ""
 "Please change file permissions or run this program with Windows UAC "
 "privileges."
 msgstr ""
 
-#: src/FAL.cpp:240 src/FAL.cpp:310
-msgid "Process cannot open."
-msgstr "プロセスを開くことが出来ません"
-
-#: src/FAL.cpp:252
+#: src/FAL.cpp:266
 msgid "File does not exists at path:"
 msgstr "ファイルが存在しません パス:"
 
-#: src/FAL.cpp:259
+#: src/FAL.cpp:274
 msgid ""
 "Please change file permissions or run this program with root privileges."
-msgstr "ファイルのパーミッションを変更したり、root権限でこのプログラムを実行してください。"
+msgstr ""
+"ファイルのパーミッションを変更したり、root権限でこのプログラムを実行してくだ"
+"さい。"
 
-#: src/FAL.cpp:260
+#: src/FAL.cpp:275
 msgid ""
 "You can also try to own the file temporarily (requires root's password.)"
-msgstr "あなたも一時的にファイルを所有することができます (rootのパスワードが必要)"
+msgstr ""
+"あなたも一時的にファイルを所有することができます (rootのパスワードが必要)"
 
-#: src/FAL.cpp:261
+#: src/FAL.cpp:276
 msgid "Do you want to own the file?"
 msgstr "ファイルを所有したいですか?"
 
-#: src/FAL.cpp:261 src/HexEditor.cpp:1556
+#: src/FAL.cpp:277 src/HexEditor.cpp:1595 src/HexPanels.cpp:469
 msgid "Warning"
 msgstr "警告"
 
-#: src/FAL.cpp:272
+#: src/FAL.cpp:288
 msgid "Unknown error on \"stat -c %U"
 msgstr "不明なエラーが発生 \"stat -c %U"
 
-#: src/FAL.cpp:286
-msgid "For using this function, please install \"gnomesu\" or \"gksu\" tools first."
+#: src/FAL.cpp:306
+msgid ""
+"For using this function, please install \"pkexec\", \"gnomesu\" or \"gksu\" "
+"tools first."
 msgstr ""
 
-#: src/FAL.cpp:321
+#: src/FAL.cpp:341
 msgid "Please change file permissions or run this program with root privileges"
-msgstr "ファイルのパーミッションを変更したり、root権限でこのプログラムを実行してください。"
+msgstr ""
+"ファイルのパーミッションを変更したり、root権限でこのプログラムを実行してくだ"
+"さい。"
 
-#: src/FAL.cpp:337 src/HexEditor.cpp:245 src/HexEditorFrame.cpp:546
+#: src/FAL.cpp:360 src/HexEditor.cpp:242 src/HexEditorFrame.cpp:552
 msgid "File cannot open."
 msgstr "ファイルを開くことができません。"
 
-#: src/FAL.cpp:430
-msgid ""
-"File load error!.\n"
-"File closed but not opened while access change. For avoid corruption close the program"
-msgstr "ファイルの読み込みに失敗しました!\nファイルは閉じられており開かれていませんが、ファイル破損を避ける場合はプログラムを終了させてください。"
+#: src/FAL.cpp:456
+#, fuzzy
+msgid "File load error!"
+msgstr "ファイル保存エラー。"
 
-#: src/FAL.cpp:438
-msgid "File cannot open in this mode : "
+#: src/FAL.cpp:456
+#, fuzzy
+msgid ""
+"File closed but not opened while access change. For avoid corruption close "
+"the program"
+msgstr ""
+"ファイルの読み込みに失敗しました!\n"
+"ファイルは閉じられており開かれていませんが、ファイル破損を避ける場合はプログ"
+"ラムを終了させてください。"
+
+#: src/FAL.cpp:464
+#, fuzzy
+msgid "File cannot open in this mode :"
 msgstr "ファイルはこのモードで開くことができません :"
 
-#: src/FAL.cpp:453
+#: src/FAL.cpp:479
 msgid "Access Invalid"
 msgstr "アクセスが無効です"
 
-#: src/FAL.cpp:467 src/FAL.cpp:477 src/FAL.cpp:487
+#: src/FAL.cpp:493 src/FAL.cpp:502 src/FAL.cpp:511
 msgid "Not Enough RAM"
 msgstr "RAMが十分ではありません"
 
-#: src/FAL.cpp:578
+#: src/FAL.cpp:621
 msgid "Error on Write operation to Process RAM"
 msgstr "プロセスRAMへの書き込み操作エラー"
 
-#: src/FAL.cpp:578
+#: src/FAL.cpp:621
 msgid "FATAL ERROR"
 msgstr "致命的なエラー"
 
-#: src/HexDialogs.cpp:76
+#: src/HexDialogs.cpp:58
 msgid "Value is not hexadecimal!"
 msgstr "値は16進数ではありません!"
 
-#: src/HexDialogs.cpp:76 src/HexDialogs.cpp:82
+#: src/HexDialogs.cpp:58 src/HexDialogs.cpp:65
 msgid "Format Error!"
 msgstr "フォーマットエラー!"
 
-#: src/HexDialogs.cpp:82
+#: src/HexDialogs.cpp:65
 msgid "Value must be even digit!"
 msgstr "値は偶数でなければなりません!"
 
-#: src/HexDialogs.cpp:163 src/HexEditorGui.cpp:735 src/HexEditorGui.cpp:741
-#: src/HexEditorCtrl/HexEditorCtrl.cpp:44
+#: src/HexDialogs.cpp:147 src/HexEditorGui.cpp:939 src/HexEditorGui.cpp:945
+#: src/HexEditorCtrl/HexEditorCtrl.cpp:43
 #: src/HexEditorCtrl/HexEditorCtrlGui.cpp:33
 msgid "Offset"
 msgstr "オフセット"
 
-#: src/HexDialogs.cpp:169 src/HexEditorGui.cpp:741
+#: src/HexDialogs.cpp:153 src/HexEditorGui.cpp:945
 msgid "Sector"
 msgstr "セクタ"
 
-#: src/HexDialogs.cpp:465
+#: src/HexDialogs.cpp:425
 msgid "Finding Some Bytes..."
 msgstr "数バイトを検索中…"
 
-#: src/HexDialogs.cpp:467 src/HexDialogs.cpp:717
+#: src/HexDialogs.cpp:427 src/HexDialogs.cpp:705
 msgid "wxHexEditor Searching"
 msgstr "wxHexEditor 検索中"
 
-#: src/HexDialogs.cpp:502 src/HexDialogs.cpp:933 src/HexDialogs.cpp:1084
-msgid "Search Speed : "
+#: src/HexDialogs.cpp:468 src/HexDialogs.cpp:492 src/HexDialogs.cpp:928
+#: src/HexDialogs.cpp:1079
+#, fuzzy
+msgid "Search Speed :"
 msgstr "検索速度 :"
 
-#: src/HexDialogs.cpp:502 src/HexDialogs.cpp:933 src/HexDialogs.cpp:1084
-#: src/HexDialogs.cpp:2412 src/HexDialogs.cpp:2775 src/HexDialogs.cpp:3228
-#: src/HexDialogs.cpp:3318 src/HexDialogs.cpp:3379 src/HexEditor.cpp:195
-#: src/HexEditor.cpp:427
+#: src/HexDialogs.cpp:468 src/HexDialogs.cpp:492 src/HexDialogs.cpp:928
+#: src/HexDialogs.cpp:1079 src/HexDialogs.cpp:2478 src/HexDialogs.cpp:2835
+#: src/HexDialogs.cpp:3329 src/HexDialogs.cpp:3421 src/HexDialogs.cpp:3484
+#: src/HexEditor.cpp:195 src/HexEditor.cpp:491
 msgid "MB/s"
 msgstr "MB/秒"
 
-#: src/HexDialogs.cpp:544 src/HexDialogs.cpp:1144
+#: src/HexDialogs.cpp:535 src/HexDialogs.cpp:1139
 msgid "Search"
 msgstr "検索"
 
-#: src/HexDialogs.cpp:561 src/HexDialogs.cpp:1152
+#: src/HexDialogs.cpp:550 src/HexDialogs.cpp:1147
 msgid "Search value not found"
 msgstr "検索した値が見つかりません"
 
-#: src/HexDialogs.cpp:561 src/HexDialogs.cpp:1152
+#: src/HexDialogs.cpp:550 src/HexDialogs.cpp:1147
 msgid "Nothing found!"
 msgstr "何か見つかりました!"
 
-#: src/HexDialogs.cpp:715
+#: src/HexDialogs.cpp:695
+msgid "FindBinary() function called with Empty Target!"
+msgstr ""
+
+#: src/HexDialogs.cpp:703
 msgid "Finding matches..."
 msgstr "一致するものを検索中..."
 
-#: src/HexDialogs.cpp:1159
+#: src/HexDialogs.cpp:1153
 #, c-format
 msgid "Found %d matches."
 msgstr "一致が%d件見つかりました。"
 
-#: src/HexDialogs.cpp:1159
+#: src/HexDialogs.cpp:1153
 msgid "Find All Done!"
 msgstr "検索がすべて完了しました!"
 
-#: src/HexDialogs.cpp:1653 src/HexDialogs.cpp:1678
-msgid ""
-"Search and Replace sizes are not equal!\n"
-"Replacing with different size are not supported yet."
-msgstr "検索と置換の文字数が等しくありません! \n異なる文字数での置き換えはまだサポートされていません。"
+#: src/HexDialogs.cpp:1706 src/HexDialogs.cpp:1729
+msgid "Search and Replace sizes are not equal!"
+msgstr ""
 
-#: src/HexDialogs.cpp:1653 src/HexDialogs.cpp:1678 src/HexDialogs.cpp:2009
-#: src/HexEditor.cpp:164
+#: src/HexDialogs.cpp:1706 src/HexDialogs.cpp:1729
+#, fuzzy
+msgid "Replacing with different size are not supported yet."
+msgstr ""
+"検索と置換の文字数が等しくありません! \n"
+"異なる文字数での置き換えはまだサポートされていません。"
+
+#: src/HexDialogs.cpp:1706 src/HexDialogs.cpp:1729 src/HexDialogs.cpp:2053
+#: src/HexEditor.cpp:162 src/HexEditorFrame.cpp:532
 msgid "Error!"
 msgstr "エラー!"
 
-#: src/HexDialogs.cpp:1661 src/HexDialogs.cpp:1699 src/HexEditorFrame.cpp:300
-#: src/HexEditorGui.cpp:139 src/HexEditorGui.cpp:955
+#: src/HexDialogs.cpp:1713 src/HexDialogs.cpp:1749 src/HexEditorGui.cpp:1149
 msgid "Replace"
 msgstr "置換"
 
-#: src/HexDialogs.cpp:1720
+#: src/HexDialogs.cpp:1770
 #, c-format
 msgid "%d records changed."
 msgstr "%d のレコードが変更されました。"
 
-#: src/HexDialogs.cpp:1720 src/HexEditor.cpp:1570 src/HexEditorFrame.cpp:721
+#: src/HexDialogs.cpp:1770 src/HexEditor.cpp:1607 src/HexEditor.cpp:1629
+#: src/HexEditorFrame.cpp:767
 msgid "Info"
 msgstr "情報"
 
-#: src/HexDialogs.cpp:1768
+#: src/HexDialogs.cpp:1820
 msgid "Not Available"
 msgstr "使用できない"
 
-#: src/HexDialogs.cpp:1774
+#: src/HexDialogs.cpp:1825
 msgid "Raw Hex"
 msgstr "生16進数"
 
-#: src/HexDialogs.cpp:1775
+#: src/HexDialogs.cpp:1826
 msgid "With Space"
 msgstr "スペースを含める"
 
-#: src/HexDialogs.cpp:1776
+#: src/HexDialogs.cpp:1827
 msgid "Quad Hex"
 msgstr "4つ区切りの16進数"
 
-#: src/HexDialogs.cpp:1777
+#: src/HexDialogs.cpp:1828
 msgid "with 0x"
 msgstr "0xを含める"
 
-#: src/HexDialogs.cpp:1778
+#: src/HexDialogs.cpp:1829
 msgid "with 0x and Comma"
 msgstr ""
 
-#: src/HexDialogs.cpp:1785
+#: src/HexDialogs.cpp:1830
+#, fuzzy
+msgid "with \\x"
+msgstr "0xを含める"
+
+#: src/HexDialogs.cpp:1835
 msgid "HTML format"
 msgstr "HTMLフォーマット"
 
-#: src/HexDialogs.cpp:1786
+#: src/HexDialogs.cpp:1836
 msgid "HTML with TAGs"
 msgstr "HTMLのタグ"
 
-#: src/HexDialogs.cpp:1787
+#: src/HexDialogs.cpp:1837
 msgid "phpBB forum style"
 msgstr "phpBBフォーラムスタイル"
 
-#: src/HexDialogs.cpp:1788
+#: src/HexDialogs.cpp:1838
 msgid "WiKi format"
 msgstr "Wikiフォーマット"
 
-#: src/HexDialogs.cpp:1789
+#: src/HexDialogs.cpp:1839
 msgid "WiKi with TAGs"
 msgstr "Wikiのタグ"
 
-#: src/HexDialogs.cpp:1795
+#: src/HexDialogs.cpp:1844
 msgid "8bit - Byte "
 msgstr "8bit - Byte "
 
-#: src/HexDialogs.cpp:1796
+#: src/HexDialogs.cpp:1845
 msgid "16bit - Words"
 msgstr "16bit - Words"
 
-#: src/HexDialogs.cpp:1797
+#: src/HexDialogs.cpp:1846
 msgid "32bit - Dwords"
 msgstr "32bit - Dwords"
 
-#: src/HexDialogs.cpp:1798
+#: src/HexDialogs.cpp:1847
 msgid "64bit - Qwords"
 msgstr "64bit - Qwords"
 
-#: src/HexDialogs.cpp:2009
+#: src/HexDialogs.cpp:2053
 msgid "Selected block bigger than limit."
 msgstr "選択されたブロックは制限よりも大きいです。"
 
-#: src/HexDialogs.cpp:2213
+#: src/HexDialogs.cpp:2110 src/HexDialogs.cpp:2116 src/HexDialogs.cpp:2122
+#: src/HexDialogs.cpp:2128 src/HexDialogs.cpp:2132 src/HexDialogs.cpp:2138
+#: src/HexDialogs.cpp:2178
+msgid "Generated by"
+msgstr ""
+
+#: src/HexDialogs.cpp:2285
 msgid "File #1 is not readable."
 msgstr "ファイル #1 を読み取ることができません。"
 
-#: src/HexDialogs.cpp:2217
+#: src/HexDialogs.cpp:2289
 msgid "File #2 is not readable."
 msgstr "ファイル #2 を読み取ることができません。"
 
-#: src/HexDialogs.cpp:2233
+#: src/HexDialogs.cpp:2305
 msgid "Error, File #1 cannot open."
 msgstr "エラー ファイル #1 は開くことができません。"
 
-#: src/HexDialogs.cpp:2237
+#: src/HexDialogs.cpp:2309
 msgid "Error, File #2 cannot open."
 msgstr "エラー ファイル #2 は開くことができません。"
 
-#: src/HexDialogs.cpp:2243
+#: src/HexDialogs.cpp:2315
 msgid "Error, Save File cannot open."
 msgstr "エラー 保存したファイルは開くことができません。"
 
-#: src/HexDialogs.cpp:2246
+#: src/HexDialogs.cpp:2319
 msgid "Comparing files..."
 msgstr "ファイルの比較..."
 
-#: src/HexDialogs.cpp:2248
+#: src/HexDialogs.cpp:2321
 msgid "wxHexEditor Comparing"
 msgstr "wxHexEditor 比較"
 
-#: src/HexDialogs.cpp:2402
+#: src/HexDialogs.cpp:2468
 msgid "Sorry, this program supports up to 500K differences."
 msgstr "申し訳ありませんがこのプログラムでは500Kまでの違いをサポートします。"
 
-#: src/HexDialogs.cpp:2402
+#: src/HexDialogs.cpp:2468
 msgid "Remaining differences not shown."
 msgstr "残りの違いが示されていないません。"
 
-#: src/HexDialogs.cpp:2402
+#: src/HexDialogs.cpp:2468
 msgid "Error on Comparison"
 msgstr "比較のエラー"
 
-#: src/HexDialogs.cpp:2412
-msgid "Comparison Speed : "
+#: src/HexDialogs.cpp:2478
+#, fuzzy
+msgid "Comparison Speed :"
 msgstr "比較速度 :"
 
-#: src/HexDialogs.cpp:2434
-msgid "File #1 : "
+#: src/HexDialogs.cpp:2500
+#, fuzzy
+msgid "File #1 :"
 msgstr "ファイル #1 :"
 
-#: src/HexDialogs.cpp:2434
-msgid "File #2 : "
+#: src/HexDialogs.cpp:2500
+#, fuzzy
+msgid "File #2 :"
 msgstr "ファイル #2 :"
 
-#: src/HexDialogs.cpp:2477 src/HexDialogs.cpp:2481
+#: src/HexDialogs.cpp:2541 src/HexDialogs.cpp:2544
 msgid "This part doesn't exist at compared file"
 msgstr "この部分は比較したファイルが存在しません。"
 
-#: src/HexDialogs.cpp:2524
+#: src/HexDialogs.cpp:2581
 msgid "Error, Save File is not selected."
 msgstr "エラー 保存するファイルが選択されていません。"
 
-#: src/HexDialogs.cpp:2666
+#: src/HexDialogs.cpp:2732
 msgid "Cannot calculate checksum of an empty file."
 msgstr "空のファイルのチェックサムを計算することはできません。"
 
-#: src/HexDialogs.cpp:2672
+#: src/HexDialogs.cpp:2738
 msgid "File: "
 msgstr "ファイル :"
 
-#: src/HexDialogs.cpp:2673
+#: src/HexDialogs.cpp:2738
 msgid "Notice: Checksum includes non-saved changes."
 msgstr "注意 : チェックサムは保存されていない変更が含まれています。"
 
-#: src/HexDialogs.cpp:2691
+#: src/HexDialogs.cpp:2755
 msgid "Results copied to the clipboard."
 msgstr "結果をクリップボードにコピーしました。"
 
-#: src/HexDialogs.cpp:2691
+#: src/HexDialogs.cpp:2755
 msgid "Checksum Results"
 msgstr "チェックサムの結果"
 
-#: src/HexDialogs.cpp:2712 src/HexEditor.cpp:173
+#: src/HexDialogs.cpp:2774 src/HexEditor.cpp:171
 msgid "Please wait while calculating checksum."
 msgstr "チェックサムを計算しています しばらくお待ちください。"
 
-#: src/HexDialogs.cpp:2714 src/HexEditor.cpp:175
+#: src/HexDialogs.cpp:2776 src/HexEditor.cpp:173
 msgid "Calculating Checksum"
 msgstr "チェックサムを計算"
 
-#: src/HexDialogs.cpp:2775 src/HexEditor.cpp:195
-msgid "Hash Speed : "
+#: src/HexDialogs.cpp:2835 src/HexEditor.cpp:195
+#, fuzzy
+msgid "Hash Speed :"
 msgstr "ハッシュ速度 :"
 
-#: src/HexDialogs.cpp:3161
+#: src/HexDialogs.cpp:3259
 msgid "Are you sure about resetting colours?"
 msgstr "色を再設定してもよろしいですか?"
 
-#: src/HexDialogs.cpp:3161
+#: src/HexDialogs.cpp:3259
 msgid "Resetting Hex Colours"
 msgstr "16進数色のリセット"
 
-#: src/HexDialogs.cpp:3200
+#: src/HexDialogs.cpp:3299
 msgid "Please wait while backing up disk/partition image."
-msgstr "ディスク/パーティションイメージをバックアップしています しばらくお待ちください。"
+msgstr ""
+"ディスク/パーティションイメージをバックアップしています しばらくお待ちくださ"
+"い。"
 
-#: src/HexDialogs.cpp:3202
+#: src/HexDialogs.cpp:3301
 msgid "Disk/Partition Backup"
 msgstr "ディスク/パーティション バックアップ"
 
-#: src/HexDialogs.cpp:3220
+#: src/HexDialogs.cpp:3321
 msgid "Error on writing to backup image."
 msgstr "バックアップイメージへの書き込み時にエラー。"
 
-#: src/HexDialogs.cpp:3220 src/HexDialogs.cpp:3285
+#: src/HexDialogs.cpp:3321 src/HexDialogs.cpp:3387
 msgid "ERROR!"
 msgstr "エラ－!"
 
-#: src/HexDialogs.cpp:3228
-msgid "Backup Speed : "
+#: src/HexDialogs.cpp:3329
+#, fuzzy
+msgid "Backup Speed :"
 msgstr "バックアップ速度 :"
 
-#: src/HexDialogs.cpp:3257
+#: src/HexDialogs.cpp:3358
 msgid "Backup operation completed."
 msgstr "バックアップ操作が完了しました。"
 
-#: src/HexDialogs.cpp:3257 src/HexDialogs.cpp:3326 src/HexDialogs.cpp:3386
+#: src/HexDialogs.cpp:3358 src/HexDialogs.cpp:3429 src/HexDialogs.cpp:3491
 msgid "Operation Complete"
 msgstr "操作を完了"
 
-#: src/HexDialogs.cpp:3281 src/HexDialogs.cpp:3341
-msgid "WARNING! THIS OPERATION WILL DESTROY EVERY INFORMATION AT :\n"
+#: src/HexDialogs.cpp:3383 src/HexDialogs.cpp:3444
+#, fuzzy
+msgid "WARNING! THIS OPERATION WILL DESTROY EVERY INFORMATION AT :"
 msgstr "警告! この操作はすべての情報を破壊します : \n"
 
-#: src/HexDialogs.cpp:3281 src/HexDialogs.cpp:3341
+#: src/HexDialogs.cpp:3383 src/HexDialogs.cpp:3444
 msgid "ARE YOU SURE?"
 msgstr "本当に?"
 
-#: src/HexDialogs.cpp:3281 src/HexDialogs.cpp:3290 src/HexDialogs.cpp:3341
+#: src/HexDialogs.cpp:3383 src/HexDialogs.cpp:3392 src/HexDialogs.cpp:3444
 msgid "WARNING!"
 msgstr "警告!"
 
-#: src/HexDialogs.cpp:3285
+#: src/HexDialogs.cpp:3387
 msgid "ERROR!: Disk space is smaller than the image file."
 msgstr "エラー : ディスクの空き領域はイメージファイルよりも小さいです。"
 
-#: src/HexDialogs.cpp:3290
-msgid ""
-"WARNING!: Disk space is bigger than the image file. \n"
-"Remaining space will remain untouched."
-msgstr "警告! : ディスクの空き容量よりも大きいイメージ ファイル。\n残りのスペースはそのままです。"
+#: src/HexDialogs.cpp:3392
+#, fuzzy
+msgid "WARNING!: Disk space is bigger than the image file."
+msgstr "エラー : ディスクの空き領域はイメージファイルよりも小さいです。"
 
-#: src/HexDialogs.cpp:3294
+#: src/HexDialogs.cpp:3392
+msgid "Remaining space will remain untouched."
+msgstr ""
+
+#: src/HexDialogs.cpp:3396
 msgid "Please wait while restoring disk/partition."
 msgstr "ディスク/パーティションを復元するまでお待ちください。"
 
-#: src/HexDialogs.cpp:3296
+#: src/HexDialogs.cpp:3398
 msgid "Disk/Partition Restore"
 msgstr "ディスク/パーティション 復元"
 
-#: src/HexDialogs.cpp:3318
-msgid "Restore Speed : "
+#: src/HexDialogs.cpp:3421
+#, fuzzy
+msgid "Restore Speed :"
 msgstr "復元速度 :"
 
-#: src/HexDialogs.cpp:3326
+#: src/HexDialogs.cpp:3429
 msgid "Restore operation completed."
 msgstr "復元操作が完了しました。"
 
-#: src/HexDialogs.cpp:3344
+#: src/HexDialogs.cpp:3447
 msgid "Please wait while erasing disk/partition image."
 msgstr "ディスク/パーティションイメージを消去するまでお待ちください。"
 
-#: src/HexDialogs.cpp:3346
+#: src/HexDialogs.cpp:3449
 msgid "Disk/Partition Erase"
 msgstr "ディスク/パーティション 消去"
 
-#: src/HexDialogs.cpp:3379
-msgid "Erase Speed : "
+#: src/HexDialogs.cpp:3484
+#, fuzzy
+msgid "Erase Speed :"
 msgstr "消去速度 :"
 
-#: src/HexDialogs.cpp:3386
+#: src/HexDialogs.cpp:3491
 msgid "Erase operation completed."
 msgstr "消去操作が完了しました。"
 
-#: src/HexEditor.cpp:164
+#: src/HexEditorApp.cpp:232
+msgid "This language is not supported by the system."
+msgstr ""
+
+#: src/HexEditor.cpp:162
 msgid "Cannot read hash file!"
 msgstr "ハッシュファイルを読み取ることができません!"
 
@@ -529,63 +589,87 @@ msgstr "ファイルハッシュ :"
 msgid "Hash File:"
 msgstr "ハッシュファイル :"
 
-#: src/HexEditor.cpp:212 src/HexEditor.cpp:216
+#: src/HexEditor.cpp:212 src/HexEditor.cpp:215
 msgid "Hash Result"
 msgstr "ハッシュ結果"
 
-#: src/HexEditor.cpp:216
+#: src/HexEditor.cpp:215
 msgid "File Verified."
 msgstr "検証済みファイル。"
 
-#: src/HexEditor.cpp:223
+#: src/HexEditor.cpp:222
 msgid "Critical Error. File pointer is not empty!"
 msgstr "重大なエラーが発生しました ファイルポインタは空ではありません!"
 
-#: src/HexEditor.cpp:335
+#: src/HexEditor.cpp:377
+#, fuzzy
 msgid ""
-"Switching to XORView Thru mode will reset Undo&Redo buffer. Unsaved changes will be discarded.\n"
-" Note also that you can't use methods that change file size (like delete and inject) while XORView Thru mode is active."
-msgstr "XORViewスルーモードへの切り替えは、全ての\"元に戻す\"や\"やり直し\"をリセットし、保存されていない変更は破棄されます。\nXORViewスルーモードがアクティブになっているときは、ファイルサイズを変更を使用できないことにも注意してください(削除や挿入は可)。"
+"Switching to XORView Thru mode will reset Undo&Redo buffer. Unsaved changes "
+"will be discarded."
+msgstr ""
+"XORViewスルーモードへの切り替えは、全ての\"元に戻す\"や\"やり直し\"をリセット"
+"し、保存されていない変更は破棄されます。\n"
+"XORViewスルーモードがアクティブになっているときは、ファイルサイズを変更を使用"
+"できないことにも注意してください(削除や挿入は可)。"
 
-#: src/HexEditor.cpp:335
+#: src/HexEditor.cpp:378
+#, fuzzy
+msgid ""
+"Note also that you can't use methods that change file size (like delete and "
+"inject) while XORView Thru mode is active."
+msgstr ""
+"XORViewスルーモードへの切り替えは、全ての\"元に戻す\"や\"やり直し\"をリセット"
+"し、保存されていない変更は破棄されます。\n"
+"XORViewスルーモードがアクティブになっているときは、ファイルサイズを変更を使用"
+"できないことにも注意してください(削除や挿入は可)。"
+
+#: src/HexEditor.cpp:378
 msgid "XORView Thru Warning"
 msgstr "XORView スルー 警告"
 
-#: src/HexEditor.cpp:355
+#: src/HexEditor.cpp:396 src/HexEditorFrame.cpp:536
+msgid "Choose a file for save as"
+msgstr "名前を付けて保存するファイルを選択してください"
+
+#: src/HexEditor.cpp:413
 msgid "File in Read Only mode. Cannot save file."
 msgstr "ファイルは読み取り専用モードです ファイルを保存することができません。"
 
-#: src/HexEditor.cpp:355 src/HexEditor.cpp:364 src/HexEditor.cpp:380
+#: src/HexEditor.cpp:413 src/HexEditor.cpp:422 src/HexEditor.cpp:437
 msgid "File Save"
 msgstr "ファイルを保存"
 
-#: src/HexEditor.cpp:359
+#: src/HexEditor.cpp:417
 msgid ""
 "File has some insertion/deletions. You cannot save this file-self (yet). "
 "Please use SaveAs."
-msgstr "ファイルはいくつかの挿入/削除を持っています。このファイル自身を（まだ）保存することはできません。名前を付けて保存を使用してください。"
+msgstr ""
+"ファイルはいくつかの挿入/削除を持っています。このファイル自身を（まだ）保存す"
+"ることはできません。名前を付けて保存を使用してください。"
 
-#: src/HexEditor.cpp:359
+#: src/HexEditor.cpp:417
 msgid "File Save Error."
 msgstr "ファイル保存エラー。"
 
-#: src/HexEditor.cpp:364
-msgid "Do you want to save this file?"
-msgstr "このファイルを保存しますか?"
+#: src/HexEditor.cpp:422 src/HexEditor.cpp:521
+#, fuzzy
+msgid "Do you want to save"
+msgstr "ファイルを保存しますか?\n"
 
-#: src/HexEditor.cpp:369
+#: src/HexEditor.cpp:427
 msgid "File cannot saved. Operation Cancelled"
 msgstr "ファイルは保存できません 操作はキャンセルされました。"
 
-#: src/HexEditor.cpp:369
+#: src/HexEditor.cpp:427
 msgid "File Save Error"
 msgstr "ファイル保存エラー"
 
-#: src/HexEditor.cpp:380
-msgid "File is not changed. Nothing to save.\n"
+#: src/HexEditor.cpp:437
+#, fuzzy
+msgid "File is not changed. Nothing to save."
 msgstr "ファイルは変更されていません 保存するものがありません。\n"
 
-#: src/HexEditor.cpp:393
+#: src/HexEditor.cpp:454
 #, c-format
 msgid ""
 "There is not enough free disk space.\n"
@@ -593,178 +677,208 @@ msgid ""
 "Available: %s"
 msgstr ""
 
-#: src/HexEditor.cpp:395
+#: src/HexEditor.cpp:457
 msgid "Not Enough Space"
 msgstr ""
 
-#: src/HexEditor.cpp:404
+#: src/HexEditor.cpp:466
 msgid "File save in progress"
 msgstr "ファイル保存の進行中"
 
-#: src/HexEditor.cpp:406
+#: src/HexEditor.cpp:468
 msgid "Saving file"
 msgstr "ファイルに保存中"
 
-#: src/HexEditor.cpp:427
-msgid "Write Speed : "
+#: src/HexEditor.cpp:491
+#, fuzzy
+msgid "Write Speed :"
 msgstr "書き込み速度 :"
 
-#: src/HexEditor.cpp:433
-msgid "File cannot save as "
+#: src/HexEditor.cpp:497
+#, fuzzy
+msgid "File cannot save as"
 msgstr "ファイルとして保存することはできません"
 
-#: src/HexEditor.cpp:446
-msgid "Do you want to save file?\n"
-msgstr "ファイルを保存しますか?\n"
-
-#: src/HexEditor.cpp:446
-msgid "File Has Changed!"
-msgstr "ファイルが変更されました!"
-
-#: src/HexEditor.cpp:461
-msgid ""
-"TAG file cannot be saved to default location.\n"
-"Do you want to Export TAGs file?"
-msgstr "タグのファイルを既定の場所に保存できません。\nタグファイルのエクスポートをしますか?"
-
-#: src/HexEditor.cpp:461
-msgid "TAGs Cannot Be Saved!!"
-msgstr "タグが保存されていない!"
-
-#: src/HexEditor.cpp:463 src/HexEditorFrame.cpp:624
-msgid "Choose a file for export TAGs"
-msgstr "タグエクスポート用のファイルを選択してください"
-
-#: src/HexEditor.cpp:473
-msgid "TAGs cannot be exported to file : "
-msgstr "タグは次のファイルにエクスポートすることができません :"
-
-#: src/HexEditor.cpp:576
-msgid "Enter hex value(s) for fill"
-msgstr "埋める用の16進数(複数可)を入力してください"
-
-#: src/HexEditor.cpp:576
-msgid "Fill Dialog"
-msgstr "埋める"
-
-#: src/HexEditor.cpp:577
-msgid "Fill"
-msgstr "埋める"
-
-#: src/HexEditor.cpp:595
+#: src/HexEditor.cpp:509
 msgid "Choose a file for saving dump"
 msgstr "ダンプを保存するファイルを選択してください"
 
-#: src/HexEditor.cpp:616
-msgid "Dump cannot saved as "
-msgstr "ダンプとして保存することはできません"
+#: src/HexEditor.cpp:521
+msgid "File Has Changed!"
+msgstr "ファイルが変更されました!"
 
-#: src/HexEditor.cpp:628 src/HexEditor.cpp:1405
-msgid "Showing Page: %"
+#: src/HexEditor.cpp:536
+msgid "This file is currently locked by:"
+msgstr ""
+
+#: src/HexEditor.cpp:536
+#, fuzzy
+msgid "File Is Locked!"
+msgstr "ファイルが変更されました!"
+
+#: src/HexEditor.cpp:542
+#, fuzzy
+msgid "TAG file cannot be saved to default location."
+msgstr ""
+"タグのファイルを既定の場所に保存できません。\n"
+"タグファイルのエクスポートをしますか?"
+
+#: src/HexEditor.cpp:542
+#, fuzzy
+msgid "Do you want to Export TAGs file?"
+msgstr "ファイルを所有したいですか?"
+
+#: src/HexEditor.cpp:543
+#, fuzzy
+msgid "TAGs Cannot Be Saved!"
+msgstr "タグが保存されていない!"
+
+#: src/HexEditor.cpp:545 src/HexEditorFrame.cpp:623
+msgid "Choose a file for export TAGs"
+msgstr "タグエクスポート用のファイルを選択してください"
+
+#: src/HexEditor.cpp:555
+#, fuzzy
+msgid "TAGs cannot be exported to file :"
+msgstr "タグは次のファイルにエクスポートすることができません :"
+
+#: src/HexEditor.cpp:658
+msgid "Enter hex value(s) for fill"
+msgstr "埋める用の16進数(複数可)を入力してください"
+
+#: src/HexEditor.cpp:658
+msgid "Fill Dialog"
+msgstr "埋める"
+
+#: src/HexEditor.cpp:659
+msgid "Fill"
+msgstr "埋める"
+
+#: src/HexEditor.cpp:680 src/HexEditor.cpp:1425
+#, fuzzy
+msgid "Showing Page:"
 msgstr "表示ページ : %"
 
-#: src/HexEditor.cpp:647
+#: src/HexEditor.cpp:699
 msgid "File cannot read!"
 msgstr "ファイルを読み取ることが出来ません。"
 
-#: src/HexEditor.cpp:1069 src/HexEditor.cpp:1409
-msgid "Selected Block: N/A"
-msgstr "選択したブロック : N/A"
+#: src/HexEditor.cpp:781
+msgid "File is locked for edit."
+msgstr ""
 
-#: src/HexEditor.cpp:1070 src/HexEditor.cpp:1410
-msgid "Block Size: N/A"
-msgstr "ブロックサイス : N/A"
-
-#: src/HexEditor.cpp:1119 src/HexEditorFrame.cpp:306 src/HexEditorGui.cpp:92
-#: src/HexEditorGui.cpp:1552
+#: src/HexEditor.cpp:1154 src/HexEditorGui.cpp:344 src/HexEditorGui.cpp:1708
 msgid "Copy"
 msgstr "コピー"
 
-#: src/HexEditor.cpp:1120
-msgid "CopyAs"
-msgstr "形式を指定してコピー"
+#: src/HexEditor.cpp:1155
+#, fuzzy
+msgid "CopyAs\tCTRL+SHIFT+C"
+msgstr "CTRL+SHIFT+C"
 
-#: src/HexEditor.cpp:1121 src/HexEditorFrame.cpp:307 src/HexEditorGui.cpp:112
+#: src/HexEditor.cpp:1156 src/HexEditorGui.cpp:346
 msgid "Paste"
 msgstr "貼り付け"
 
-#: src/HexEditor.cpp:1124 src/HexEditorGui.cpp:107
+#: src/HexEditor.cpp:1159 src/HexEditorGui.cpp:348
 msgid "Cut"
 msgstr "切り取り"
 
-#: src/HexEditor.cpp:1125 src/HexEditorGui.cpp:122 src/HexPanels.cpp:338
+#: src/HexEditor.cpp:1160 src/HexEditorGui.cpp:125 src/HexEditorGui.cpp:350
+#: src/HexPanels.cpp:511
 msgid "Delete"
 msgstr "削除"
 
-#: src/HexEditor.cpp:1126 src/HexEditorFrame.cpp:311 src/HexEditorGui.cpp:127
+#: src/HexEditor.cpp:1161 src/HexEditorGui.cpp:130 src/HexEditorGui.cpp:352
 msgid "Insert"
 msgstr "挿入"
 
-#: src/HexEditor.cpp:1135 src/HexEditorGui.cpp:102
-msgid "Save As Dump"
+#: src/HexEditor.cpp:1170 src/HexEditorGui.cpp:105
+#, fuzzy
+msgid "Save As Dump\tCTRL+ALT+S"
 msgstr "ダンプとして保存"
 
-#: src/HexEditor.cpp:1136 src/HexEditorGui.cpp:117
+#: src/HexEditor.cpp:1171 src/HexEditorGui.cpp:120
 msgid "Fill Selection"
 msgstr "選択領域を埋める"
 
-#: src/HexEditor.cpp:1138
+#: src/HexEditor.cpp:1173
 msgid "Set Selection Block Start"
 msgstr "選択ブロックの開始を設定"
 
-#: src/HexEditor.cpp:1140
+#: src/HexEditor.cpp:1175
 msgid "Set Selection Block End"
 msgstr "選択ブロックの終了を設定"
 
-#: src/HexEditor.cpp:1142
-msgid "Quick Tag"
+#: src/HexEditor.cpp:1177
+#, fuzzy
+msgid "Quick Tag\tCTRL+T"
 msgstr "クイックタグ"
 
-#: src/HexEditor.cpp:1142
+#: src/HexEditor.cpp:1177
 msgid "Creates empty tag with Random Color."
 msgstr "ランダムな色と空のタグが作成されます。"
 
-#: src/HexEditor.cpp:1143
-msgid "New Tag"
-msgstr "新しいタグ"
+#: src/HexEditor.cpp:1178
+#, fuzzy
+msgid "New Tag\tCTRL+SHIFT+T"
+msgstr "CTRL+SHIFT+C"
 
-#: src/HexEditor.cpp:1144
+#: src/HexEditor.cpp:1179
 msgid "Tag Edit"
 msgstr "タグ編集"
 
-#: src/HexEditor.cpp:1406
-msgid "Cursor Offset: "
+#: src/HexEditor.cpp:1426
+#, fuzzy
+msgid "Cursor Offset:"
 msgstr "カーソルオフセット :"
 
-#: src/HexEditor.cpp:1407
-#, c-format
-msgid "Cursor Value: %u"
+#: src/HexEditor.cpp:1427
+#, fuzzy
+msgid "Cursor Value:"
 msgstr "カーソル値 : %u"
 
-#: src/HexEditor.cpp:1413
-msgid "Selected Block: %"
+#: src/HexEditor.cpp:1429
+msgid "Selected Block: N/A"
+msgstr "選択したブロック : N/A"
+
+#: src/HexEditor.cpp:1430
+msgid "Block Size: N/A"
+msgstr "ブロックサイス : N/A"
+
+#: src/HexEditor.cpp:1432
+#, fuzzy
+msgid "Selected Block:"
 msgstr "選択したブロック : %"
 
-#: src/HexEditor.cpp:1414
-msgid "Block Size: %"
+#: src/HexEditor.cpp:1433
+#, fuzzy
+msgid "Block Size:"
 msgstr "ブロックサイス : %"
 
-#: src/HexEditor.cpp:1465
-#, c-format
+#: src/HexEditor.cpp:1504
+#, fuzzy
 msgid ""
-"Notice!: This command will increase the file size and will generate too much overhead on file save.\n"
-"How many bytes do you want to inject to location to offset location %lld?"
-msgstr "注意 : このコマンドを実行するとファイルサイズが大きくなります ファイルを保存する上で多くのオーバーヘッドが発生します。\nあなたは位置 %lld にどれだけのバイトを注入したいですか?"
+"Notice!: This command will increase the file size and will generate too much "
+"overhead on file save."
+msgstr ""
+"注意 : このコマンドを実行するとファイルサイズが大きくなります ファイルを保存"
+"する上で多くのオーバーヘッドが発生します。\n"
+"あなたは位置 %lld にどれだけのバイトを注入したいですか?"
 
-#: src/HexEditor.cpp:1466
+#: src/HexEditor.cpp:1505
+msgid "How many bytes do you want to inject to location to offset location"
+msgstr ""
+
+#: src/HexEditor.cpp:1507
 msgid "Bytes"
 msgstr "バイト"
 
-#: src/HexEditor.cpp:1466
+#: src/HexEditor.cpp:1507
 msgid "Injection!"
 msgstr "インジェクション!"
 
-#: src/HexEditor.cpp:1551
+#: src/HexEditor.cpp:1590
 msgid ""
 "WARNING:\n"
 "The text you are copying includes a null character\n"
@@ -772,1258 +886,1210 @@ msgid ""
 "\n"
 "If copying to another file in wxHexEditor you\n"
 "should copy from the Hex pane, not the text pane"
-msgstr "警告:\nあなたがコピーしているテキストはNull文字が含まれており\n(16進数で00)切り捨てられます！ \n\nあなたがwxHexEditorから別のファイルにコピーする場合は、\n16進ウィンドウではなく、テキストペインからコピーする必要があります"
+msgstr ""
+"警告:\n"
+"あなたがコピーしているテキストはNull文字が含まれており\n"
+"(16進数で00)切り捨てられます！ \n"
+"\n"
+"あなたがwxHexEditorから別のファイルにコピーする場合は、\n"
+"16進ウィンドウではなく、テキストペインからコピーする必要があります"
 
-#: src/HexEditor.cpp:1562
+#: src/HexEditor.cpp:1600
 msgid "You have no RAM to copy this data."
 msgstr "このデータをコピーするRAMがありません。"
 
-#: src/HexEditor.cpp:1567
+#: src/HexEditor.cpp:1604
 msgid ""
 "You have tried to copy more than 10 MB of data.\n"
 "Copying above 10 MB to clipboard is not allowed.\n"
 "Only internal copy buffer used!"
-msgstr "10MB以上のデータをコピーしようとしています。\n10MBを超えるクリップボードへのコピーは許可されていません \n内部でのみコピーバッファが使用されます!"
+msgstr ""
+"10MB以上のデータをコピーしようとしています。\n"
+"10MBを超えるクリップボードへのコピーは許可されていません \n"
+"内部でのみコピーバッファが使用されます!"
 
-#: src/HexEditor.cpp:1599
+#: src/HexEditor.cpp:1625
+#, fuzzy
+msgid ""
+"You have tried to copy more than 1 GB of data.\n"
+"Copying above 10 MB to clipboard is not allowed.\n"
+"Current file will be locked for further changes.\n"
+"Only internal copy mark used!"
+msgstr ""
+"10MB以上のデータをコピーしようとしています。\n"
+"10MBを超えるクリップボードへのコピーは許可されていません \n"
+"内部でのみコピーバッファが使用されます!"
+
+#: src/HexEditor.cpp:1655
 msgid "No data available at clipboad!"
 msgstr ""
 
-#: src/HexEditor.cpp:1601
+#: src/HexEditor.cpp:1657 src/HexEditor.cpp:1674
 msgid "Note: Used internal binary copy buffer at paste operation."
 msgstr ""
 
-#: src/HexEditorFrame.cpp:197
+#: src/HexEditor.cpp:1818
+#, fuzzy
+msgid "Failed to open the bus."
+msgstr "ファイルを開くことができません。"
+
+#: src/HexEditorFrame.cpp:124 src/HexEditorFrame.cpp:870
+msgid "wxHexEditor is a hex editor for HUGE files and devices."
+msgstr "wxHexEditorは巨大なファイルやデバイス用のバイナリエディタです。"
+
+#: src/HexEditorFrame.cpp:125
+msgid "Copyright (C) 2006-2012  Erdem U. Altinyurt"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:127
+msgid "This program is free software; you can redistribute it and/or"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:128
+msgid "modify it under the terms of the GNU General Public License"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:129
+msgid "as published by the Free Software Foundation version 2 of the License."
+msgstr ""
+
+#: src/HexEditorFrame.cpp:130
+msgid "This program is distributed in the hope that it will be useful,"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:131
+msgid "but WITHOUT ANY WARRANTY; without even the implied warranty of"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:132
+msgid "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:133
+msgid "GNU General Public License for more details."
+msgstr ""
+
+#: src/HexEditorFrame.cpp:135
+msgid "You should have received a copy of the GNU General Public License"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:136
+msgid "along with this program; if not, write to the Free Software"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:137
+msgid ""
+"Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, "
+"USA."
+msgstr ""
+
+#: src/HexEditorFrame.cpp:140
+msgid "mhash used under LGPL licence, Nikos Mavroyanopoulos (c) 1998-2008"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:141
+msgid "Udis86 used under BSD licence, Vivek Thampi (c) 2002-2008"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:215
 msgid "License Agreement"
 msgstr "使用許諾契約書"
 
-#: src/HexEditorFrame.cpp:293
-msgid "New File"
-msgstr "新しいファイル"
-
-#: src/HexEditorFrame.cpp:293
-msgid "New file"
-msgstr "新しいファイル"
-
-#: src/HexEditorFrame.cpp:294
-msgid "Open File"
-msgstr "ファイルを開く"
-
-#: src/HexEditorFrame.cpp:294
-msgid "Open"
-msgstr "開く"
-
-#: src/HexEditorFrame.cpp:295
-msgid "Save File"
-msgstr "ファイルの保存"
-
-#: src/HexEditorFrame.cpp:295 src/HexEditorGui.cpp:1822
-#: src/HexEditorCtrl/wxHexCtrl/TagDialogGui.cpp:59
-msgid "Save"
-msgstr "保存"
-
-#: src/HexEditorFrame.cpp:296
-msgid "SaveAs File"
-msgstr "ファイルに保存"
-
-#: src/HexEditorFrame.cpp:296
-msgid "Save as"
-msgstr "名前を付けて保存"
-
-#: src/HexEditorFrame.cpp:297
-msgid "Close File"
-msgstr "ファイルを閉じる"
-
-#: src/HexEditorFrame.cpp:297
-msgid "Close"
-msgstr "閉じる"
-
-#: src/HexEditorFrame.cpp:300
-msgid "Find and replace"
-msgstr "検索して置換"
-
-#: src/HexEditorFrame.cpp:301
-msgid "GoTo"
-msgstr "行く"
-
-#: src/HexEditorFrame.cpp:303
-msgid "Undo"
-msgstr "取り消す"
-
-#: src/HexEditorFrame.cpp:304
-msgid "Redo"
-msgstr "やり直す"
-
-#: src/HexEditorFrame.cpp:306
-msgid "Copy Block"
-msgstr "ブロックをコピー"
-
-#: src/HexEditorFrame.cpp:307
-msgid "Paste Block"
-msgstr "ブロックを貼り付"
-
-#: src/HexEditorFrame.cpp:309
-msgid "Cut Block"
-msgstr "ブロックを切り取り"
-
-#: src/HexEditorFrame.cpp:309
-msgid "Cuts selected block and copies to clipboard"
-msgstr "ブロックを選択して切り取り、クリップボードにコピー"
-
-#: src/HexEditorFrame.cpp:310
-msgid "Delete Block"
-msgstr "ブロックの削除"
-
-#: src/HexEditorFrame.cpp:310
-msgid "Deletes selected block"
-msgstr "選択したブロックを削除"
-
-#: src/HexEditorFrame.cpp:311
-msgid "Insert Block"
-msgstr "ブロックの挿入"
-
-#: src/HexEditorFrame.cpp:323 src/HexEditorFrame.cpp:324
-#: src/HexEditorGui.cpp:156
+#: src/HexEditorFrame.cpp:338 src/HexEditorGui.cpp:159
 msgid "Toolbar"
 msgstr "ツールバー"
 
-#: src/HexEditorFrame.cpp:330 src/HexEditorFrame.cpp:331
+#: src/HexEditorFrame.cpp:341
 msgid "TagPanel"
 msgstr "タグパネル"
 
-#: src/HexEditorFrame.cpp:341 src/HexEditorFrame.cpp:342
-#: src/HexEditorGui.cpp:168
+#: src/HexEditorFrame.cpp:344 src/HexEditorGui.cpp:171
 msgid "Disassembler Panel"
 msgstr "逆アセンブラパネル"
 
-#: src/HexEditorFrame.cpp:353 src/HexEditorFrame.cpp:354
+#: src/HexEditorFrame.cpp:348
 msgid "Search Results"
 msgstr "検索結果"
 
-#: src/HexEditorFrame.cpp:365 src/HexEditorFrame.cpp:366
+#: src/HexEditorFrame.cpp:352
 msgid "Comparison Results"
 msgstr "比較結果"
 
-#: src/HexEditorFrame.cpp:376 src/HexEditorFrame.cpp:377
+#: src/HexEditorFrame.cpp:355
 msgid "DataInterpreter"
 msgstr "データインタープリタ"
 
-#: src/HexEditorFrame.cpp:387 src/HexEditorFrame.cpp:388
-#: src/HexEditorGui.cpp:160
+#: src/HexEditorFrame.cpp:363 src/HexEditorGui.cpp:163
 msgid "InfoPanel"
 msgstr "情報パネル"
 
-#: src/HexEditorFrame.cpp:477
+#: src/HexEditorFrame.cpp:475
 msgid "MD5 File detected. Do you request MD5 verification?"
 msgstr "MD5ファイルが検出されました MD5の検証を要求していますか?"
 
-#: src/HexEditorFrame.cpp:477 src/HexEditorFrame.cpp:480
-#: src/HexEditorFrame.cpp:483
+#: src/HexEditorFrame.cpp:475 src/HexEditorFrame.cpp:478
+#: src/HexEditorFrame.cpp:481
 msgid "Checksum File Detected"
 msgstr "検出されたチェックサムファイル"
 
-#: src/HexEditorFrame.cpp:480
+#: src/HexEditorFrame.cpp:478
 msgid "SHA1 File detected. Do you request SHA1 verification?"
 msgstr "SHA1ファイルが検出されました SHA1の検証を要求していますか?"
 
-#: src/HexEditorFrame.cpp:483
+#: src/HexEditorFrame.cpp:481
 msgid "SHA256 File detected. Do you request SHA256 verification?"
 msgstr "SHA256ファイルが検出されました SHA256の検証を要求していますか?"
 
-#: src/HexEditorFrame.cpp:518
-msgid "Please indicate file size in decimal."
+#: src/HexEditorFrame.cpp:523
+#, fuzzy
+msgid "Please indicate file size."
 msgstr "10進数でファイルサイズを入力してください。"
 
-#: src/HexEditorFrame.cpp:519
+#: src/HexEditorFrame.cpp:523
 msgid "Enter File Size:"
 msgstr "ファイルサイズを入力 :"
 
-#: src/HexEditorFrame.cpp:526
+#: src/HexEditorFrame.cpp:532
 #, c-format
 msgid "Wrong input: %d please retry..."
 msgstr "間違った入力 : %d 再試行してください..."
 
-#: src/HexEditorFrame.cpp:530 src/HexEditorFrame.cpp:588
-msgid "Choose a file for save as"
-msgstr "名前を付けて保存するファイルを選択してください"
-
-#: src/HexEditorFrame.cpp:542
+#: src/HexEditorFrame.cpp:548
 msgid "File cannot create!"
 msgstr "ファイルが作成できません!"
 
-#: src/HexEditorFrame.cpp:558
+#: src/HexEditorFrame.cpp:565
 msgid "Choose a file for editing"
 msgstr "編集するファイルを選択してください"
 
-#: src/HexEditorFrame.cpp:608
+#: src/HexEditorFrame.cpp:607
 msgid "Choose a file for import TAGs"
 msgstr "インポートタグ用のファイルを選択してください"
 
-#: src/HexEditorFrame.cpp:616
-msgid "TAGS cannot be imported from "
+#: src/HexEditorFrame.cpp:615 src/HexEditorFrame.cpp:646
+#, fuzzy
+msgid "TAGS cannot be imported from"
 msgstr "タグからインポートすることはできません"
 
-#: src/HexEditorFrame.cpp:632
-msgid "TAGs cannot be exported to "
+#: src/HexEditorFrame.cpp:631
+#, fuzzy
+msgid "TAGs cannot be exported to"
 msgstr "タグにエクスポートすることはできません"
 
-#: src/HexEditorFrame.cpp:636
+#: src/HexEditorFrame.cpp:634
 msgid "There is no TAGs to Export in current active file!"
 msgstr "現在アクティブなファイルにエクスポートするタグがありません!"
 
-#: src/HexEditorFrame.cpp:692
+#: src/HexEditorFrame.cpp:638
+#, fuzzy
+msgid "Choose a file for import template/TAGs to cursor offset"
+msgstr "インポートタグ用のファイルを選択してください"
+
+#: src/HexEditorFrame.cpp:741
 msgid "Please enter process identification number."
 msgstr "プロセスIDを入力してください。"
 
-#: src/HexEditorFrame.cpp:692
+#: src/HexEditorFrame.cpp:741
 msgid "Enter PID:"
 msgstr "プロセスIDを入力 :"
 
-#: src/HexEditorFrame.cpp:692 src/HexEditorGui.cpp:234
+#: src/HexEditorFrame.cpp:741 src/HexEditorGui.cpp:245
 msgid "Open Process RAM"
 msgstr "プロセスのRAMを開く"
 
-#: src/HexEditorFrame.cpp:721
+#: src/HexEditorFrame.cpp:767
 msgid "Please restart program for changes."
 msgstr "変更を有効にするためにプログラムを再起動してください。"
 
-#: src/HexEditorFrame.cpp:742
+#: src/HexEditorFrame.cpp:786
 msgid "This mode will write changes every change to file DIRECTLY."
 msgstr "このモードでは、すべての変更内容を直接ファイルに書き込みます。"
 
-#: src/HexEditorFrame.cpp:742
+#: src/HexEditorFrame.cpp:786
 msgid "Warning!"
 msgstr "警告!"
 
-#: src/HexEditorFrame.cpp:826
-msgid "wxHexEditor is a hex editor for HUGE files and devices."
-msgstr "wxHexEditorは巨大なファイルやデバイス用のバイナリエディタです。"
-
-#: src/HexEditorFrame.cpp:935
+#: src/HexEditorFrame.cpp:979
 msgid "You needed administration privileges to see available devices"
 msgstr "利用可能なデバイスを表示するには管理者権限が必要です"
 
-#: src/HexEditorFrame.cpp:1210
-msgid "Cannot open dropped file: "
+#: src/HexEditorFrame.cpp:1280
+#, fuzzy
+msgid "Cannot open dropped file:"
 msgstr "ドロップされたファイルを開くことができません :"
 
-#: src/HexEditorFrame.cpp:1229 src/HexEditorGui.cpp:1032
+#: src/HexEditorFrame.cpp:1298 src/HexEditorGui.cpp:1221
 #, c-format
 msgid "New wxHexEditor version %s is available!"
 msgstr "wxHexEditor バージョン %s が利用可能です!"
 
-#: src/HexEditorGui.cpp:29
-msgid "&New"
-msgstr "新規"
-
-#: src/HexEditorGui.cpp:29
-msgid "CTRL+N"
+#: src/HexEditorGui.cpp:28
+#, fuzzy
+msgid "&New\tCTRL+N"
 msgstr "CTRL+N"
 
-#: src/HexEditorGui.cpp:29
+#: src/HexEditorGui.cpp:28
 msgid "Creates a new file"
 msgstr "新しいファイルを作成"
 
-#: src/HexEditorGui.cpp:33
-msgid "&Open"
-msgstr "開く"
-
-#: src/HexEditorGui.cpp:33
-msgid "CTRL+O"
+#: src/HexEditorGui.cpp:32
+#, fuzzy
+msgid "&Open\tCTRL+O"
 msgstr "CTRL+O"
 
-#: src/HexEditorGui.cpp:33
+#: src/HexEditorGui.cpp:32
 msgid "Open a file"
 msgstr "ファイルを開く"
 
-#: src/HexEditorGui.cpp:37
+#: src/HexEditorGui.cpp:36
 msgid "Open &Recent"
 msgstr "最近使ったファイルを開く"
 
-#: src/HexEditorGui.cpp:39
+#: src/HexEditorGui.cpp:38
 msgid "No Recent File"
 msgstr "最近のファイルがありません"
 
-#: src/HexEditorGui.cpp:46
-msgid "&Save"
-msgstr "保存"
-
-#: src/HexEditorGui.cpp:46
-msgid "CTRL+S"
+#: src/HexEditorGui.cpp:45
+#, fuzzy
+msgid "&Save\tCTRL+S"
 msgstr "CTRL+S"
 
-#: src/HexEditorGui.cpp:46
+#: src/HexEditorGui.cpp:45
 msgid "Save modifications"
 msgstr "変更を保存"
 
-#: src/HexEditorGui.cpp:51
-msgid "Save &As"
-msgstr "名前を付けて保存"
-
-#: src/HexEditorGui.cpp:51
-msgid "SHIFT+CTRL+S"
+#: src/HexEditorGui.cpp:50
+#, fuzzy
+msgid "Save As\tSHIFT+CTRL+S"
 msgstr "SHIFT+CTRL+S"
 
-#: src/HexEditorGui.cpp:51
+#: src/HexEditorGui.cpp:50
 msgid "Save current file as..."
 msgstr "現在のファイルを名前を付けて保存"
 
-#: src/HexEditorGui.cpp:56
-msgid "&Close"
+#: src/HexEditorGui.cpp:55
+#, fuzzy
+msgid "&Close\tCTRL+W"
 msgstr "閉じる"
 
-#: src/HexEditorGui.cpp:56
-msgid "CTRL+W"
-msgstr "CTRL+W"
-
-#: src/HexEditorGui.cpp:56
+#: src/HexEditorGui.cpp:55
 msgid "Close current file"
 msgstr "現在のファイルを閉じる"
 
-#: src/HexEditorGui.cpp:63
+#: src/HexEditorGui.cpp:62
 msgid "Import TAGs"
 msgstr "タグのインポート"
 
-#: src/HexEditorGui.cpp:67
+#: src/HexEditorGui.cpp:66
 msgid "Export TAGs"
 msgstr "タグのエクスポート"
 
-#: src/HexEditorGui.cpp:73
-msgid "&Quit"
-msgstr "終了"
+#: src/HexEditorGui.cpp:70
+#, fuzzy
+msgid "Import Template"
+msgstr "タグのインポート"
 
-#: src/HexEditorGui.cpp:73
-msgid "CTRL+Q"
+#: src/HexEditorGui.cpp:76
+#, fuzzy
+msgid "&Quit\tCTRL+Q"
 msgstr "CTRL+Q"
 
-#: src/HexEditorGui.cpp:73
+#: src/HexEditorGui.cpp:76 src/HexEditorCtrl/wxHexCtrl/main.cpp:43
 msgid "Quit the application"
 msgstr "アプリケーションを終了する"
 
-#: src/HexEditorGui.cpp:76
+#: src/HexEditorGui.cpp:79 src/HexEditorCtrl/wxHexCtrl/main.cpp:44
 msgid "&File"
 msgstr "ファイル"
 
-#: src/HexEditorGui.cpp:80
-msgid "&Undo"
-msgstr "取り消す"
-
-#: src/HexEditorGui.cpp:80
-msgid "CTRL+Z"
+#: src/HexEditorGui.cpp:83
+#, fuzzy
+msgid "&Undo\tCTRL+Z"
 msgstr "CTRL+Z"
 
-#: src/HexEditorGui.cpp:80
+#: src/HexEditorGui.cpp:83
 msgid "Undo last operation"
 msgstr "最後の操作を元に戻す"
 
-#: src/HexEditorGui.cpp:85
-msgid "&Redo"
-msgstr "やり直し"
-
-#: src/HexEditorGui.cpp:85
-msgid "CTRL+Y"
+#: src/HexEditorGui.cpp:88
+#, fuzzy
+msgid "&Redo\tCTRL+Y"
 msgstr "CTRL+Y"
 
-#: src/HexEditorGui.cpp:85
+#: src/HexEditorGui.cpp:88
 msgid "Reverts last undo"
 msgstr "最後の元に戻すを取り消す"
 
-#: src/HexEditorGui.cpp:92
-msgid "CTRL+C"
+#: src/HexEditorGui.cpp:95
+#, fuzzy
+msgid "Copy\tCTRL+C"
 msgstr "CTRL+C"
 
-#: src/HexEditorGui.cpp:92
+#: src/HexEditorGui.cpp:95
 msgid "Copies selection"
 msgstr "選択領域をコピー"
 
-#: src/HexEditorGui.cpp:97
-msgid "Copy As"
-msgstr "形式を指定してコピー"
-
-#: src/HexEditorGui.cpp:97
-msgid "CTRL+SHIFT+C"
+#: src/HexEditorGui.cpp:100
+#, fuzzy
+msgid "Copy As\tCTRL+SHIFT+C"
 msgstr "CTRL+SHIFT+C"
 
-#: src/HexEditorGui.cpp:97
+#: src/HexEditorGui.cpp:100
 msgid "Copies selection in special format"
 msgstr "特殊な形式で選択領域をコピー"
 
-#: src/HexEditorGui.cpp:102
-msgid "CTRL+ALT+S"
-msgstr "CTRL+ALT+S"
-
-#: src/HexEditorGui.cpp:102
+#: src/HexEditorGui.cpp:105
 msgid "Save selections as a file"
 msgstr "ファイルとして選択を保存"
 
-#: src/HexEditorGui.cpp:107
-msgid "CTRL+X"
+#: src/HexEditorGui.cpp:110
+#, fuzzy
+msgid "Cut\tCTRL+X"
 msgstr "CTRL+X"
 
-#: src/HexEditorGui.cpp:107
+#: src/HexEditorGui.cpp:110
 msgid "Cuts a selection"
 msgstr "選択範囲を切り取ります"
 
-#: src/HexEditorGui.cpp:112
-msgid "CTRL+V"
+#: src/HexEditorGui.cpp:115
+#, fuzzy
+msgid "Paste\tCTRL+V"
 msgstr "CTRL+V"
 
-#: src/HexEditorGui.cpp:112
+#: src/HexEditorGui.cpp:115
 msgid "Paste clipboard to cursor location"
 msgstr "カーソルの位置にクリップボードの内容を貼り付け"
 
-#: src/HexEditorGui.cpp:117
+#: src/HexEditorGui.cpp:120
 msgid "Fill selection blocks"
 msgstr "選択したブロックを埋める"
 
-#: src/HexEditorGui.cpp:122
+#: src/HexEditorGui.cpp:125
 msgid "Deletes selection"
 msgstr "選択範囲を削除"
 
-#: src/HexEditorGui.cpp:127
+#: src/HexEditorGui.cpp:130
 msgid "Inserts new bytes to cursor location"
 msgstr "カーソル位置に新しいバイトを挿入します"
 
-#: src/HexEditorGui.cpp:134
-msgid "CTRL+F"
+#: src/HexEditorGui.cpp:137
+#, fuzzy
+msgid "Find\tCTRL+F"
 msgstr "CTRL+F"
 
-#: src/HexEditorGui.cpp:139
-msgid "CTRL+R"
-msgstr "CTRL+R"
+#: src/HexEditorGui.cpp:142
+#, fuzzy
+msgid "Replace\tCTRL+R"
+msgstr "置換"
 
-#: src/HexEditorGui.cpp:144
-msgid "CTRL+G"
-msgstr "CTRL+G"
+#: src/HexEditorGui.cpp:147
+#, fuzzy
+msgid "Go to Offset\tCTRL+G"
+msgstr "オフセットへ行く"
 
-#: src/HexEditorGui.cpp:144
+#: src/HexEditorGui.cpp:147
 msgid "Branches the given location"
 msgstr "ブランチは指定された位置"
 
-#: src/HexEditorGui.cpp:148
+#: src/HexEditorGui.cpp:151
 msgid "&Edit"
 msgstr "編集"
 
-#: src/HexEditorGui.cpp:152
+#: src/HexEditorGui.cpp:155
 msgid "Data Interpreter"
 msgstr "データインタープリタ"
 
-#: src/HexEditorGui.cpp:164
+#: src/HexEditorGui.cpp:167
 msgid "TAG Panel"
 msgstr "タグパネル"
 
-#: src/HexEditorGui.cpp:172
+#: src/HexEditorGui.cpp:175
 msgid "Search Panel"
 msgstr "検索パネル"
 
-#: src/HexEditorGui.cpp:176
+#: src/HexEditorGui.cpp:179
 msgid "Comparison Panel"
 msgstr "比較パネル"
 
-#: src/HexEditorGui.cpp:182
+#: src/HexEditorGui.cpp:185
 msgid "Zebra Striping"
 msgstr "ゼブラストライプ"
 
-#: src/HexEditorGui.cpp:188
+#: src/HexEditorGui.cpp:191
 msgid "Offset Control"
 msgstr "オフセットコントロール"
 
-#: src/HexEditorGui.cpp:193
+#: src/HexEditorGui.cpp:196
 msgid "Hex Control"
 msgstr "16進数コントロール"
 
-#: src/HexEditorGui.cpp:198
+#: src/HexEditorGui.cpp:201
 msgid "Text Control"
 msgstr "テキストコントロール"
 
-#: src/HexEditorGui.cpp:202
+#: src/HexEditorGui.cpp:205
 msgid "&View"
 msgstr "表示"
 
-#: src/HexEditorGui.cpp:214
+#: src/HexEditorGui.cpp:217
 msgid "XORView Thru"
 msgstr "XORView スルー"
 
-#: src/HexEditorGui.cpp:214
+#: src/HexEditorGui.cpp:217
 msgid "View your XOR encrypted file without decrypting!"
 msgstr "復号化せずにXOR暗号化されたファイルを表示します!"
 
-#: src/HexEditorGui.cpp:217
+#: src/HexEditorGui.cpp:221
+#, fuzzy
+msgid "Hex2Color Mode"
+msgstr "16進数色 :"
+
+#: src/HexEditorGui.cpp:221
+msgid "Colorize HEX values with representing colors."
+msgstr ""
+
+#: src/HexEditorGui.cpp:224
 msgid "Tools"
 msgstr "ツール"
 
-#: src/HexEditorGui.cpp:221
+#: src/HexEditorGui.cpp:228
 msgid "Open RAM Device"
 msgstr "RAMデバイスを開く"
 
-#: src/HexEditorGui.cpp:226
+#: src/HexEditorGui.cpp:233
+msgid "Open Memory SPD"
+msgstr ""
+
+#: src/HexEditorGui.cpp:233
+msgid "Allow to edit Memory SPD values"
+msgstr ""
+
+#: src/HexEditorGui.cpp:237
 msgid "Open Disk Device"
 msgstr "ディスクデバイスを開く"
 
-#: src/HexEditorGui.cpp:228
+#: src/HexEditorGui.cpp:239
 msgid "N/A on this OS (yet)"
 msgstr "不明なOS (まだ)"
 
-#: src/HexEditorGui.cpp:241
+#: src/HexEditorGui.cpp:252
 msgid "Device Image Tools"
 msgstr "デバイスイメージツール"
 
-#: src/HexEditorGui.cpp:243 src/HexEditorGui.cpp:1918
+#: src/HexEditorGui.cpp:254 src/HexEditorGui.cpp:2082
 msgid "Backup"
 msgstr "バックアップ"
 
-#: src/HexEditorGui.cpp:247 src/HexEditorGui.cpp:1980
+#: src/HexEditorGui.cpp:258 src/HexEditorGui.cpp:2138
 msgid "Restore"
 msgstr "復元"
 
-#: src/HexEditorGui.cpp:251 src/HexEditorGui.cpp:2041
+#: src/HexEditorGui.cpp:262 src/HexEditorGui.cpp:2193
 msgid "Erase"
 msgstr "消去"
 
-#: src/HexEditorGui.cpp:256
+#: src/HexEditorGui.cpp:267
 msgid "Devices"
 msgstr "デバイス"
 
-#: src/HexEditorGui.cpp:260
+#: src/HexEditorGui.cpp:271
 msgid "File Mode"
 msgstr "ファイルモード"
 
-#: src/HexEditorGui.cpp:262
+#: src/HexEditorGui.cpp:273
 msgid "Read Only"
 msgstr "読み取り専用"
 
-#: src/HexEditorGui.cpp:268
+#: src/HexEditorGui.cpp:279
 msgid "Writeable"
 msgstr "書き込み可能"
 
-#: src/HexEditorGui.cpp:273
+#: src/HexEditorGui.cpp:284
 msgid "Direct Write"
 msgstr "直接書き込み"
 
-#: src/HexEditorGui.cpp:283 src/HexEditorGui.cpp:912
+#: src/HexEditorGui.cpp:294 src/HexEditorGui.cpp:1108
 msgid "Options"
 msgstr "オプション"
 
-#: src/HexEditorGui.cpp:287
+#: src/HexEditorGui.cpp:298
 msgid "Donate"
 msgstr "寄付"
 
-#: src/HexEditorGui.cpp:287
+#: src/HexEditorGui.cpp:298
 msgid "Donate some money to author as a return!"
 msgstr "作者へのリターンとしていくらかのお金を寄付してください!"
 
-#: src/HexEditorGui.cpp:291
+#: src/HexEditorGui.cpp:302
 msgid "Wiki"
 msgstr ""
 
-#: src/HexEditorGui.cpp:291
+#: src/HexEditorGui.cpp:302
 msgid "Documentation page of wxHexEditor"
 msgstr ""
 
-#: src/HexEditorGui.cpp:295
+#: src/HexEditorGui.cpp:306
 msgid "Bug Reporting"
 msgstr "バグ報告"
 
-#: src/HexEditorGui.cpp:295
+#: src/HexEditorGui.cpp:306
 msgid "Report bugs for smashing them!"
 msgstr "バグを粉々に砕くためにバグを報告してください!"
 
-#: src/HexEditorGui.cpp:299
-msgid "&About"
+#: src/HexEditorGui.cpp:310 src/HexEditorCtrl/wxHexCtrl/main.cpp:48
+#, fuzzy
+msgid "&About\tF1"
 msgstr "このソフトウェアについて"
 
-#: src/HexEditorGui.cpp:299
-msgid "F1"
-msgstr "F1"
-
-#: src/HexEditorGui.cpp:299
+#: src/HexEditorGui.cpp:310 src/HexEditorCtrl/wxHexCtrl/main.cpp:48
 msgid "Show info about this application"
 msgstr "このアプリケーションに関する情報を表示する"
 
-#: src/HexEditorGui.cpp:302
+#: src/HexEditorGui.cpp:313 src/HexEditorCtrl/wxHexCtrl/main.cpp:49
 msgid "&Help"
 msgstr "ヘルプ"
 
-#: src/HexEditorGui.cpp:460
+#: src/HexEditorGui.cpp:318
+msgid "tool"
+msgstr ""
+
+#: src/HexEditorGui.cpp:318
+msgid "New file"
+msgstr "新しいファイル"
+
+#: src/HexEditorGui.cpp:320
+msgid "Open"
+msgstr "開く"
+
+#: src/HexEditorGui.cpp:322 src/HexEditorGui.cpp:1988
+#: src/HexEditorCtrl/wxHexCtrl/TagDialogGui.cpp:59
+msgid "Save"
+msgstr "保存"
+
+#: src/HexEditorGui.cpp:324
+msgid "Save as"
+msgstr "名前を付けて保存"
+
+#: src/HexEditorGui.cpp:326
+msgid "Close"
+msgstr "閉じる"
+
+#: src/HexEditorGui.cpp:332
+#, fuzzy
+msgid "Find and Replace"
+msgstr "検索して置換"
+
+#: src/HexEditorGui.cpp:338
+msgid "Undo"
+msgstr "取り消す"
+
+#: src/HexEditorGui.cpp:340
+msgid "Redo"
+msgstr "やり直す"
+
+#: src/HexEditorGui.cpp:348
+#, fuzzy
+msgid "Cut selected block and copies to clipboard"
+msgstr "ブロックを選択して切り取り、クリップボードにコピー"
+
+#: src/HexEditorGui.cpp:350
+#, fuzzy
+msgid "Delete selected block"
+msgstr "選択したブロックを削除"
+
+#: src/HexEditorGui.cpp:352
+#, fuzzy
+msgid "Insert block"
+msgstr "ブロックの挿入"
+
+#: src/HexEditorGui.cpp:491
 msgid "Unsigned"
 msgstr "符号なし"
 
-#: src/HexEditorGui.cpp:461
-msgid "Sans"
-msgstr "無し"
-
-#: src/HexEditorGui.cpp:465
+#: src/HexEditorGui.cpp:496
 msgid "Big Endian"
 msgstr "ビッグエンディアン"
 
-#: src/HexEditorGui.cpp:478
+#: src/HexEditorGui.cpp:509
 msgid "Binary"
 msgstr "バイナリ"
 
-#: src/HexEditorGui.cpp:490
-msgid "00000000"
-msgstr "00000000"
-
-#: src/HexEditorGui.cpp:500
+#: src/HexEditorGui.cpp:529
 msgid "Press enter to make changes!"
 msgstr "変更を加えるためにEnterキーを押してください!"
 
-#: src/HexEditorGui.cpp:504
+#: src/HexEditorGui.cpp:533 src/HexPanels.cpp:512
 msgid "Edit"
 msgstr "編集"
 
-#: src/HexEditorGui.cpp:506
+#: src/HexEditorGui.cpp:535
 msgid "Allow editing by Data Interpreter Panel"
 msgstr "データインタープリタパネルで編集が可能です"
 
-#: src/HexEditorGui.cpp:513
-msgid "8 bit"
-msgstr "8 bit"
-
-#: src/HexEditorGui.cpp:519 src/HexEditorGui.cpp:530 src/HexEditorGui.cpp:541
-#: src/HexEditorGui.cpp:552 src/HexEditorGui.cpp:563 src/HexEditorGui.cpp:574
-msgid "0"
-msgstr "0"
-
-#: src/HexEditorGui.cpp:524
-msgid "16 bit"
-msgstr "16 bit"
-
-#: src/HexEditorGui.cpp:535
-msgid "32 bit"
-msgstr "32 bit"
-
-#: src/HexEditorGui.cpp:546
-msgid "64 bit"
-msgstr "64 bit"
-
-#: src/HexEditorGui.cpp:557
-msgid "Float"
-msgstr "Float"
-
-#: src/HexEditorGui.cpp:568
-msgid "Double"
-msgstr "Double"
-
-#: src/HexEditorGui.cpp:624
-msgid "Clear"
-msgstr "クリア"
-
-#: src/HexEditorGui.cpp:675 src/HexEditorGui.cpp:684
-msgid "INTEL"
-msgstr "INTEL"
-
-#: src/HexEditorGui.cpp:675
-msgid "AMD"
-msgstr "AMD"
-
-#: src/HexEditorGui.cpp:680
-msgid "CPU Vendor"
-msgstr "CPUのベンダ"
-
-#: src/HexEditorGui.cpp:684
-msgid "AT&T"
-msgstr "AT&T"
-
-#: src/HexEditorGui.cpp:688
-msgid "Assembly Type"
-msgstr "アセンブリの種類"
-
-#: src/HexEditorGui.cpp:692
-msgid "16 Bit"
-msgstr "16 Bit"
-
-#: src/HexEditorGui.cpp:692
-msgid "32 Bit"
-msgstr "32 Bit"
-
-#: src/HexEditorGui.cpp:692
-msgid "64 Bit"
-msgstr "64 Bit"
-
-#: src/HexEditorGui.cpp:696
-msgid "Disassembly Bit Mode"
-msgstr "逆アセンブリ ビットモード"
-
-#: src/HexEditorGui.cpp:748 src/HexEditorGui.cpp:749 src/HexEditorGui.cpp:750
-#: src/HexEditorGui.cpp:751 src/HexEditorGui.cpp:752 src/HexEditorGui.cpp:753
-#: src/HexEditorGui.cpp:754 src/HexEditorGui.cpp:755 src/HexEditorGui.cpp:756
-#: src/HexEditorGui.cpp:757 src/HexEditorGui.cpp:863 src/HexEditorGui.cpp:864
-#: src/HexEditorGui.cpp:865 src/HexEditorGui.cpp:866 src/HexEditorGui.cpp:867
-#: src/HexEditorGui.cpp:868 src/HexEditorGui.cpp:869 src/HexEditorGui.cpp:870
-#: src/HexEditorGui.cpp:871 src/HexEditorGui.cpp:872 src/HexEditorGui.cpp:882
-#: src/HexEditorGui.cpp:883 src/HexEditorGui.cpp:884 src/HexEditorGui.cpp:885
-#: src/HexEditorGui.cpp:886 src/HexEditorGui.cpp:887 src/HexEditorGui.cpp:888
-#: src/HexEditorGui.cpp:889 src/HexEditorGui.cpp:890 src/HexEditorGui.cpp:891
-msgid " "
-msgstr " "
-
-#: src/HexEditorGui.cpp:760
-msgid "Decimal"
-msgstr "10進数"
-
-#: src/HexEditorGui.cpp:764 src/HexEditorGui.cpp:905 src/HexEditorGui.cpp:1606
-msgid "Hex"
-msgstr "16進数"
-
-#: src/HexEditorGui.cpp:773
-msgid "Previous Sector"
-msgstr "前のセクタ"
-
-#: src/HexEditorGui.cpp:778
-msgid "Next Sector"
-msgstr "次のセクタ"
-
-#: src/HexEditorGui.cpp:789
-msgid "From beginning"
-msgstr "最初から"
-
-#: src/HexEditorGui.cpp:789
-msgid "From here"
-msgstr "ここから"
-
-#: src/HexEditorGui.cpp:789
-msgid "From end"
-msgstr "端から"
-
-#: src/HexEditorGui.cpp:791
-msgid "Type of branch"
-msgstr "ブランチの種類"
-
-#: src/HexEditorGui.cpp:795
-msgid "Go!"
-msgstr "ゴー!"
-
-#: src/HexEditorGui.cpp:858
-msgid "Search: "
-msgstr "検索 :"
-
-#: src/HexEditorGui.cpp:875
-msgid "Replace: "
-msgstr "置換 :"
-
-#: src/HexEditorGui.cpp:905
-msgid "Text"
-msgstr "テキスト"
-
-#: src/HexEditorGui.cpp:907
-msgid "Search as"
-msgstr "検索対象"
-
-#: src/HexEditorGui.cpp:914
-msgid "Match Case"
-msgstr "大文字と小文字を区別する"
-
-#: src/HexEditorGui.cpp:917
-msgid "Search backwards"
-msgstr "後方検索"
-
-#: src/HexEditorGui.cpp:920
-msgid "Wrap around"
-msgstr "ラップアラウンド"
-
-#: src/HexEditorGui.cpp:923
-msgid "As UTF-8"
-msgstr "UTF-8として"
-
-#: src/HexEditorGui.cpp:942
-msgid "Find All"
-msgstr "すべて検索"
-
-#: src/HexEditorGui.cpp:945
-msgid "Find Some Bytes"
-msgstr "一部のバイトを検索"
-
-#: src/HexEditorGui.cpp:946
-msgid ""
-"This function finds some different values at file. Usefull for finding non-"
-"null sections at disks."
-msgstr "この関数はファイルの異なった値を検索します ディスクにnull以外の部分を見つけるのに便利。"
-
-#: src/HexEditorGui.cpp:960
-msgid "Replace All"
-msgstr "すべて置換"
-
-#: src/HexEditorGui.cpp:965 src/HexEditorGui.cpp:1168
-#: src/HexEditorGui.cpp:1375 src/HexEditorGui.cpp:1549
-#: src/HexEditorGui.cpp:1618 src/HexEditorGui.cpp:1819
-#: src/HexEditorGui.cpp:1915 src/HexEditorGui.cpp:1977
-#: src/HexEditorGui.cpp:2038 src/HexEditorCtrl/wxHexCtrl/TagDialogGui.cpp:53
-msgid "Cancel"
-msgstr "キャンセル"
-
-#: src/HexEditorGui.cpp:1036
-msgid "Download new wxHexEditor"
-msgstr "新しいwxHexEditorをダウンロード"
-
-#: src/HexEditorGui.cpp:1036
-msgid "http://www.wxhexeditor.org"
-msgstr ""
-
-#: src/HexEditorGui.cpp:1039
-msgid "Do not show this again."
-msgstr "これを再び表示しない。"
-
-#: src/HexEditorGui.cpp:1074
-msgid "File #1"
-msgstr "ファイル #1"
-
-#: src/HexEditorGui.cpp:1078 src/HexEditorGui.cpp:1085
-#: src/HexEditorGui.cpp:1146 src/HexEditorGui.cpp:1240
-#: src/HexEditorGui.cpp:1906 src/HexEditorGui.cpp:1959
-msgid "Select a file"
-msgstr "ファイルを選択します"
-
-#: src/HexEditorGui.cpp:1078 src/HexEditorGui.cpp:1085
-#: src/HexEditorGui.cpp:1240 src/HexEditorGui.cpp:1906
-#: src/HexEditorGui.cpp:1959
-msgid "*"
-msgstr "*"
-
-#: src/HexEditorGui.cpp:1081
-msgid "File #2"
-msgstr "ファイル #2"
-
-#: src/HexEditorGui.cpp:1092
-msgid "Search For"
-msgstr "検索対象"
-
-#: src/HexEditorGui.cpp:1094
-msgid "Different bytes"
-msgstr "別のバイト"
-
-#: src/HexEditorGui.cpp:1098
-msgid "Same bytes"
-msgstr "同じバイト"
-
-#: src/HexEditorGui.cpp:1107
-msgid "Stop comparison after"
-msgstr "後の比較を停止する"
-
-#: src/HexEditorGui.cpp:1115
-msgid "hits"
-msgstr "ヒット"
-
-#: src/HexEditorGui.cpp:1125
-msgid "Merge sections if close as"
-msgstr "マージセクションを閉じた場合"
-
-#: src/HexEditorGui.cpp:1133
-msgid "bytes"
-msgstr "バイト"
-
-#: src/HexEditorGui.cpp:1143
-msgid "Save Results to File"
-msgstr "結果をファイルに保存"
-
-#: src/HexEditorGui.cpp:1146
-msgid "*.txt"
-msgstr "*.txt"
-
-#: src/HexEditorGui.cpp:1157
-msgid "Connect files for scrolling"
-msgstr "スクロールするのにファイルを接続"
-
-#: src/HexEditorGui.cpp:1158
-msgid ""
-"With this option enabled, compared files will always show same address "
-"location."
-msgstr "このオプションを有効にすると比較したファイルは常に同じアドレスが表示されます。"
-
-#: src/HexEditorGui.cpp:1171
-msgid "Compare"
-msgstr "比較する"
-
-#: src/HexEditorGui.cpp:1228
-msgid "File To Hash:"
-msgstr "計算するファイル :"
-
-#: src/HexEditorGui.cpp:1235
-msgid "Current File"
-msgstr "現在のファイル"
-
-#: src/HexEditorGui.cpp:1253
-msgid "MD"
-msgstr "MD"
-
-#: src/HexEditorGui.cpp:1255
-msgid "MD2 (slow!)"
-msgstr "MD2 (遅い!)"
-
-#: src/HexEditorGui.cpp:1258
-msgid "MD4"
-msgstr "MD4"
-
-#: src/HexEditorGui.cpp:1261
-msgid "MD5"
-msgstr "MD5"
-
-#: src/HexEditorGui.cpp:1268
-msgid "SHA"
-msgstr "SHA"
-
-#: src/HexEditorGui.cpp:1270
-msgid "SHA1"
-msgstr "SHA1"
-
-#: src/HexEditorGui.cpp:1273
-msgid "SHA224"
-msgstr "SHA224"
-
-#: src/HexEditorGui.cpp:1276
-msgid "SHA256"
-msgstr "SHA256"
-
-#: src/HexEditorGui.cpp:1279
-msgid "SHA384"
-msgstr "SHA384"
-
-#: src/HexEditorGui.cpp:1282
-msgid "SHA512"
-msgstr "SHA512"
-
-#: src/HexEditorGui.cpp:1289
-msgid "RipeMD"
-msgstr "RipeMD"
-
-#: src/HexEditorGui.cpp:1291
-msgid "RipeMD128"
-msgstr "RipeMD128"
-
-#: src/HexEditorGui.cpp:1294
-msgid "RipeMD160"
-msgstr "RipeMD160"
-
-#: src/HexEditorGui.cpp:1297
-msgid "RipeMD256"
-msgstr "RipeMD256"
-
-#: src/HexEditorGui.cpp:1300
-msgid "RipeMD320"
-msgstr "RipeMD320"
-
-#: src/HexEditorGui.cpp:1307
-msgid "HAVAL"
-msgstr "HAVAL"
-
-#: src/HexEditorGui.cpp:1309
-msgid "HAVAL128"
-msgstr "HAVAL128"
-
-#: src/HexEditorGui.cpp:1312
-msgid "HAVAL160"
-msgstr "HAVAL160"
-
-#: src/HexEditorGui.cpp:1315
-msgid "HAVAL192"
-msgstr "HAVAL192"
-
-#: src/HexEditorGui.cpp:1318
-msgid "HAVAL224"
-msgstr "HAVAL224"
-
-#: src/HexEditorGui.cpp:1321
-msgid "HAVAL256"
-msgstr "HAVAL256"
-
-#: src/HexEditorGui.cpp:1328
-msgid "TIGER"
-msgstr "TIGER"
-
-#: src/HexEditorGui.cpp:1330
-msgid "TIGER128"
-msgstr "TIGER128"
-
-#: src/HexEditorGui.cpp:1333
-msgid "TIGER160"
-msgstr "TIGER160"
-
-#: src/HexEditorGui.cpp:1336
-msgid "TIGER192"
-msgstr "TIGER192"
-
-#: src/HexEditorGui.cpp:1343
-msgid "Others"
-msgstr "その他"
-
-#: src/HexEditorGui.cpp:1345
-msgid "ADLER32"
-msgstr "ADLER32"
-
-#: src/HexEditorGui.cpp:1348
-msgid "CRC32"
-msgstr "CRC32"
-
-#: src/HexEditorGui.cpp:1351
-msgid "CRC32B"
-msgstr "CRC32B"
-
-#: src/HexEditorGui.cpp:1354
-msgid "WHIRLPOOL"
-msgstr "WHIRLPOOL"
-
-#: src/HexEditorGui.cpp:1357
-msgid "GOST"
-msgstr "GOST"
-
-#: src/HexEditorGui.cpp:1360
-msgid "SNEFRU128"
-msgstr "SNEFRU128"
-
-#: src/HexEditorGui.cpp:1363
-msgid "SNEFRU256"
-msgstr "SNEFRU256"
-
-#: src/HexEditorGui.cpp:1378
-msgid "Calculate"
-msgstr "計算する"
-
-#: src/HexEditorGui.cpp:1478
-msgid "Copy As :"
-msgstr "コピー :"
-
-#: src/HexEditorGui.cpp:1482
-msgid "Full Text"
-msgstr "全文"
-
-#: src/HexEditorGui.cpp:1482
-msgid "Special Hex"
-msgstr "特殊16進数"
-
-#: src/HexEditorGui.cpp:1482
-msgid "Internet"
-msgstr "インターネット"
-
-#: src/HexEditorGui.cpp:1482
-msgid "C/C++ Source"
-msgstr "C/C++ ソース"
-
-#: src/HexEditorGui.cpp:1482
-msgid "Assembler Source"
-msgstr "アセンブラソース"
-
-#: src/HexEditorGui.cpp:1488
-msgid "Option:"
-msgstr "オプション :"
-
-#: src/HexEditorGui.cpp:1508
-msgid "As BigEndian"
-msgstr "ビッグエンディアンとして"
-
-#: src/HexEditorGui.cpp:1514
-msgid "Bytes Per Line"
-msgstr "行あたりのバイト数"
-
-#: src/HexEditorGui.cpp:1516
-msgid "16"
-msgstr "16"
-
-#: src/HexEditorGui.cpp:1528
-msgid "Include Offset Part"
-msgstr "オフセット部を含める"
-
-#: src/HexEditorGui.cpp:1532
-msgid "Include Hex Part"
-msgstr "16進数を一部を含む"
-
-#: src/HexEditorGui.cpp:1536
-msgid "Include Text Part"
-msgstr "テキストを一部含む"
-
-#: src/HexEditorGui.cpp:1591
-msgid ""
-"For switching XORView Thru mode, all Undo&Redo buffer will reset and non-saved changes will discarded.\n"
-"Also you can't use methods that changes file size (like delete and inject) with XORView Thru mode enabled."
-msgstr "XORViewスルーモードに切り替えるために、全ての\"元に戻す\"や\"やり直し\"がリセットされ、未保存の変更は破棄されます。\nまた、XORViewスルーモードが有効になっている間、ファイルサイズを変更する方法を使用することはできません。(削除や挿入は可)"
-
-#: src/HexEditorGui.cpp:1598
-msgid "Please enter XOR key as "
-msgstr "XORキーを入力してください"
-
-#: src/HexEditorGui.cpp:1602
+#: src/HexEditorGui.cpp:541 src/HexEditorGui.cpp:1754
 msgid "ASCII"
 msgstr "ASCII"
 
-#: src/HexEditorGui.cpp:1621 src/HexEditorGui.cpp:2088
+#: src/HexEditorGui.cpp:552
+msgid "8 bit"
+msgstr "8 bit"
+
+#: src/HexEditorGui.cpp:563
+msgid "16 bit"
+msgstr "16 bit"
+
+#: src/HexEditorGui.cpp:574
+msgid "32 bit"
+msgstr "32 bit"
+
+#: src/HexEditorGui.cpp:585
+msgid "64 bit"
+msgstr "64 bit"
+
+#: src/HexEditorGui.cpp:596
+msgid "Float"
+msgstr "Float"
+
+#: src/HexEditorGui.cpp:607
+msgid "Double"
+msgstr "Double"
+
+#: src/HexEditorGui.cpp:620
+msgid "Time Machine"
+msgstr ""
+
+#: src/HexEditorGui.cpp:634
+msgid "Use local time"
+msgstr ""
+
+#: src/HexEditorGui.cpp:640
+msgid "UTC"
+msgstr ""
+
+#: src/HexEditorGui.cpp:725
+msgid "exFAT Time & Date"
+msgstr ""
+
+#: src/HexEditorGui.cpp:736
+msgid "Creation"
+msgstr ""
+
+#: src/HexEditorGui.cpp:747
+#, fuzzy
+msgid "Modification"
+msgstr "変更を保存"
+
+#: src/HexEditorGui.cpp:758
+#, fuzzy
+msgid "Access"
+msgstr "アクセス :"
+
+#: src/HexEditorGui.cpp:824
+msgid "Clear"
+msgstr "クリア"
+
+#: src/HexEditorGui.cpp:827
+msgid "Hide"
+msgstr ""
+
+#: src/HexEditorGui.cpp:832
+#, fuzzy
+msgid "Convert TAGs"
+msgstr "タグのインポート"
+
+#: src/HexEditorGui.cpp:884 src/HexEditorGui.cpp:893
+msgid "INTEL"
+msgstr "INTEL"
+
+#: src/HexEditorGui.cpp:884
+msgid "AMD"
+msgstr "AMD"
+
+#: src/HexEditorGui.cpp:889
+msgid "CPU Vendor"
+msgstr "CPUのベンダ"
+
+#: src/HexEditorGui.cpp:893
+msgid "AT&T"
+msgstr "AT&T"
+
+#: src/HexEditorGui.cpp:897
+msgid "Assembly Type"
+msgstr "アセンブリの種類"
+
+#: src/HexEditorGui.cpp:901
+msgid "16 Bit"
+msgstr "16 Bit"
+
+#: src/HexEditorGui.cpp:901
+msgid "32 Bit"
+msgstr "32 Bit"
+
+#: src/HexEditorGui.cpp:901
+msgid "64 Bit"
+msgstr "64 Bit"
+
+#: src/HexEditorGui.cpp:905
+msgid "Disassembly Bit Mode"
+msgstr "逆アセンブリ ビットモード"
+
+#: src/HexEditorGui.cpp:964
+msgid "Decimal"
+msgstr "10進数"
+
+#: src/HexEditorGui.cpp:968 src/HexEditorGui.cpp:1101 src/HexEditorGui.cpp:1758
+msgid "Hex"
+msgstr "16進数"
+
+#: src/HexEditorGui.cpp:976
+msgid "Previous Sector"
+msgstr "前のセクタ"
+
+#: src/HexEditorGui.cpp:981
+msgid "Next Sector"
+msgstr "次のセクタ"
+
+#: src/HexEditorGui.cpp:991
+msgid "From beginning"
+msgstr "最初から"
+
+#: src/HexEditorGui.cpp:991
+msgid "From here"
+msgstr "ここから"
+
+#: src/HexEditorGui.cpp:991
+msgid "From end"
+msgstr "端から"
+
+#: src/HexEditorGui.cpp:993
+msgid "Type of branch"
+msgstr "ブランチの種類"
+
+#: src/HexEditorGui.cpp:997
+msgid "Go!"
+msgstr "ゴー!"
+
+#: src/HexEditorGui.cpp:1056
+#, fuzzy
+msgid "Search:"
+msgstr "検索 :"
+
+#: src/HexEditorGui.cpp:1073
+#, fuzzy
+msgid "Replace:"
+msgstr "置換 :"
+
+#: src/HexEditorGui.cpp:1101
+msgid "Text"
+msgstr "テキスト"
+
+#: src/HexEditorGui.cpp:1103
+msgid "Search as"
+msgstr "検索対象"
+
+#: src/HexEditorGui.cpp:1110
+msgid "Match Case"
+msgstr "大文字と小文字を区別する"
+
+#: src/HexEditorGui.cpp:1113
+msgid "Search backwards"
+msgstr "後方検索"
+
+#: src/HexEditorGui.cpp:1116
+msgid "Wrap around"
+msgstr "ラップアラウンド"
+
+#: src/HexEditorGui.cpp:1119
+msgid "As UTF-8"
+msgstr "UTF-8として"
+
+#: src/HexEditorGui.cpp:1136
+msgid "Find All"
+msgstr "すべて検索"
+
+#: src/HexEditorGui.cpp:1139
+msgid "Find Some Bytes"
+msgstr "一部のバイトを検索"
+
+#: src/HexEditorGui.cpp:1140
+msgid ""
+"This function finds some different values at file. Usefull for finding non-"
+"null sections at disks."
+msgstr ""
+"この関数はファイルの異なった値を検索します ディスクにnull以外の部分を見つける"
+"のに便利。"
+
+#: src/HexEditorGui.cpp:1154
+msgid "Replace All"
+msgstr "すべて置換"
+
+#: src/HexEditorGui.cpp:1159 src/HexEditorGui.cpp:1346
+#: src/HexEditorGui.cpp:1540 src/HexEditorGui.cpp:1705
+#: src/HexEditorGui.cpp:1769 src/HexEditorGui.cpp:1985
+#: src/HexEditorGui.cpp:2079 src/HexEditorGui.cpp:2135
+#: src/HexEditorGui.cpp:2190 src/HexEditorCtrl/wxHexCtrl/TagDialogGui.cpp:53
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/HexEditorGui.cpp:1225
+msgid "Download new wxHexEditor"
+msgstr "新しいwxHexEditorをダウンロード"
+
+#: src/HexEditorGui.cpp:1228
+msgid "Do not show this again."
+msgstr "これを再び表示しない。"
+
+#: src/HexEditorGui.cpp:1258
+msgid "File #1"
+msgstr "ファイル #1"
+
+#: src/HexEditorGui.cpp:1262 src/HexEditorGui.cpp:1269
+#: src/HexEditorGui.cpp:1326 src/HexEditorGui.cpp:1414
+#: src/HexEditorGui.cpp:2071 src/HexEditorGui.cpp:2118
+msgid "Select a file"
+msgstr "ファイルを選択します"
+
+#: src/HexEditorGui.cpp:1265
+msgid "File #2"
+msgstr "ファイル #2"
+
+#: src/HexEditorGui.cpp:1275
+msgid "Search For"
+msgstr "検索対象"
+
+#: src/HexEditorGui.cpp:1277
+msgid "Different bytes"
+msgstr "別のバイト"
+
+#: src/HexEditorGui.cpp:1281
+msgid "Same bytes"
+msgstr "同じバイト"
+
+#: src/HexEditorGui.cpp:1289
+msgid "Stop comparison after"
+msgstr "後の比較を停止する"
+
+#: src/HexEditorGui.cpp:1297
+msgid "hits"
+msgstr "ヒット"
+
+#: src/HexEditorGui.cpp:1306
+msgid "Merge sections if close as"
+msgstr "マージセクションを閉じた場合"
+
+#: src/HexEditorGui.cpp:1314
+msgid "bytes"
+msgstr "バイト"
+
+#: src/HexEditorGui.cpp:1323
+msgid "Save Results to File"
+msgstr "結果をファイルに保存"
+
+#: src/HexEditorGui.cpp:1336
+msgid "Connect files for scrolling"
+msgstr "スクロールするのにファイルを接続"
+
+#: src/HexEditorGui.cpp:1337
+msgid ""
+"With this option enabled, compared files will always show same address "
+"location."
+msgstr ""
+"このオプションを有効にすると比較したファイルは常に同じアドレスが表示されま"
+"す。"
+
+#: src/HexEditorGui.cpp:1349
+msgid "Compare"
+msgstr "比較する"
+
+#: src/HexEditorGui.cpp:1402
+msgid "File To Hash:"
+msgstr "計算するファイル :"
+
+#: src/HexEditorGui.cpp:1409
+msgid "Current File"
+msgstr "現在のファイル"
+
+#: src/HexEditorGui.cpp:1427
+#, fuzzy
+msgid "(slow!)"
+msgstr "MD2 (遅い!)"
+
+#: src/HexEditorGui.cpp:1510
+msgid "Others"
+msgstr "その他"
+
+#: src/HexEditorGui.cpp:1543
+msgid "Calculate"
+msgstr "計算する"
+
+#: src/HexEditorGui.cpp:1639
+msgid "Copy As :"
+msgstr "コピー :"
+
+#: src/HexEditorGui.cpp:1643
+msgid "Full Text"
+msgstr "全文"
+
+#: src/HexEditorGui.cpp:1643
+msgid "Special Hex"
+msgstr "特殊16進数"
+
+#: src/HexEditorGui.cpp:1643
+msgid "Internet"
+msgstr "インターネット"
+
+#: src/HexEditorGui.cpp:1643
+msgid "C/C++ Source"
+msgstr "C/C++ ソース"
+
+#: src/HexEditorGui.cpp:1643
+msgid "Assembler Source"
+msgstr "アセンブラソース"
+
+#: src/HexEditorGui.cpp:1649
+msgid "Option:"
+msgstr "オプション :"
+
+#: src/HexEditorGui.cpp:1668
+msgid "As BigEndian"
+msgstr "ビッグエンディアンとして"
+
+#: src/HexEditorGui.cpp:1674
+msgid "Bytes Per Line"
+msgstr "行あたりのバイト数"
+
+#: src/HexEditorGui.cpp:1686
+msgid "Include Offset Part"
+msgstr "オフセット部を含める"
+
+#: src/HexEditorGui.cpp:1690
+msgid "Include Hex Part"
+msgstr "16進数を一部を含む"
+
+#: src/HexEditorGui.cpp:1694
+msgid "Include Text Part"
+msgstr "テキストを一部含む"
+
+#: src/HexEditorGui.cpp:1742
+#, fuzzy
+msgid ""
+"For switching XORView Thru mode, all Undo&Redo buffer will reset and non-"
+"saved changes will discarded."
+msgstr ""
+"XORViewスルーモードへの切り替えは、全ての\"元に戻す\"や\"やり直し\"をリセット"
+"し、保存されていない変更は破棄されます。\n"
+"XORViewスルーモードがアクティブになっているときは、ファイルサイズを変更を使用"
+"できないことにも注意してください(削除や挿入は可)。"
+
+#: src/HexEditorGui.cpp:1743
+#, fuzzy
+msgid ""
+"Also you can't use methods that changes file size (like delete and inject) "
+"with XORView Thru mode enabled."
+msgstr ""
+"XORViewスルーモードへの切り替えは、全ての\"元に戻す\"や\"やり直し\"をリセット"
+"し、保存されていない変更は破棄されます。\n"
+"XORViewスルーモードがアクティブになっているときは、ファイルサイズを変更を使用"
+"できないことにも注意してください(削除や挿入は可)。"
+
+#: src/HexEditorGui.cpp:1750
+#, fuzzy
+msgid "Please enter XOR key as"
+msgstr "XORキーを入力してください"
+
+#: src/HexEditorGui.cpp:1772 src/HexEditorGui.cpp:2235
 msgid "OK"
 msgstr "OK"
 
-#: src/HexEditorGui.cpp:1659
+#: src/HexEditorGui.cpp:1805
 msgid "Colours"
 msgstr "色"
 
-#: src/HexEditorGui.cpp:1666
+#: src/HexEditorGui.cpp:1812
 msgid "Hex Colors:"
 msgstr "16進数色 :"
 
-#: src/HexEditorGui.cpp:1671
+#: src/HexEditorGui.cpp:1817
 msgid "Foreground Colour"
 msgstr "前景色"
 
-#: src/HexEditorGui.cpp:1676
+#: src/HexEditorGui.cpp:1822
 msgid "Background Colour"
 msgstr "背景色"
 
-#: src/HexEditorGui.cpp:1681
+#: src/HexEditorGui.cpp:1827
 msgid "Zebra Colour"
 msgstr "ゼブラカラー"
 
-#: src/HexEditorGui.cpp:1685
+#: src/HexEditorGui.cpp:1831
 msgid "Selection Colours:"
 msgstr "選択色 :"
 
-#: src/HexEditorGui.cpp:1690
+#: src/HexEditorGui.cpp:1836
 msgid "Selection Foreground Colour"
 msgstr "選択範囲の前景色"
 
-#: src/HexEditorGui.cpp:1695
+#: src/HexEditorGui.cpp:1841
 msgid "Selection Colour"
 msgstr "選択色"
 
-#: src/HexEditorGui.cpp:1699
+#: src/HexEditorGui.cpp:1845
 msgid "Reset"
 msgstr "リセット"
 
-#: src/HexEditorGui.cpp:1700
+#: src/HexEditorGui.cpp:1846
 msgid "Reset Colour Values to Default"
 msgstr "カラーをデフォルトにリセット"
 
-#: src/HexEditorGui.cpp:1713
+#: src/HexEditorGui.cpp:1857
 msgid "Language:"
 msgstr "言語"
 
-#: src/HexEditorGui.cpp:1728
+#: src/HexEditorGui.cpp:1871
 msgid "Character Encoding Family:"
 msgstr "文字エンコーディングファミリー :"
 
-#: src/HexEditorGui.cpp:1743
+#: src/HexEditorGui.cpp:1885
 msgid "Character Encoding:"
 msgstr "文字エンコーディング :"
 
-#: src/HexEditorGui.cpp:1752 src/HexPanels.cpp:221
+#: src/HexEditorGui.cpp:1894 src/HexPanels.cpp:377
 msgid "Size:"
 msgstr "サイズ :"
 
-#: src/HexEditorGui.cpp:1763
+#: src/HexEditorGui.cpp:1904
 msgid "Custom Hex Formating"
 msgstr "カスタム16進数フォーマット"
 
-#: src/HexEditorGui.cpp:1771
-msgid "xx "
-msgstr "xx "
-
-#: src/HexEditorGui.cpp:1772
-msgid "xxxx "
-msgstr "xxxx "
-
-#: src/HexEditorGui.cpp:1773
-msgid "xx xx xx xx xx xx xx xx  "
-msgstr "xx xx xx xx xx xx xx xx  "
-
-#: src/HexEditorGui.cpp:1774
-msgid "xxxx xxxx xxxx xxxx  "
-msgstr "xxxx xxxx xxxx xxxx  "
-
-#: src/HexEditorGui.cpp:1776
+#: src/HexEditorGui.cpp:1917
 msgid "Recursive custom hex format pattern"
 msgstr "カスタム16進数フォーマットパターン"
 
-#: src/HexEditorGui.cpp:1780
+#: src/HexEditorGui.cpp:1921
 msgid "Enable"
 msgstr "有効"
 
-#: src/HexEditorGui.cpp:1789
+#: src/HexEditorGui.cpp:1932
 msgid "Bytes Per Line Limit"
 msgstr "バイトごとの行制限"
 
-#: src/HexEditorGui.cpp:1806
+#: src/HexEditorGui.cpp:1948 src/HexEditorGui.cpp:1955
+msgid "Fake block size"
+msgstr ""
+
+#: src/HexEditorGui.cpp:1949
+msgid "Shows fake block lines for ordinary files."
+msgstr ""
+
+#: src/HexEditorGui.cpp:1968
 msgid "Auto show tag panel if tags detected"
 msgstr "タグ自動表示タグパネルが検出されました"
 
-#: src/HexEditorGui.cpp:1810
-msgid "Make program portable "
+#: src/HexEditorGui.cpp:1972
+msgid "Make program portable"
 msgstr ""
 
-#: src/HexEditorGui.cpp:1893 src/HexEditorGui.cpp:1955
+#: src/HexEditorGui.cpp:1975
+msgid "Single instance mode"
+msgstr ""
+
+#: src/HexEditorGui.cpp:1976
+msgid "Allows only one copy of the program running at a time."
+msgstr ""
+
+#: src/HexEditorGui.cpp:1976
+msgid "Opening new files open new tabs on the program."
+msgstr ""
+
+#: src/HexEditorGui.cpp:2058 src/HexEditorGui.cpp:2114
 msgid "Source :"
 msgstr "ソース :"
 
-#: src/HexEditorGui.cpp:1902 src/HexEditorGui.cpp:1962
-#: src/HexEditorGui.cpp:2017
+#: src/HexEditorGui.cpp:2067 src/HexEditorGui.cpp:2121
+#: src/HexEditorGui.cpp:2170
 msgid "Destination :"
 msgstr "保存先 :"
 
-#: src/HexEditorGui.cpp:2029
-msgid "0x00"
-msgstr "0x00"
-
-#: src/HexEditorGui.cpp:2029
-msgid "0xFF"
-msgstr "0xFF"
-
-#: src/HexEditorGui.cpp:2029
+#: src/HexEditorGui.cpp:2181
 msgid "0xRANDOM"
 msgstr "0xRANDOM"
 
-#: src/HexEditorGui.cpp:2031
-msgid "Erase With "
+#: src/HexEditorGui.cpp:2183
+#, fuzzy
+msgid "Erase With"
 msgstr "消去する"
 
-#: src/HexPanels.cpp:219
+#: src/HexPanels.cpp:286 src/HexPanels.cpp:301 src/HexPanels.cpp:307
+#: src/HexPanels.cpp:314 src/HexPanels.cpp:323
+msgid "OUTATIME"
+msgstr ""
+
+#: src/HexPanels.cpp:375
 msgid "Name:"
 msgstr "名前 :"
 
-#: src/HexPanels.cpp:220
+#: src/HexPanels.cpp:376
 msgid "Path:"
 msgstr "パス :"
 
-#: src/HexPanels.cpp:222
+#: src/HexPanels.cpp:378
 msgid "Access:"
 msgstr "アクセス :"
 
-#: src/HexPanels.cpp:223
+#: src/HexPanels.cpp:379
 msgid "Device:"
 msgstr "デバイス :"
 
-#: src/HexPanels.cpp:225 src/HexPanels.cpp:230
+#: src/HexPanels.cpp:381 src/HexPanels.cpp:385
 msgid "BLOCK"
 msgstr "BLOCK"
 
-#: src/HexPanels.cpp:225 src/HexPanels.cpp:227
+#: src/HexPanels.cpp:381 src/HexPanels.cpp:383
 msgid "FILE"
 msgstr "FILE"
 
-#: src/HexPanels.cpp:228
+#: src/HexPanels.cpp:383
 msgid "DIRECTORY"
 msgstr "DIRECTORY"
 
-#: src/HexPanels.cpp:229
+#: src/HexPanels.cpp:384
 msgid "CHARACTER"
 msgstr "CHARACTER"
 
-#: src/HexPanels.cpp:231
+#: src/HexPanels.cpp:386
 msgid "FIFO"
 msgstr "FIFO"
 
-#: src/HexPanels.cpp:232
+#: src/HexPanels.cpp:387
 msgid "LINK"
 msgstr "LINK"
 
-#: src/HexPanels.cpp:233
+#: src/HexPanels.cpp:388
 msgid "SOCKET"
 msgstr "SOCKET"
 
-#: src/HexPanels.cpp:244
-msgid "Sector Size: "
+#: src/HexPanels.cpp:397
+#, fuzzy
+msgid "Sector Size:"
 msgstr "セクターサイズ :"
 
-#: src/HexPanels.cpp:245
-msgid "Sector Count: "
+#: src/HexPanels.cpp:398
+#, fuzzy
+msgid "Sector Count:"
 msgstr "セクターカウント :"
 
-#: src/HexPanels.cpp:249
+#: src/HexPanels.cpp:402
 msgid "XORKey:"
 msgstr "XORキー:"
+
+#: src/HexPanels.cpp:469
+msgid "There are no undo for this action."
+msgstr ""
+
+#: src/HexPanels.cpp:469
+#, fuzzy
+msgid "Do you want to delete all tags for this file?"
+msgstr "このファイルを保存しますか?"
 
 #: src/HexEditorCtrl/HexEditorCtrlGui.cpp:39
 msgid "Address"
@@ -2032,6 +2098,15 @@ msgstr "アドレス"
 #: src/HexEditorCtrl/HexEditorCtrlGui.cpp:45
 msgid "Byte View"
 msgstr "バイト表示"
+
+#: src/HexEditorCtrl/wxHexCtrl/app.cpp:7
+#, fuzzy
+msgid "Hex Editor Control Application"
+msgstr "wxHexEditor 比較"
+
+#: src/HexEditorCtrl/wxHexCtrl/main.cpp:43
+msgid "&Quit\tAlt-F4"
+msgstr ""
 
 #: src/HexEditorCtrl/wxHexCtrl/TagDialogGui.cpp:33
 msgid "Font Color"
@@ -2048,3 +2123,248 @@ msgstr "削除する"
 #: src/HexEditorCtrl/wxHexCtrl/TagDialogGui.h:53
 msgid "Tag Dialog"
 msgstr "タグダイアログ"
+
+#, fuzzy
+#~ msgid "Fake Block Size"
+#~ msgstr "ブロックサイス : %"
+
+#~ msgid "Find and replace"
+#~ msgstr "検索して置換"
+
+#~ msgid "16"
+#~ msgstr "16"
+
+#~ msgid ""
+#~ "For switching XORView Thru mode, all Undo&Redo buffer will reset and non-"
+#~ "saved changes will discarded.\n"
+#~ "Also you can't use methods that changes file size (like delete and "
+#~ "inject) with XORView Thru mode enabled."
+#~ msgstr ""
+#~ "XORViewスルーモードに切り替えるために、全ての\"元に戻す\"や\"やり直し\"が"
+#~ "リセットされ、未保存の変更は破棄されます。\n"
+#~ "また、XORViewスルーモードが有効になっている間、ファイルサイズを変更する方"
+#~ "法を使用することはできません。(削除や挿入は可)"
+
+#~ msgid "Showing Page: %"
+#~ msgstr "表示ページ : %"
+
+#~ msgid ""
+#~ "Search and Replace sizes are not equal!\n"
+#~ "Replacing with different size are not supported yet."
+#~ msgstr ""
+#~ "検索と置換の文字数が等しくありません! \n"
+#~ "異なる文字数での置き換えはまだサポートされていません。"
+
+#~ msgid ""
+#~ "WARNING!: Disk space is bigger than the image file. \n"
+#~ "Remaining space will remain untouched."
+#~ msgstr ""
+#~ "警告! : ディスクの空き容量よりも大きいイメージ ファイル。\n"
+#~ "残りのスペースはそのままです。"
+
+#~ msgid "Dump cannot saved as "
+#~ msgstr "ダンプとして保存することはできません"
+
+#~ msgid "CopyAs"
+#~ msgstr "形式を指定してコピー"
+
+#~ msgid "New Tag"
+#~ msgstr "新しいタグ"
+
+#~ msgid "New File"
+#~ msgstr "新しいファイル"
+
+#~ msgid "Open File"
+#~ msgstr "ファイルを開く"
+
+#~ msgid "Save File"
+#~ msgstr "ファイルの保存"
+
+#~ msgid "SaveAs File"
+#~ msgstr "ファイルに保存"
+
+#~ msgid "Close File"
+#~ msgstr "ファイルを閉じる"
+
+#~ msgid "GoTo"
+#~ msgstr "行く"
+
+#~ msgid "Copy Block"
+#~ msgstr "ブロックをコピー"
+
+#~ msgid "Paste Block"
+#~ msgstr "ブロックを貼り付"
+
+#~ msgid "Cut Block"
+#~ msgstr "ブロックを切り取り"
+
+#~ msgid "Delete Block"
+#~ msgstr "ブロックの削除"
+
+#~ msgid "&New"
+#~ msgstr "新規"
+
+#~ msgid "&Open"
+#~ msgstr "開く"
+
+#~ msgid "&Save"
+#~ msgstr "保存"
+
+#~ msgid "Save &As"
+#~ msgstr "名前を付けて保存"
+
+#~ msgid "CTRL+W"
+#~ msgstr "CTRL+W"
+
+#~ msgid "&Quit"
+#~ msgstr "終了"
+
+#~ msgid "&Undo"
+#~ msgstr "取り消す"
+
+#~ msgid "&Redo"
+#~ msgstr "やり直し"
+
+#~ msgid "Copy As"
+#~ msgstr "形式を指定してコピー"
+
+#~ msgid "CTRL+ALT+S"
+#~ msgstr "CTRL+ALT+S"
+
+#~ msgid "CTRL+R"
+#~ msgstr "CTRL+R"
+
+#~ msgid "CTRL+G"
+#~ msgstr "CTRL+G"
+
+#~ msgid "F1"
+#~ msgstr "F1"
+
+#~ msgid "Sans"
+#~ msgstr "無し"
+
+#~ msgid "00000000"
+#~ msgstr "00000000"
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid " "
+#~ msgstr " "
+
+#~ msgid "*"
+#~ msgstr "*"
+
+#~ msgid "*.txt"
+#~ msgstr "*.txt"
+
+#~ msgid "MD"
+#~ msgstr "MD"
+
+#~ msgid "MD4"
+#~ msgstr "MD4"
+
+#~ msgid "MD5"
+#~ msgstr "MD5"
+
+#~ msgid "SHA"
+#~ msgstr "SHA"
+
+#~ msgid "SHA1"
+#~ msgstr "SHA1"
+
+#~ msgid "SHA224"
+#~ msgstr "SHA224"
+
+#~ msgid "SHA256"
+#~ msgstr "SHA256"
+
+#~ msgid "SHA384"
+#~ msgstr "SHA384"
+
+#~ msgid "SHA512"
+#~ msgstr "SHA512"
+
+#~ msgid "RipeMD"
+#~ msgstr "RipeMD"
+
+#~ msgid "RipeMD128"
+#~ msgstr "RipeMD128"
+
+#~ msgid "RipeMD160"
+#~ msgstr "RipeMD160"
+
+#~ msgid "RipeMD256"
+#~ msgstr "RipeMD256"
+
+#~ msgid "RipeMD320"
+#~ msgstr "RipeMD320"
+
+#~ msgid "HAVAL"
+#~ msgstr "HAVAL"
+
+#~ msgid "HAVAL128"
+#~ msgstr "HAVAL128"
+
+#~ msgid "HAVAL160"
+#~ msgstr "HAVAL160"
+
+#~ msgid "HAVAL192"
+#~ msgstr "HAVAL192"
+
+#~ msgid "HAVAL224"
+#~ msgstr "HAVAL224"
+
+#~ msgid "HAVAL256"
+#~ msgstr "HAVAL256"
+
+#~ msgid "TIGER"
+#~ msgstr "TIGER"
+
+#~ msgid "TIGER128"
+#~ msgstr "TIGER128"
+
+#~ msgid "TIGER160"
+#~ msgstr "TIGER160"
+
+#~ msgid "TIGER192"
+#~ msgstr "TIGER192"
+
+#~ msgid "ADLER32"
+#~ msgstr "ADLER32"
+
+#~ msgid "CRC32"
+#~ msgstr "CRC32"
+
+#~ msgid "CRC32B"
+#~ msgstr "CRC32B"
+
+#~ msgid "WHIRLPOOL"
+#~ msgstr "WHIRLPOOL"
+
+#~ msgid "GOST"
+#~ msgstr "GOST"
+
+#~ msgid "SNEFRU128"
+#~ msgstr "SNEFRU128"
+
+#~ msgid "SNEFRU256"
+#~ msgstr "SNEFRU256"
+
+#~ msgid "xx "
+#~ msgstr "xx "
+
+#~ msgid "xxxx "
+#~ msgstr "xxxx "
+
+#~ msgid "xx xx xx xx xx xx xx xx  "
+#~ msgstr "xx xx xx xx xx xx xx xx  "
+
+#~ msgid "xxxx xxxx xxxx xxxx  "
+#~ msgstr "xxxx xxxx xxxx xxxx  "
+
+#~ msgid "0x00"
+#~ msgstr "0x00"
+
+#~ msgid "0xFF"
+#~ msgstr "0xFF"

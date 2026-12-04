@@ -62,8 +62,8 @@ class GotoDialog : public GotoDialogGui{
 		unsigned BlockSize;
 		bool is_olddec;
 		class HexEditor* parent;
-		wxArrayString hex_letters;//=wxT("abcdefABCDEFxX");
-		wxArrayString dec_letters;//=wxT("1234567890abcdefABCDEFxX");
+		wxArrayString hex_letters;//="abcdefABCDEFxX";
+		wxArrayString dec_letters;//="1234567890abcdefABCDEFxX";
 	};
 
 class FindDialog : public FindDialogGui{

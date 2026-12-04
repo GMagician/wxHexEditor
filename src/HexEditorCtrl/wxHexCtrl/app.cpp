@@ -3,9 +3,8 @@
 
 IMPLEMENT_APP(MyApp);
 
-bool MyApp::OnInit()
-{
-	MyFrame* frame = new MyFrame(0L, wxT("wxHexCtrl; Hex Editor Control Application"));
-	frame->Show();
-	return true;
+bool MyApp::OnInit() {
+    MyFrame *frame = new MyFrame(0L, "wxHexCtrl; " + _("Hex Editor Control Application"));
+    frame->Show();
+    return true;
 }

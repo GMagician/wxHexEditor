@@ -1,4 +1,3 @@
-# SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 #
@@ -9,512 +8,558 @@ msgid ""
 msgstr ""
 "Project-Id-Version: wxHexEditor\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-12-21 02:13+0300\n"
-"PO-Revision-Date: 2017-12-21 03:04+0000\n"
+"POT-Creation-Date: 2026-12-04 18:43+0100\n"
+"PO-Revision-Date: 2026-12-04 20:13+0100\n"
 "Last-Translator: Erdem U. Altinyurt <spamjunkeater@gmail.com>\n"
-"Language-Team: Italian (http://www.transifex.com/eua/wxhexeditor/language/it/)\n"
+"Language-Team: Italian (http://www.transifex.com/eua/wxhexeditor/language/"
+"it/)\n"
+"Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: it\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4.2\n"
 
-#: src/HexDialogs.h:70 src/HexEditorGui.h:300 src/HexEditorFrame.cpp:299
-#: src/HexEditorGui.cpp:134 src/HexEditorGui.cpp:938
+#: src/HexDialogs.h:71 src/HexEditorGui.h:354 src/HexEditorGui.cpp:330
+#: src/HexEditorGui.cpp:1131
 msgid "Find"
 msgstr "Trova"
 
-#: src/HexDialogs.h:106
+#: src/HexDialogs.h:107
 msgid "Find & Replace"
 msgstr "Trova & Sostituisci"
 
-#: src/HexEditorGui.h:122
-msgid "wxHexEditor Alpha Development version"
-msgstr "wxHexEditor Versione di sviluppo Alpha"
-
-#: src/HexEditorGui.h:263 src/HexEditorFrame.cpp:301 src/HexEditorGui.cpp:144
-msgid "Go to Offset"
-msgstr "Vai all'Offset"
-
-#: src/HexEditorGui.h:324
-msgid "New wxHexEditor Version!"
-msgstr "Nuova Versione wxHexEditor!"
-
-#: src/HexEditorGui.h:363 src/HexEditorGui.cpp:210
-msgid "Compare Files"
-msgstr "Confronta Files"
-
-#: src/HexEditorGui.h:416 src/HexEditorGui.cpp:206
-msgid "Calculate Checksum"
-msgstr "Calcola il Checksum"
-
-#: src/HexEditorGui.h:447
-msgid "Copy Selected Block As"
-msgstr "Copia Blocco Selezionato Come"
-
-#: src/HexEditorGui.h:474
-msgid "XORView Thru Warning!"
-msgstr "Avvertimento Visuale XOR!"
-
-#: src/HexEditorGui.h:523 src/HexEditorGui.cpp:280
-msgid "Preferences"
-msgstr "Preferenze"
-
-#: src/HexEditorGui.h:549
-msgid "Disk/Partition Backup Tool"
-msgstr "Strumento di Backup Disco/Partizione"
-
-#: src/HexEditorGui.h:575
-msgid "Disk/Partition Restore Tool"
-msgstr "Strumento di Ripristino Disco/Partizione"
-
-#: src/HexEditorGui.h:600
-msgid "Disk/Partition Erase Tool"
-msgstr "Strumento per Cancellare Disco/Partizione"
-
-#: src/HexEditor.h:217 src/HexEditor.h:237
+#: src/HexEditorFrame.h:186 src/HexEditorFrame.h:204
 msgid "Clipboard could not be opened."
 msgstr "Impossibile aprire gli Appunti."
 
-#: src/HexEditor.h:217 src/HexEditor.h:237 src/HexEditor.cpp:1562
+#: src/HexEditorFrame.h:186 src/HexEditorFrame.h:204 src/HexEditor.cpp:1600
 msgid "Operation cancelled!"
 msgstr "Operazione cancellata!"
 
-#: src/HexEditor.h:217 src/HexEditor.h:237 src/HexEditor.cpp:1562
+#: src/HexEditorFrame.h:186 src/HexEditorFrame.h:204 src/HexEditor.cpp:1600
 msgid "Copy To Clipboard Error"
 msgstr "Errore durante la Copia negli Appunti"
 
-#: src/FAL.cpp:175
-msgid "Device is not mounted"
-msgstr ""
+#: src/HexEditorGui.h:144
+msgid "wxHexEditor Alpha Development version"
+msgstr "wxHexEditor Versione di sviluppo Alpha"
 
-#: src/FAL.cpp:175 src/FAL.cpp:221 src/FAL.cpp:240 src/FAL.cpp:252
-#: src/FAL.cpp:272 src/FAL.cpp:286 src/FAL.cpp:310 src/FAL.cpp:321
-#: src/FAL.cpp:337 src/FAL.cpp:430 src/FAL.cpp:438 src/HexDialogs.cpp:707
-#: src/HexDialogs.cpp:2213 src/HexDialogs.cpp:2217 src/HexDialogs.cpp:2666
-#: src/HexEditor.cpp:245 src/HexEditor.cpp:433 src/HexEditor.cpp:473
-#: src/HexEditor.cpp:616 src/HexEditor.cpp:647 src/HexEditorFrame.cpp:616
-#: src/HexEditorFrame.cpp:632 src/HexEditorFrame.cpp:636
-#: src/HexEditorFrame.cpp:1210
+#: src/HexEditorGui.h:317 src/HexEditorGui.cpp:334
+msgid "Go to Offset"
+msgstr "Vai all'Offset"
+
+#: src/HexEditorGui.h:378
+msgid "New wxHexEditor Version!"
+msgstr "Nuova Versione di wxHexEditor!"
+
+#: src/HexEditorGui.h:417 src/HexEditorGui.cpp:213
+msgid "Compare Files"
+msgstr "Confronta Files"
+
+#: src/HexEditorGui.h:470 src/HexEditorGui.cpp:209
+msgid "Calculate Checksum"
+msgstr "Calcola il Checksum"
+
+#: src/HexEditorGui.h:501
+msgid "Copy Selected Block As"
+msgstr "Copia Blocco Selezionato Come"
+
+#: src/HexEditorGui.h:528
+msgid "XORView Thru Warning!"
+msgstr "Avvertimento Visuale XOR!"
+
+#: src/HexEditorGui.h:581 src/HexEditorGui.cpp:291
+msgid "Preferences"
+msgstr "Preferenze"
+
+#: src/HexEditorGui.h:607
+msgid "Disk/Partition Backup Tool"
+msgstr "Strumento di Backup Disco/Partizione"
+
+#: src/HexEditorGui.h:633
+msgid "Disk/Partition Restore Tool"
+msgstr "Strumento di Ripristino Disco/Partizione"
+
+#: src/HexEditorGui.h:658
+msgid "Disk/Partition Erase Tool"
+msgstr "Strumento per Cancellare Disco/Partizione"
+
+#: src/FAL.cpp:153 src/FAL.cpp:255 src/FAL.cpp:330
+#, c-format
+msgid "Process ID:%d cannot be open."
+msgstr "Il processo con ID: %d non può essere aperto."
+
+#: src/FAL.cpp:153 src/FAL.cpp:192 src/FAL.cpp:236 src/FAL.cpp:255
+#: src/FAL.cpp:266 src/FAL.cpp:288 src/FAL.cpp:306 src/FAL.cpp:330
+#: src/FAL.cpp:341 src/FAL.cpp:360 src/FAL.cpp:456 src/FAL.cpp:464
+#: src/HexDialogs.cpp:695 src/HexDialogs.cpp:2285 src/HexDialogs.cpp:2289
+#: src/HexDialogs.cpp:2732 src/HexEditor.cpp:242 src/HexEditor.cpp:497
+#: src/HexEditor.cpp:555 src/HexEditor.cpp:699 src/HexEditor.cpp:781
+#: src/HexEditor.cpp:1818 src/HexEditorFrame.cpp:548 src/HexEditorFrame.cpp:552
+#: src/HexEditorFrame.cpp:615 src/HexEditorFrame.cpp:631
+#: src/HexEditorFrame.cpp:634 src/HexEditorFrame.cpp:646
+#: src/HexEditorFrame.cpp:1280
 msgid "Error"
 msgstr "Errore"
 
-#: src/FAL.cpp:221 src/FAL.cpp:258 src/FAL.cpp:321
+#: src/FAL.cpp:192
+msgid "Device is not mounted"
+msgstr "Il dispositivo non è montato"
+
+#: src/FAL.cpp:236 src/FAL.cpp:273 src/FAL.cpp:341
 msgid "File is not readable by permissions."
 msgstr "Non hai i permessi per leggere il File."
 
-#: src/FAL.cpp:221
+#: src/FAL.cpp:236
 msgid ""
 "Please change file permissions or run this program with Windows UAC "
 "privileges."
-msgstr "Modificare il permesso dei file o eseguire questo programma con i privilegi di Windows UAC."
+msgstr ""
+"Modificare il permesso dei file o eseguire questo programma con i privilegi "
+"di Windows UAC."
 
-#: src/FAL.cpp:240 src/FAL.cpp:310
-msgid "Process cannot open."
-msgstr "Il processo non può essere aperto."
-
-#: src/FAL.cpp:252
+#: src/FAL.cpp:266
 msgid "File does not exists at path:"
 msgstr "Il file non esiste nel percorso:"
 
-#: src/FAL.cpp:259
+#: src/FAL.cpp:274
 msgid ""
 "Please change file permissions or run this program with root privileges."
-msgstr "Cambia i permessi del file o esegui questo programma con privilegi amministrativi."
+msgstr ""
+"Cambia i permessi del file o esegui questo programma con privilegi "
+"amministrativi."
 
-#: src/FAL.cpp:260
+#: src/FAL.cpp:275
 msgid ""
 "You can also try to own the file temporarily (requires root's password.)"
-msgstr "Puoi provare a diventare il proprietario temporaneo del file (richiede la password amministrativa)"
+msgstr ""
+"Puoi provare a diventare il proprietario temporaneo del file (richiede la "
+"password amministrativi)"
 
-#: src/FAL.cpp:261
+#: src/FAL.cpp:276
 msgid "Do you want to own the file?"
 msgstr "Vuoi diventare il proprietario del file?"
 
-#: src/FAL.cpp:261 src/HexEditor.cpp:1556
+#: src/FAL.cpp:277 src/HexEditor.cpp:1595 src/HexPanels.cpp:469
 msgid "Warning"
 msgstr "Avvertimento"
 
-#: src/FAL.cpp:272
+#: src/FAL.cpp:288
 msgid "Unknown error on \"stat -c %U"
 msgstr "Errore sconosciuto in \"stat -c %U"
 
-#: src/FAL.cpp:286
-msgid "For using this function, please install \"gnomesu\" or \"gksu\" tools first."
-msgstr "Per utilizzare questa funzione, prima installa \"gnomesu\" o \"gksu\"."
+#: src/FAL.cpp:306
+msgid ""
+"For using this function, please install \"pkexec\", \"gnomesu\" or \"gksu\" "
+"tools first."
+msgstr ""
+"Per utilizzare questa funzione, prima installa \"pkexec\", \"gnomesu\" o "
+"\"gksu\"."
 
-#: src/FAL.cpp:321
+#: src/FAL.cpp:341
 msgid "Please change file permissions or run this program with root privileges"
-msgstr "Cambia i permessi del file o esegui questo programma con privilegi amministrativi"
+msgstr ""
+"Cambia i permessi del file o esegui questo programma con privilegi "
+"amministrativi"
 
-#: src/FAL.cpp:337 src/HexEditor.cpp:245 src/HexEditorFrame.cpp:546
+#: src/FAL.cpp:360 src/HexEditor.cpp:242 src/HexEditorFrame.cpp:552
 msgid "File cannot open."
 msgstr "Il file non può essere aperto."
 
-#: src/FAL.cpp:430
-msgid ""
-"File load error!.\n"
-"File closed but not opened while access change. For avoid corruption close the program"
-msgstr "Errore di caricamento del file!\nIl file è chiuso ma non aperto fino al cambiamento del tipo di accesso. Per evitare danneggiamenti chiudere il programma"
+#: src/FAL.cpp:456
+msgid "File load error!"
+msgstr "Errore caricamento file!"
 
-#: src/FAL.cpp:438
-msgid "File cannot open in this mode : "
+#: src/FAL.cpp:456
+msgid ""
+"File closed but not opened while access change. For avoid corruption close "
+"the program"
+msgstr ""
+"File chiuso ma non aperto durante la modifica dell'accesso. Per evitare la "
+"corruzione chiudere il programma"
+
+#: src/FAL.cpp:464
+msgid "File cannot open in this mode :"
 msgstr "Il file non può essere aperto in questa modalità :"
 
-#: src/FAL.cpp:453
+#: src/FAL.cpp:479
 msgid "Access Invalid"
 msgstr "Accesso non valido"
 
-#: src/FAL.cpp:467 src/FAL.cpp:477 src/FAL.cpp:487
+#: src/FAL.cpp:493 src/FAL.cpp:502 src/FAL.cpp:511
 msgid "Not Enough RAM"
 msgstr "Memoria RAM esaurita"
 
-#: src/FAL.cpp:578
+#: src/FAL.cpp:621
 msgid "Error on Write operation to Process RAM"
 msgstr "Errore durante il processo di scrittura nella RAM"
 
-#: src/FAL.cpp:578
+#: src/FAL.cpp:621
 msgid "FATAL ERROR"
 msgstr "ERRORE FATALE"
 
-#: src/HexDialogs.cpp:76
+#: src/HexDialogs.cpp:58
 msgid "Value is not hexadecimal!"
 msgstr "Il valore non è esadecimale!"
 
-#: src/HexDialogs.cpp:76 src/HexDialogs.cpp:82
+#: src/HexDialogs.cpp:58 src/HexDialogs.cpp:65
 msgid "Format Error!"
 msgstr "Errore di Formato!"
 
-#: src/HexDialogs.cpp:82
+#: src/HexDialogs.cpp:65
 msgid "Value must be even digit!"
-msgstr "Il valore deve contenere anche cifre!"
+msgstr "Il valore deve contenere un numero pari di cifre!"
 
-#: src/HexDialogs.cpp:163 src/HexEditorGui.cpp:735 src/HexEditorGui.cpp:741
-#: src/HexEditorCtrl/HexEditorCtrl.cpp:44
+#: src/HexDialogs.cpp:147 src/HexEditorGui.cpp:939 src/HexEditorGui.cpp:945
+#: src/HexEditorCtrl/HexEditorCtrl.cpp:43
 #: src/HexEditorCtrl/HexEditorCtrlGui.cpp:33
 msgid "Offset"
 msgstr "Offset"
 
-#: src/HexDialogs.cpp:169 src/HexEditorGui.cpp:741
+#: src/HexDialogs.cpp:153 src/HexEditorGui.cpp:945
 msgid "Sector"
 msgstr "Settore"
 
-#: src/HexDialogs.cpp:465
+#: src/HexDialogs.cpp:425
 msgid "Finding Some Bytes..."
 msgstr "Individuazione di alcuni byte..."
 
-#: src/HexDialogs.cpp:467 src/HexDialogs.cpp:717
+#: src/HexDialogs.cpp:427 src/HexDialogs.cpp:705
 msgid "wxHexEditor Searching"
 msgstr "wxHexEditor stà Cercando"
 
-#: src/HexDialogs.cpp:502 src/HexDialogs.cpp:933 src/HexDialogs.cpp:1084
-msgid "Search Speed : "
+#: src/HexDialogs.cpp:468 src/HexDialogs.cpp:492 src/HexDialogs.cpp:928
+#: src/HexDialogs.cpp:1079
+msgid "Search Speed :"
 msgstr "Velocità di ricerca :"
 
-#: src/HexDialogs.cpp:502 src/HexDialogs.cpp:933 src/HexDialogs.cpp:1084
-#: src/HexDialogs.cpp:2412 src/HexDialogs.cpp:2775 src/HexDialogs.cpp:3228
-#: src/HexDialogs.cpp:3318 src/HexDialogs.cpp:3379 src/HexEditor.cpp:195
-#: src/HexEditor.cpp:427
+#: src/HexDialogs.cpp:468 src/HexDialogs.cpp:492 src/HexDialogs.cpp:928
+#: src/HexDialogs.cpp:1079 src/HexDialogs.cpp:2478 src/HexDialogs.cpp:2835
+#: src/HexDialogs.cpp:3329 src/HexDialogs.cpp:3421 src/HexDialogs.cpp:3484
+#: src/HexEditor.cpp:195 src/HexEditor.cpp:491
 msgid "MB/s"
 msgstr "MB/s"
 
-#: src/HexDialogs.cpp:544 src/HexDialogs.cpp:1144
+#: src/HexDialogs.cpp:535 src/HexDialogs.cpp:1139
 msgid "Search"
 msgstr "Cerca"
 
-#: src/HexDialogs.cpp:561 src/HexDialogs.cpp:1152
+#: src/HexDialogs.cpp:550 src/HexDialogs.cpp:1147
 msgid "Search value not found"
 msgstr "Valore cercato non trovata"
 
-#: src/HexDialogs.cpp:561 src/HexDialogs.cpp:1152
+#: src/HexDialogs.cpp:550 src/HexDialogs.cpp:1147
 msgid "Nothing found!"
 msgstr "Non è stato trovato nulla!"
 
-#: src/HexDialogs.cpp:715
+#: src/HexDialogs.cpp:695
+msgid "FindBinary() function called with Empty Target!"
+msgstr "Funzione FindBinary() chiamata un un Target vuoto!"
+
+#: src/HexDialogs.cpp:703
 msgid "Finding matches..."
 msgstr "Sto cercando corrispondenze..."
 
-#: src/HexDialogs.cpp:1159
+#: src/HexDialogs.cpp:1153
 #, c-format
 msgid "Found %d matches."
 msgstr "Trovato %d corrispondenze."
 
-#: src/HexDialogs.cpp:1159
+#: src/HexDialogs.cpp:1153
 msgid "Find All Done!"
 msgstr "Ricerca terminata!"
 
-#: src/HexDialogs.cpp:1653 src/HexDialogs.cpp:1678
-msgid ""
-"Search and Replace sizes are not equal!\n"
-"Replacing with different size are not supported yet."
-msgstr "Le dimensioni di cerca e sostituisci sono diverse!\nLa sostituzione con dimensioni diverse non è ancora supportata."
+#: src/HexDialogs.cpp:1706 src/HexDialogs.cpp:1729
+msgid "Search and Replace sizes are not equal!"
+msgstr "Le dimensioni di cerca e sostituisci sono diverse!"
 
-#: src/HexDialogs.cpp:1653 src/HexDialogs.cpp:1678 src/HexDialogs.cpp:2009
-#: src/HexEditor.cpp:164
+#: src/HexDialogs.cpp:1706 src/HexDialogs.cpp:1729
+msgid "Replacing with different size are not supported yet."
+msgstr "La sostituzione con dimensioni diverse non è ancora supportata."
+
+#: src/HexDialogs.cpp:1706 src/HexDialogs.cpp:1729 src/HexDialogs.cpp:2053
+#: src/HexEditor.cpp:162 src/HexEditorFrame.cpp:532
 msgid "Error!"
 msgstr "Errore!"
 
-#: src/HexDialogs.cpp:1661 src/HexDialogs.cpp:1699 src/HexEditorFrame.cpp:300
-#: src/HexEditorGui.cpp:139 src/HexEditorGui.cpp:955
+#: src/HexDialogs.cpp:1713 src/HexDialogs.cpp:1749 src/HexEditorGui.cpp:1149
 msgid "Replace"
 msgstr "Sostituisci"
 
-#: src/HexDialogs.cpp:1720
+#: src/HexDialogs.cpp:1770
 #, c-format
 msgid "%d records changed."
 msgstr "%d records modificati."
 
-#: src/HexDialogs.cpp:1720 src/HexEditor.cpp:1570 src/HexEditorFrame.cpp:721
+#: src/HexDialogs.cpp:1770 src/HexEditor.cpp:1607 src/HexEditor.cpp:1629
+#: src/HexEditorFrame.cpp:767
 msgid "Info"
 msgstr "Info"
 
-#: src/HexDialogs.cpp:1768
+#: src/HexDialogs.cpp:1820
 msgid "Not Available"
 msgstr "Non Disponibile"
 
-#: src/HexDialogs.cpp:1774
+#: src/HexDialogs.cpp:1825
 msgid "Raw Hex"
-msgstr "Raw Hex"
+msgstr "Hex grezzo"
 
-#: src/HexDialogs.cpp:1775
+#: src/HexDialogs.cpp:1826
 msgid "With Space"
 msgstr "Con Spazio"
 
-#: src/HexDialogs.cpp:1776
+#: src/HexDialogs.cpp:1827
 msgid "Quad Hex"
 msgstr "Quad Hex"
 
-#: src/HexDialogs.cpp:1777
+#: src/HexDialogs.cpp:1828
 msgid "with 0x"
 msgstr "con 0x"
 
-#: src/HexDialogs.cpp:1778
+#: src/HexDialogs.cpp:1829
 msgid "with 0x and Comma"
-msgstr "con 0x e Comma"
+msgstr "con 0x e Virgola"
 
-#: src/HexDialogs.cpp:1785
+#: src/HexDialogs.cpp:1830
+msgid "with \\x"
+msgstr "con \\x"
+
+#: src/HexDialogs.cpp:1835
 msgid "HTML format"
 msgstr "Formato HTML"
 
-#: src/HexDialogs.cpp:1786
+#: src/HexDialogs.cpp:1836
 msgid "HTML with TAGs"
 msgstr "HTML con TAGs"
 
-#: src/HexDialogs.cpp:1787
+#: src/HexDialogs.cpp:1837
 msgid "phpBB forum style"
 msgstr "stile forum phpBB"
 
-#: src/HexDialogs.cpp:1788
+#: src/HexDialogs.cpp:1838
 msgid "WiKi format"
-msgstr "formato WIKI"
+msgstr "Formato WIKI"
 
-#: src/HexDialogs.cpp:1789
+#: src/HexDialogs.cpp:1839
 msgid "WiKi with TAGs"
 msgstr "WIKI con TAGs"
 
-#: src/HexDialogs.cpp:1795
+#: src/HexDialogs.cpp:1844
 msgid "8bit - Byte "
 msgstr "8bit - Byte "
 
-#: src/HexDialogs.cpp:1796
+#: src/HexDialogs.cpp:1845
 msgid "16bit - Words"
 msgstr "16bit - Words"
 
-#: src/HexDialogs.cpp:1797
+#: src/HexDialogs.cpp:1846
 msgid "32bit - Dwords"
 msgstr "32bit - Dwords"
 
-#: src/HexDialogs.cpp:1798
+#: src/HexDialogs.cpp:1847
 msgid "64bit - Qwords"
 msgstr "64bit - Qwords"
 
-#: src/HexDialogs.cpp:2009
+#: src/HexDialogs.cpp:2053
 msgid "Selected block bigger than limit."
 msgstr "Selezionato blocco più grande dei limiti."
 
-#: src/HexDialogs.cpp:2213
+#: src/HexDialogs.cpp:2110 src/HexDialogs.cpp:2116 src/HexDialogs.cpp:2122
+#: src/HexDialogs.cpp:2128 src/HexDialogs.cpp:2132 src/HexDialogs.cpp:2138
+#: src/HexDialogs.cpp:2178
+msgid "Generated by"
+msgstr "Generato da"
+
+#: src/HexDialogs.cpp:2285
 msgid "File #1 is not readable."
 msgstr "Il file #1 non è leggibile."
 
-#: src/HexDialogs.cpp:2217
+#: src/HexDialogs.cpp:2289
 msgid "File #2 is not readable."
 msgstr "Il file #2 non è leggibile."
 
-#: src/HexDialogs.cpp:2233
+#: src/HexDialogs.cpp:2305
 msgid "Error, File #1 cannot open."
-msgstr "Errore, File #1 non può essere aperto"
+msgstr "Errore, il File #1 non può essere aperto."
 
-#: src/HexDialogs.cpp:2237
+#: src/HexDialogs.cpp:2309
 msgid "Error, File #2 cannot open."
-msgstr "Errore, File #2 non può essere aperto"
+msgstr "Errore, il File #2 non può essere aperto."
 
-#: src/HexDialogs.cpp:2243
+#: src/HexDialogs.cpp:2315
 msgid "Error, Save File cannot open."
-msgstr "Errore, Salva File non può essere aperto"
+msgstr "Errore, impossibile aprire il file di salvataggio."
 
-#: src/HexDialogs.cpp:2246
+#: src/HexDialogs.cpp:2319
 msgid "Comparing files..."
 msgstr "Sto comparando dei files..."
 
-#: src/HexDialogs.cpp:2248
+#: src/HexDialogs.cpp:2321
 msgid "wxHexEditor Comparing"
 msgstr "wxHexEditor Confronto"
 
-#: src/HexDialogs.cpp:2402
+#: src/HexDialogs.cpp:2468
 msgid "Sorry, this program supports up to 500K differences."
 msgstr "Spiacente, questo programma supporta fino a 500K differenze."
 
-#: src/HexDialogs.cpp:2402
+#: src/HexDialogs.cpp:2468
 msgid "Remaining differences not shown."
-msgstr "Restanti differenze non mostrate."
+msgstr "Le restanti differenze non saranno mostrate."
 
-#: src/HexDialogs.cpp:2402
+#: src/HexDialogs.cpp:2468
 msgid "Error on Comparison"
 msgstr "Errore durante il Confronto"
 
-#: src/HexDialogs.cpp:2412
-msgid "Comparison Speed : "
+#: src/HexDialogs.cpp:2478
+msgid "Comparison Speed :"
 msgstr "Velocità di comparazione :"
 
-#: src/HexDialogs.cpp:2434
-msgid "File #1 : "
-msgstr "File #1 : "
+#: src/HexDialogs.cpp:2500
+msgid "File #1 :"
+msgstr "File #1 :"
 
-#: src/HexDialogs.cpp:2434
-msgid "File #2 : "
-msgstr "File #2 : "
+#: src/HexDialogs.cpp:2500
+msgid "File #2 :"
+msgstr "File #2 :"
 
-#: src/HexDialogs.cpp:2477 src/HexDialogs.cpp:2481
+#: src/HexDialogs.cpp:2541 src/HexDialogs.cpp:2544
 msgid "This part doesn't exist at compared file"
 msgstr "Questa parte non esiste nel file confrontato"
 
-#: src/HexDialogs.cpp:2524
+#: src/HexDialogs.cpp:2581
 msgid "Error, Save File is not selected."
-msgstr "Errore, Salva File non è selezionato."
+msgstr "Errore, il file di salvataggio non è selezionato."
 
-#: src/HexDialogs.cpp:2666
+#: src/HexDialogs.cpp:2732
 msgid "Cannot calculate checksum of an empty file."
 msgstr "Impossibile calcolare il checksum di un file vuoto."
 
-#: src/HexDialogs.cpp:2672
+#: src/HexDialogs.cpp:2738
 msgid "File: "
 msgstr "File: "
 
-#: src/HexDialogs.cpp:2673
+#: src/HexDialogs.cpp:2738
 msgid "Notice: Checksum includes non-saved changes."
 msgstr "Avviso: Checksum include modifiche non salvate."
 
-#: src/HexDialogs.cpp:2691
+#: src/HexDialogs.cpp:2755
 msgid "Results copied to the clipboard."
 msgstr "Risultati copiati negli appunti."
 
-#: src/HexDialogs.cpp:2691
+#: src/HexDialogs.cpp:2755
 msgid "Checksum Results"
 msgstr "Risultati Checksum"
 
-#: src/HexDialogs.cpp:2712 src/HexEditor.cpp:173
+#: src/HexDialogs.cpp:2774 src/HexEditor.cpp:171
 msgid "Please wait while calculating checksum."
-msgstr "Attendere, stò calcolando il checksum."
+msgstr "Attendere, sto calcolando il checksum."
 
-#: src/HexDialogs.cpp:2714 src/HexEditor.cpp:175
+#: src/HexDialogs.cpp:2776 src/HexEditor.cpp:173
 msgid "Calculating Checksum"
-msgstr "Stò calcolando il Checksum"
+msgstr "Sto calcolando il Checksum"
 
-#: src/HexDialogs.cpp:2775 src/HexEditor.cpp:195
-msgid "Hash Speed : "
+#: src/HexDialogs.cpp:2835 src/HexEditor.cpp:195
+msgid "Hash Speed :"
 msgstr "Velocità Hash :"
 
-#: src/HexDialogs.cpp:3161
+#: src/HexDialogs.cpp:3259
 msgid "Are you sure about resetting colours?"
 msgstr "Sei sicuro di voler ripristinare i colori?"
 
-#: src/HexDialogs.cpp:3161
+#: src/HexDialogs.cpp:3259
 msgid "Resetting Hex Colours"
 msgstr "Ripristino i Colori Esadecimali"
 
-#: src/HexDialogs.cpp:3200
+#: src/HexDialogs.cpp:3299
 msgid "Please wait while backing up disk/partition image."
-msgstr "Attendi, stò eseguendo il backup dell'immagine disco/partizione."
+msgstr "Attendi, sto eseguendo il backup dell'immagine disco/partizione."
 
-#: src/HexDialogs.cpp:3202
+#: src/HexDialogs.cpp:3301
 msgid "Disk/Partition Backup"
 msgstr "Backup del Disco/Partizione"
 
-#: src/HexDialogs.cpp:3220
+#: src/HexDialogs.cpp:3321
 msgid "Error on writing to backup image."
 msgstr "Errore durante la scrittura dell'immagine di backup."
 
-#: src/HexDialogs.cpp:3220 src/HexDialogs.cpp:3285
+#: src/HexDialogs.cpp:3321 src/HexDialogs.cpp:3387
 msgid "ERROR!"
 msgstr "ERRORE!"
 
-#: src/HexDialogs.cpp:3228
-msgid "Backup Speed : "
+#: src/HexDialogs.cpp:3329
+msgid "Backup Speed :"
 msgstr "Velocità di Backup :"
 
-#: src/HexDialogs.cpp:3257
+#: src/HexDialogs.cpp:3358
 msgid "Backup operation completed."
 msgstr "Operazione di Backup completata."
 
-#: src/HexDialogs.cpp:3257 src/HexDialogs.cpp:3326 src/HexDialogs.cpp:3386
+#: src/HexDialogs.cpp:3358 src/HexDialogs.cpp:3429 src/HexDialogs.cpp:3491
 msgid "Operation Complete"
 msgstr "Operazione Competata"
 
-#: src/HexDialogs.cpp:3281 src/HexDialogs.cpp:3341
-msgid "WARNING! THIS OPERATION WILL DESTROY EVERY INFORMATION AT :\n"
-msgstr "ATTENZIONE! QUESTA OPERAZIONE DISTRUGGERÀ OGNI INFORMAZIONE IN :\n"
+#: src/HexDialogs.cpp:3383 src/HexDialogs.cpp:3444
+msgid "WARNING! THIS OPERATION WILL DESTROY EVERY INFORMATION AT :"
+msgstr "ATTENZIONE! QUESTA OPERAZIONE DISTRUGGERÀ OGNI INFORMAZIONE IN :"
 
-#: src/HexDialogs.cpp:3281 src/HexDialogs.cpp:3341
+#: src/HexDialogs.cpp:3383 src/HexDialogs.cpp:3444
 msgid "ARE YOU SURE?"
 msgstr "SEI SICURO?"
 
-#: src/HexDialogs.cpp:3281 src/HexDialogs.cpp:3290 src/HexDialogs.cpp:3341
+#: src/HexDialogs.cpp:3383 src/HexDialogs.cpp:3392 src/HexDialogs.cpp:3444
 msgid "WARNING!"
 msgstr "ATTENZIONE!"
 
-#: src/HexDialogs.cpp:3285
+#: src/HexDialogs.cpp:3387
 msgid "ERROR!: Disk space is smaller than the image file."
 msgstr "ERRORE!: Lo spazio su disco è più piccolo del file di immagine."
 
-#: src/HexDialogs.cpp:3290
-msgid ""
-"WARNING!: Disk space is bigger than the image file. \n"
-"Remaining space will remain untouched."
-msgstr "ATTENZIONE!: Lo spazio su disco è più grande del file di immagine.\nLo spazio restante rimarrà invariato."
+#: src/HexDialogs.cpp:3392
+msgid "WARNING!: Disk space is bigger than the image file."
+msgstr "ERRORE!: Lo spazio su disco è più grande del file di immagine."
 
-#: src/HexDialogs.cpp:3294
+#: src/HexDialogs.cpp:3392
+msgid "Remaining space will remain untouched."
+msgstr "Lo spazio residuo non verrà toccato."
+
+#: src/HexDialogs.cpp:3396
 msgid "Please wait while restoring disk/partition."
-msgstr "Attendere, stò ripristinando il disco/partizione."
+msgstr "Attendere il ripristino del disco/partizione."
 
-#: src/HexDialogs.cpp:3296
+#: src/HexDialogs.cpp:3398
 msgid "Disk/Partition Restore"
 msgstr "Ripristino Disco/Partizione"
 
-#: src/HexDialogs.cpp:3318
-msgid "Restore Speed : "
+#: src/HexDialogs.cpp:3421
+msgid "Restore Speed :"
 msgstr "Velocità di Ripristino :"
 
-#: src/HexDialogs.cpp:3326
+#: src/HexDialogs.cpp:3429
 msgid "Restore operation completed."
 msgstr "Operazione di ripristino completata."
 
-#: src/HexDialogs.cpp:3344
+#: src/HexDialogs.cpp:3447
 msgid "Please wait while erasing disk/partition image."
 msgstr "Attendere la cancellazione del disco/immagine della partizione."
 
-#: src/HexDialogs.cpp:3346
+#: src/HexDialogs.cpp:3449
 msgid "Disk/Partition Erase"
 msgstr "Cancella Disco/Partizione"
 
-#: src/HexDialogs.cpp:3379
-msgid "Erase Speed : "
+#: src/HexDialogs.cpp:3484
+msgid "Erase Speed :"
 msgstr "Velocita Cancellazione :"
 
-#: src/HexDialogs.cpp:3386
+#: src/HexDialogs.cpp:3491
 msgid "Erase operation completed."
 msgstr "Operazione di cancellazione completata."
 
-#: src/HexEditor.cpp:164
+#: src/HexEditorApp.cpp:232
+msgid "This language is not supported by the system."
+msgstr "Questa lingua non è supportata dal sistema."
+
+#: src/HexEditor.cpp:162
 msgid "Cannot read hash file!"
 msgstr "Non posso leggere il file hash!"
 
@@ -528,244 +573,273 @@ msgstr "Hash del file:"
 
 #: src/HexEditor.cpp:211
 msgid "Hash File:"
-msgstr "Hash del file:"
+msgstr "File Hash:"
 
-#: src/HexEditor.cpp:212 src/HexEditor.cpp:216
+#: src/HexEditor.cpp:212 src/HexEditor.cpp:215
 msgid "Hash Result"
 msgstr "Risultato Hash"
 
-#: src/HexEditor.cpp:216
+#: src/HexEditor.cpp:215
 msgid "File Verified."
 msgstr "File Verificato."
 
-#: src/HexEditor.cpp:223
+#: src/HexEditor.cpp:222
 msgid "Critical Error. File pointer is not empty!"
 msgstr "Errore Critico. Il puntatore del file non è vuoto!"
 
-#: src/HexEditor.cpp:335
+#: src/HexEditor.cpp:377
 msgid ""
-"Switching to XORView Thru mode will reset Undo&Redo buffer. Unsaved changes will be discarded.\n"
-" Note also that you can't use methods that change file size (like delete and inject) while XORView Thru mode is active."
-msgstr "Passando alla modalità \"Visuale XOR\", tutti i buffer Annulla&Ripristina saranno ripristinati e le modifiche non salvata andranno perse.\nInoltre, non puoi usare metodi che cambiano la dimensione del file (come cancella e inietta) con la modalità \"Visuale XOR\" abilitata."
+"Switching to XORView Thru mode will reset Undo&Redo buffer. Unsaved changes "
+"will be discarded."
+msgstr ""
+"Passando alla modalità \"Visuale XOR\", tutti i buffer Annulla&Ripristina "
+"saranno ripristinati e le modifiche non salvata andranno perse."
 
-#: src/HexEditor.cpp:335
+#: src/HexEditor.cpp:378
+msgid ""
+"Note also that you can't use methods that change file size (like delete and "
+"inject) while XORView Thru mode is active."
+msgstr ""
+"Inoltre, non puoi usare metodi che cambiano la dimensione del file (come "
+"cancella e inietta) con la modalità \"Visuale XOR\" abilitata."
+
+#: src/HexEditor.cpp:378
 msgid "XORView Thru Warning"
 msgstr "Avvertimento Visuale XOR"
 
-#: src/HexEditor.cpp:355
+#: src/HexEditor.cpp:396 src/HexEditorFrame.cpp:536
+msgid "Choose a file for save as"
+msgstr "Seleziona un file per salvarlo come"
+
+#: src/HexEditor.cpp:413
 msgid "File in Read Only mode. Cannot save file."
 msgstr "File in modalità Sola Lettura. Non posso salvare il file."
 
-#: src/HexEditor.cpp:355 src/HexEditor.cpp:364 src/HexEditor.cpp:380
+#: src/HexEditor.cpp:413 src/HexEditor.cpp:422 src/HexEditor.cpp:437
 msgid "File Save"
 msgstr "Salva File"
 
-#: src/HexEditor.cpp:359
+#: src/HexEditor.cpp:417
 msgid ""
 "File has some insertion/deletions. You cannot save this file-self (yet). "
 "Please use SaveAs."
-msgstr "Il file ha alcune aggiunte / cancellazioni. Non è possibile salvare questo file su se stesso (non ancora). Utilizza SaveAs."
+msgstr ""
+"Il file ha alcune aggiunte/cancellazioni. Non è possibile salvare questo "
+"file su se stesso (non ancora). Utilizza SaveAs."
 
-#: src/HexEditor.cpp:359
+#: src/HexEditor.cpp:417
 msgid "File Save Error."
 msgstr "Errore salvataggio file."
 
-#: src/HexEditor.cpp:364
-msgid "Do you want to save this file?"
-msgstr "Vuoi salvare questo file?"
+#: src/HexEditor.cpp:422 src/HexEditor.cpp:521
+msgid "Do you want to save"
+msgstr "Vuoi salvare il file"
 
-#: src/HexEditor.cpp:369
+#: src/HexEditor.cpp:427
 msgid "File cannot saved. Operation Cancelled"
 msgstr "Il file non può essere salvato. Operazione Cancellata"
 
-#: src/HexEditor.cpp:369
+#: src/HexEditor.cpp:427
 msgid "File Save Error"
 msgstr "Errore salvataggio file"
 
-#: src/HexEditor.cpp:380
-msgid "File is not changed. Nothing to save.\n"
-msgstr "Il file non è cambiato. Nulla da salvare.\n"
+#: src/HexEditor.cpp:437
+msgid "File is not changed. Nothing to save."
+msgstr "Il file non è cambiato. Nulla da salvare."
 
-#: src/HexEditor.cpp:393
+#: src/HexEditor.cpp:454
 #, c-format
 msgid ""
 "There is not enough free disk space.\n"
 "Required: %s\n"
 "Available: %s"
-msgstr "Non c'è spazio libero sufficiente sul disco.\nRichiesto : %s\nDisponibile : %s"
+msgstr ""
+"Non c'è spazio libero sufficiente sul disco.\n"
+"Richiesto : %s\n"
+"Disponibile : %s"
 
-#: src/HexEditor.cpp:395
+#: src/HexEditor.cpp:457
 msgid "Not Enough Space"
 msgstr "Spazio non sufficiente"
 
-#: src/HexEditor.cpp:404
+#: src/HexEditor.cpp:466
 msgid "File save in progress"
 msgstr "Salvataggio del file in corso"
 
-#: src/HexEditor.cpp:406
+#: src/HexEditor.cpp:468
 msgid "Saving file"
 msgstr "Sto salvando il file"
 
-#: src/HexEditor.cpp:427
-msgid "Write Speed : "
+#: src/HexEditor.cpp:491
+msgid "Write Speed :"
 msgstr "Velocità Scrittura :"
 
-#: src/HexEditor.cpp:433
-msgid "File cannot save as "
+#: src/HexEditor.cpp:497
+msgid "File cannot save as"
 msgstr "Il file non può essere salvato come"
 
-#: src/HexEditor.cpp:446
-msgid "Do you want to save file?\n"
-msgstr "Vuoi salvare il file?\n"
-
-#: src/HexEditor.cpp:446
-msgid "File Has Changed!"
-msgstr "Hash del file modificato!"
-
-#: src/HexEditor.cpp:461
-msgid ""
-"TAG file cannot be saved to default location.\n"
-"Do you want to Export TAGs file?"
-msgstr "Il file TAG non può essere salvato nella posizione di default.\nVuoi esportare il file dei TAG?"
-
-#: src/HexEditor.cpp:461
-msgid "TAGs Cannot Be Saved!!"
-msgstr "I TAG non possono essere salvati!"
-
-#: src/HexEditor.cpp:463 src/HexEditorFrame.cpp:624
-msgid "Choose a file for export TAGs"
-msgstr "Seleziona un file per esportare i TAG"
-
-#: src/HexEditor.cpp:473
-msgid "TAGs cannot be exported to file : "
-msgstr "I TAG non possono essere esportati nel file :"
-
-#: src/HexEditor.cpp:576
-msgid "Enter hex value(s) for fill"
-msgstr "Inserisci il valore/i esadecimali per il riempimento"
-
-#: src/HexEditor.cpp:576
-msgid "Fill Dialog"
-msgstr "Riempire la finestra di dialogo"
-
-#: src/HexEditor.cpp:577
-msgid "Fill"
-msgstr "Riempi"
-
-#: src/HexEditor.cpp:595
+#: src/HexEditor.cpp:509
 msgid "Choose a file for saving dump"
 msgstr "Scegliere un file per salvare il dump"
 
-#: src/HexEditor.cpp:616
-msgid "Dump cannot saved as "
-msgstr "Dump non può essere salvato come"
+#: src/HexEditor.cpp:521
+msgid "File Has Changed!"
+msgstr "Il file è stato modificato!"
 
-#: src/HexEditor.cpp:628 src/HexEditor.cpp:1405
-msgid "Showing Page: %"
-msgstr "Visualizza Pagina: %"
+#: src/HexEditor.cpp:536
+msgid "This file is currently locked by:"
+msgstr "In questo momento il file è bloccato da:"
 
-#: src/HexEditor.cpp:647
+#: src/HexEditor.cpp:536
+msgid "File Is Locked!"
+msgstr "Il file è bloccato!"
+
+#: src/HexEditor.cpp:542
+msgid "TAG file cannot be saved to default location."
+msgstr "Il file TAG non può essere salvato nella posizione di default."
+
+#: src/HexEditor.cpp:542
+msgid "Do you want to Export TAGs file?"
+msgstr "Vuoi esportare il file TAG?"
+
+#: src/HexEditor.cpp:543
+msgid "TAGs Cannot Be Saved!"
+msgstr "I TAG non possono essere salvati!"
+
+#: src/HexEditor.cpp:545 src/HexEditorFrame.cpp:623
+msgid "Choose a file for export TAGs"
+msgstr "Seleziona un file per esportare i TAG"
+
+#: src/HexEditor.cpp:555
+msgid "TAGs cannot be exported to file :"
+msgstr "I TAG non possono essere esportati nel file :"
+
+#: src/HexEditor.cpp:658
+msgid "Enter hex value(s) for fill"
+msgstr "Inserisci il valore/i esadecimali per il riempimento"
+
+#: src/HexEditor.cpp:658
+msgid "Fill Dialog"
+msgstr "Finestra di dialogo per riempimento"
+
+#: src/HexEditor.cpp:659
+msgid "Fill"
+msgstr "Riempi"
+
+#: src/HexEditor.cpp:680 src/HexEditor.cpp:1425
+msgid "Showing Page:"
+msgstr "Visualizza Pagina:"
+
+#: src/HexEditor.cpp:699
 msgid "File cannot read!"
 msgstr "Il file non può essere letto!"
 
-#: src/HexEditor.cpp:1069 src/HexEditor.cpp:1409
-msgid "Selected Block: N/A"
-msgstr "Blocco Selezionato: N/A"
+#: src/HexEditor.cpp:781
+msgid "File is locked for edit."
+msgstr "Il file è bloccato per la modifica."
 
-#: src/HexEditor.cpp:1070 src/HexEditor.cpp:1410
-msgid "Block Size: N/A"
-msgstr "Dimensioni Blocco: N/A"
-
-#: src/HexEditor.cpp:1119 src/HexEditorFrame.cpp:306 src/HexEditorGui.cpp:92
-#: src/HexEditorGui.cpp:1552
+#: src/HexEditor.cpp:1154 src/HexEditorGui.cpp:344 src/HexEditorGui.cpp:1708
 msgid "Copy"
 msgstr "Copia"
 
-#: src/HexEditor.cpp:1120
-msgid "CopyAs"
-msgstr "CopiaCome"
+#: src/HexEditor.cpp:1155
+msgid "CopyAs\tCTRL+SHIFT+C"
+msgstr "Copia come\tCTRL+SHIFT+C"
 
-#: src/HexEditor.cpp:1121 src/HexEditorFrame.cpp:307 src/HexEditorGui.cpp:112
+#: src/HexEditor.cpp:1156 src/HexEditorGui.cpp:346
 msgid "Paste"
 msgstr "Incolla"
 
-#: src/HexEditor.cpp:1124 src/HexEditorGui.cpp:107
+#: src/HexEditor.cpp:1159 src/HexEditorGui.cpp:348
 msgid "Cut"
 msgstr "Taglia"
 
-#: src/HexEditor.cpp:1125 src/HexEditorGui.cpp:122 src/HexPanels.cpp:338
+#: src/HexEditor.cpp:1160 src/HexEditorGui.cpp:125 src/HexEditorGui.cpp:350
+#: src/HexPanels.cpp:511
 msgid "Delete"
 msgstr "Cancella"
 
-#: src/HexEditor.cpp:1126 src/HexEditorFrame.cpp:311 src/HexEditorGui.cpp:127
+#: src/HexEditor.cpp:1161 src/HexEditorGui.cpp:130 src/HexEditorGui.cpp:352
 msgid "Insert"
 msgstr "Inserisci"
 
-#: src/HexEditor.cpp:1135 src/HexEditorGui.cpp:102
-msgid "Save As Dump"
-msgstr "Salva come Dump"
+#: src/HexEditor.cpp:1170 src/HexEditorGui.cpp:105
+msgid "Save As Dump\tCTRL+ALT+S"
+msgstr "Salva come Dump\tCTRL+ALT+S"
 
-#: src/HexEditor.cpp:1136 src/HexEditorGui.cpp:117
+#: src/HexEditor.cpp:1171 src/HexEditorGui.cpp:120
 msgid "Fill Selection"
 msgstr "Riempi la selezione"
 
-#: src/HexEditor.cpp:1138
+#: src/HexEditor.cpp:1173
 msgid "Set Selection Block Start"
-msgstr "Setta Inizio Blocco di Selezione"
+msgstr "Setta l'Inizio del Blocco di Selezione"
 
-#: src/HexEditor.cpp:1140
+#: src/HexEditor.cpp:1175
 msgid "Set Selection Block End"
-msgstr "Setta Fine Blocco Selezione"
+msgstr "Setta la Fine del Blocco di Selezione"
 
-#: src/HexEditor.cpp:1142
-msgid "Quick Tag"
-msgstr "Tag Veloce"
+#: src/HexEditor.cpp:1177
+msgid "Quick Tag\tCTRL+T"
+msgstr "Tag Veloce\tCTRL+T"
 
-#: src/HexEditor.cpp:1142
+#: src/HexEditor.cpp:1177
 msgid "Creates empty tag with Random Color."
 msgstr "Crea un tag vuoto con un Colore Casuale."
 
-#: src/HexEditor.cpp:1143
-msgid "New Tag"
-msgstr "Nuovo Tag"
+#: src/HexEditor.cpp:1178
+msgid "New Tag\tCTRL+SHIFT+T"
+msgstr "Nuovo Tag\tCTRL+SHIFT+C"
 
-#: src/HexEditor.cpp:1144
+#: src/HexEditor.cpp:1179
 msgid "Tag Edit"
 msgstr "Modifica Tag"
 
-#: src/HexEditor.cpp:1406
-msgid "Cursor Offset: "
+#: src/HexEditor.cpp:1426
+msgid "Cursor Offset:"
 msgstr "Offset Cursore:"
 
-#: src/HexEditor.cpp:1407
-#, c-format
-msgid "Cursor Value: %u"
-msgstr "Valore Cursore: %u"
+#: src/HexEditor.cpp:1427
+msgid "Cursor Value:"
+msgstr "Valore Cursore:"
 
-#: src/HexEditor.cpp:1413
-msgid "Selected Block: %"
-msgstr "Blocco Selezionato: %"
+#: src/HexEditor.cpp:1429
+msgid "Selected Block: N/A"
+msgstr "Blocco Selezionato: N/D"
 
-#: src/HexEditor.cpp:1414
-msgid "Block Size: %"
-msgstr "Dimensione Blocco: %"
+#: src/HexEditor.cpp:1430
+msgid "Block Size: N/A"
+msgstr "Dimensioni Blocco: N/D"
 
-#: src/HexEditor.cpp:1465
-#, c-format
+#: src/HexEditor.cpp:1432
+msgid "Selected Block:"
+msgstr "Blocco Selezionato:"
+
+#: src/HexEditor.cpp:1433
+msgid "Block Size:"
+msgstr "Dimensione Blocco:"
+
+#: src/HexEditor.cpp:1504
 msgid ""
-"Notice!: This command will increase the file size and will generate too much overhead on file save.\n"
-"How many bytes do you want to inject to location to offset location %lld?"
-msgstr "Avviso !: Questo comando aumenterà la dimensione del file e genererà un sovraccarico durante il salvataggio del file.\nQuanti byte vuoi iniettare per compensare la posizione %lld?"
+"Notice!: This command will increase the file size and will generate too much "
+"overhead on file save."
+msgstr ""
+"Avviso !: Questo comando aumenterà la dimensione del file e genererà un "
+"sovraccarico durante il salvataggio del file."
 
-#: src/HexEditor.cpp:1466
+#: src/HexEditor.cpp:1505
+msgid "How many bytes do you want to inject to location to offset location"
+msgstr "Quanti byte vuoi iniettare per compensare la posizione"
+
+#: src/HexEditor.cpp:1507
 msgid "Bytes"
 msgstr "Bytes"
 
-#: src/HexEditor.cpp:1466
+#: src/HexEditor.cpp:1507
 msgid "Injection!"
 msgstr "Iniezione!"
 
-#: src/HexEditor.cpp:1551
+#: src/HexEditor.cpp:1590
 msgid ""
 "WARNING:\n"
 "The text you are copying includes a null character\n"
@@ -773,1258 +847,1170 @@ msgid ""
 "\n"
 "If copying to another file in wxHexEditor you\n"
 "should copy from the Hex pane, not the text pane"
-msgstr "ATTENZIONE:\nIl testo che stai copiando include un carattere NULL\n(00 nel pannello hex) e sarà troncato!\n\nSe stai copiando un altro file in wxHexEditor,\ndovresti copiarlo dal pannello esadecimale, non dal pannello Testo"
+msgstr ""
+"ATTENZIONE:\n"
+"Il testo che stai copiando include un carattere NULL\n"
+"(00 nel pannello hex) e sarà troncato!\n"
+"\n"
+"Se stai copiando un altro file in wxHexEditor,\n"
+"dovresti copiarlo dal pannello esadecimale, non dal pannello Testo"
 
-#: src/HexEditor.cpp:1562
+#: src/HexEditor.cpp:1600
 msgid "You have no RAM to copy this data."
 msgstr "Non hai abbastanza RAM per copiare questi dati."
 
-#: src/HexEditor.cpp:1567
+#: src/HexEditor.cpp:1604
 msgid ""
 "You have tried to copy more than 10 MB of data.\n"
 "Copying above 10 MB to clipboard is not allowed.\n"
 "Only internal copy buffer used!"
-msgstr "Hai provato a copiare più di 10 MB di dati.\nNon è consentito copiare oltre 10 MB negli appunti.\nSarà utilizzata solo la memoria del buffer interno!"
+msgstr ""
+"Hai provato a copiare più di 10 MB di dati.\n"
+"Non è consentito copiare oltre 10 MB negli appunti.\n"
+"Sarà utilizzata solo la memoria del buffer interno!"
 
-#: src/HexEditor.cpp:1599
+#: src/HexEditor.cpp:1625
+msgid ""
+"You have tried to copy more than 1 GB of data.\n"
+"Copying above 10 MB to clipboard is not allowed.\n"
+"Current file will be locked for further changes.\n"
+"Only internal copy mark used!"
+msgstr ""
+"Hai provato a copiare più di 1 GB di dati.\n"
+"Non è consentito copiare oltre 10 MB negli appunti.\n"
+"Sarà utilizzata solo la memoria del buffer interno!"
+
+#: src/HexEditor.cpp:1655
 msgid "No data available at clipboad!"
 msgstr "Nessun dato disponibile negli Appunti!"
 
-#: src/HexEditor.cpp:1601
+#: src/HexEditor.cpp:1657 src/HexEditor.cpp:1674
 msgid "Note: Used internal binary copy buffer at paste operation."
-msgstr "Nota: Utilizzato buffer di copia binaria interno nell'operazione di incolla."
+msgstr ""
+"Nota: Utilizzato buffer di copia binaria interno nell'operazione di incolla."
 
-#: src/HexEditorFrame.cpp:197
+#: src/HexEditor.cpp:1818
+msgid "Failed to open the bus."
+msgstr "Impossibile aprire il bus."
+
+#: src/HexEditorFrame.cpp:124 src/HexEditorFrame.cpp:870
+msgid "wxHexEditor is a hex editor for HUGE files and devices."
+msgstr "wxHexEditor è un editor esadecimale per dispositivi e file ENORMI."
+
+#: src/HexEditorFrame.cpp:125
+msgid "Copyright (C) 2006-2012  Erdem U. Altinyurt"
+msgstr "Copyright (C) 2006-2012  Erdem U. Altinyurt"
+
+#: src/HexEditorFrame.cpp:127
+msgid "This program is free software; you can redistribute it and/or"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:128
+msgid "modify it under the terms of the GNU General Public License"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:129
+msgid "as published by the Free Software Foundation version 2 of the License."
+msgstr ""
+
+#: src/HexEditorFrame.cpp:130
+msgid "This program is distributed in the hope that it will be useful,"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:131
+msgid "but WITHOUT ANY WARRANTY; without even the implied warranty of"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:132
+msgid "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:133
+msgid "GNU General Public License for more details."
+msgstr ""
+
+#: src/HexEditorFrame.cpp:135
+msgid "You should have received a copy of the GNU General Public License"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:136
+msgid "along with this program; if not, write to the Free Software"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:137
+msgid ""
+"Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, "
+"USA."
+msgstr ""
+
+#: src/HexEditorFrame.cpp:140
+msgid "mhash used under LGPL licence, Nikos Mavroyanopoulos (c) 1998-2008"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:141
+msgid "Udis86 used under BSD licence, Vivek Thampi (c) 2002-2008"
+msgstr ""
+
+#: src/HexEditorFrame.cpp:215
 msgid "License Agreement"
 msgstr "Contratto di Licenza"
 
-#: src/HexEditorFrame.cpp:293
-msgid "New File"
-msgstr "Nuovo File"
-
-#: src/HexEditorFrame.cpp:293
-msgid "New file"
-msgstr "Nuovo file"
-
-#: src/HexEditorFrame.cpp:294
-msgid "Open File"
-msgstr "Apri File"
-
-#: src/HexEditorFrame.cpp:294
-msgid "Open"
-msgstr "Apri"
-
-#: src/HexEditorFrame.cpp:295
-msgid "Save File"
-msgstr "Salva File"
-
-#: src/HexEditorFrame.cpp:295 src/HexEditorGui.cpp:1822
-#: src/HexEditorCtrl/wxHexCtrl/TagDialogGui.cpp:59
-msgid "Save"
-msgstr "Salva"
-
-#: src/HexEditorFrame.cpp:296
-msgid "SaveAs File"
-msgstr "Salva File con nome"
-
-#: src/HexEditorFrame.cpp:296
-msgid "Save as"
-msgstr "Salva come"
-
-#: src/HexEditorFrame.cpp:297
-msgid "Close File"
-msgstr "Chiudi File"
-
-#: src/HexEditorFrame.cpp:297
-msgid "Close"
-msgstr "Chiudi"
-
-#: src/HexEditorFrame.cpp:300
-msgid "Find and replace"
-msgstr "Trova e Sostituisci"
-
-#: src/HexEditorFrame.cpp:301
-msgid "GoTo"
-msgstr "Vai a"
-
-#: src/HexEditorFrame.cpp:303
-msgid "Undo"
-msgstr "Annulla"
-
-#: src/HexEditorFrame.cpp:304
-msgid "Redo"
-msgstr "Riesegui"
-
-#: src/HexEditorFrame.cpp:306
-msgid "Copy Block"
-msgstr "Copia Blocco"
-
-#: src/HexEditorFrame.cpp:307
-msgid "Paste Block"
-msgstr "Incolla Blocco"
-
-#: src/HexEditorFrame.cpp:309
-msgid "Cut Block"
-msgstr "Taglia Blocco"
-
-#: src/HexEditorFrame.cpp:309
-msgid "Cuts selected block and copies to clipboard"
-msgstr "Taglia il blocco selezionato e copialo negli appunti"
-
-#: src/HexEditorFrame.cpp:310
-msgid "Delete Block"
-msgstr "Cancella Blocco"
-
-#: src/HexEditorFrame.cpp:310
-msgid "Deletes selected block"
-msgstr "Cancella blocco selezionato"
-
-#: src/HexEditorFrame.cpp:311
-msgid "Insert Block"
-msgstr "Inserisci Blocco"
-
-#: src/HexEditorFrame.cpp:323 src/HexEditorFrame.cpp:324
-#: src/HexEditorGui.cpp:156
+#: src/HexEditorFrame.cpp:338 src/HexEditorGui.cpp:159
 msgid "Toolbar"
 msgstr "Barra degli strumenti"
 
-#: src/HexEditorFrame.cpp:330 src/HexEditorFrame.cpp:331
+#: src/HexEditorFrame.cpp:341
 msgid "TagPanel"
-msgstr "PanelloTag"
+msgstr "Pannello Tag"
 
-#: src/HexEditorFrame.cpp:341 src/HexEditorFrame.cpp:342
-#: src/HexEditorGui.cpp:168
+#: src/HexEditorFrame.cpp:344 src/HexEditorGui.cpp:171
 msgid "Disassembler Panel"
 msgstr "Pannello Disassembler"
 
-#: src/HexEditorFrame.cpp:353 src/HexEditorFrame.cpp:354
+#: src/HexEditorFrame.cpp:348
 msgid "Search Results"
 msgstr "Risultati della Ricerca"
 
-#: src/HexEditorFrame.cpp:365 src/HexEditorFrame.cpp:366
+#: src/HexEditorFrame.cpp:352
 msgid "Comparison Results"
 msgstr "Risultati del confronto"
 
-#: src/HexEditorFrame.cpp:376 src/HexEditorFrame.cpp:377
+#: src/HexEditorFrame.cpp:355
 msgid "DataInterpreter"
-msgstr "DataInterpreter"
+msgstr "Interprete dati"
 
-#: src/HexEditorFrame.cpp:387 src/HexEditorFrame.cpp:388
-#: src/HexEditorGui.cpp:160
+#: src/HexEditorFrame.cpp:363 src/HexEditorGui.cpp:163
 msgid "InfoPanel"
-msgstr "InfoPanel"
+msgstr "Pannello informativo"
 
-#: src/HexEditorFrame.cpp:477
+#: src/HexEditorFrame.cpp:475
 msgid "MD5 File detected. Do you request MD5 verification?"
 msgstr "Rilevato file MD5. Richiedi la verifica MD5?"
 
-#: src/HexEditorFrame.cpp:477 src/HexEditorFrame.cpp:480
-#: src/HexEditorFrame.cpp:483
+#: src/HexEditorFrame.cpp:475 src/HexEditorFrame.cpp:478
+#: src/HexEditorFrame.cpp:481
 msgid "Checksum File Detected"
 msgstr "Rilevato file di checksum"
 
-#: src/HexEditorFrame.cpp:480
+#: src/HexEditorFrame.cpp:478
 msgid "SHA1 File detected. Do you request SHA1 verification?"
 msgstr "Rilevato file SHA1. Richiedi la verifica SHA1?"
 
-#: src/HexEditorFrame.cpp:483
+#: src/HexEditorFrame.cpp:481
 msgid "SHA256 File detected. Do you request SHA256 verification?"
 msgstr "Rilevato file SHA256. Richiedi la verifica SHA256?"
 
-#: src/HexEditorFrame.cpp:518
-msgid "Please indicate file size in decimal."
-msgstr "Indicare la dimensione in formato decimale."
+#: src/HexEditorFrame.cpp:523
+msgid "Please indicate file size."
+msgstr "Indicare la dimensione del file."
 
-#: src/HexEditorFrame.cpp:519
+#: src/HexEditorFrame.cpp:523
 msgid "Enter File Size:"
 msgstr "Inserire la Dimensione del File:"
 
-#: src/HexEditorFrame.cpp:526
+#: src/HexEditorFrame.cpp:532
 #, c-format
 msgid "Wrong input: %d please retry..."
 msgstr "Valore errato: %d riprovare prego..."
 
-#: src/HexEditorFrame.cpp:530 src/HexEditorFrame.cpp:588
-msgid "Choose a file for save as"
-msgstr "Seleziona un file per salvarlo come"
-
-#: src/HexEditorFrame.cpp:542
+#: src/HexEditorFrame.cpp:548
 msgid "File cannot create!"
 msgstr "Il file non può essere creato!"
 
-#: src/HexEditorFrame.cpp:558
+#: src/HexEditorFrame.cpp:565
 msgid "Choose a file for editing"
-msgstr "seleziona un file per la modifica"
+msgstr "Seleziona un file per la modifica"
 
-#: src/HexEditorFrame.cpp:608
+#: src/HexEditorFrame.cpp:607
 msgid "Choose a file for import TAGs"
 msgstr "Seleziona un file per importare i TAG"
 
-#: src/HexEditorFrame.cpp:616
-msgid "TAGS cannot be imported from "
+#: src/HexEditorFrame.cpp:615 src/HexEditorFrame.cpp:646
+msgid "TAGS cannot be imported from"
 msgstr "I TAG non possono essere importati da"
 
-#: src/HexEditorFrame.cpp:632
-msgid "TAGs cannot be exported to "
+#: src/HexEditorFrame.cpp:631
+msgid "TAGs cannot be exported to"
 msgstr "I TAG non possono essere esportati in"
 
-#: src/HexEditorFrame.cpp:636
+#: src/HexEditorFrame.cpp:634
 msgid "There is no TAGs to Export in current active file!"
 msgstr "Non ci sono TAG da esportare nel file attivo!"
 
-#: src/HexEditorFrame.cpp:692
+#: src/HexEditorFrame.cpp:638
+msgid "Choose a file for import template/TAGs to cursor offset"
+msgstr ""
+"Seleziona un file per importare il modello/i TAG in corrispondenza della "
+"posizione del cursore"
+
+#: src/HexEditorFrame.cpp:741
 msgid "Please enter process identification number."
 msgstr "Inserire il numero di identificazione processo."
 
-#: src/HexEditorFrame.cpp:692
+#: src/HexEditorFrame.cpp:741
 msgid "Enter PID:"
 msgstr "Inserire PID:"
 
-#: src/HexEditorFrame.cpp:692 src/HexEditorGui.cpp:234
+#: src/HexEditorFrame.cpp:741 src/HexEditorGui.cpp:245
 msgid "Open Process RAM"
 msgstr "Apri la RAM del Processo"
 
-#: src/HexEditorFrame.cpp:721
+#: src/HexEditorFrame.cpp:767
 msgid "Please restart program for changes."
 msgstr "Riavviare il programma per i cambiamenti."
 
-#: src/HexEditorFrame.cpp:742
+#: src/HexEditorFrame.cpp:786
 msgid "This mode will write changes every change to file DIRECTLY."
 msgstr "Questa modalità scrive DIRETTAMENTE ogni modifica al file."
 
-#: src/HexEditorFrame.cpp:742
+#: src/HexEditorFrame.cpp:786
 msgid "Warning!"
 msgstr "Attenzione!"
 
-#: src/HexEditorFrame.cpp:826
-msgid "wxHexEditor is a hex editor for HUGE files and devices."
-msgstr "wxHexEditor è un editor esadecimale per dispositivi e file ENORMI."
-
-#: src/HexEditorFrame.cpp:935
+#: src/HexEditorFrame.cpp:979
 msgid "You needed administration privileges to see available devices"
-msgstr "Sono necessari privilegi amministrativi per vedere i dispositivi disponibili."
+msgstr ""
+"Sono necessari privilegi amministrativi per vedere i dispositivi disponibili"
 
-#: src/HexEditorFrame.cpp:1210
-msgid "Cannot open dropped file: "
+#: src/HexEditorFrame.cpp:1280
+#, fuzzy
+msgid "Cannot open dropped file:"
 msgstr "Impossibile aprire il file caduto:"
 
-#: src/HexEditorFrame.cpp:1229 src/HexEditorGui.cpp:1032
+#: src/HexEditorFrame.cpp:1298 src/HexEditorGui.cpp:1221
 #, c-format
 msgid "New wxHexEditor version %s is available!"
 msgstr "È disponibile la nuova versione %s di wxHexEditor!"
 
-#: src/HexEditorGui.cpp:29
-msgid "&New"
-msgstr "&Nuovo"
+#: src/HexEditorGui.cpp:28
+msgid "&New\tCTRL+N"
+msgstr "&Nuovo\tCTRL+N"
 
-#: src/HexEditorGui.cpp:29
-msgid "CTRL+N"
-msgstr "CTRL+N"
-
-#: src/HexEditorGui.cpp:29
+#: src/HexEditorGui.cpp:28
 msgid "Creates a new file"
 msgstr "Crea un nuovo file"
 
-#: src/HexEditorGui.cpp:33
-msgid "&Open"
-msgstr "&Apri"
+#: src/HexEditorGui.cpp:32
+msgid "&Open\tCTRL+O"
+msgstr "&Apri\tCTRL+A"
 
-#: src/HexEditorGui.cpp:33
-msgid "CTRL+O"
-msgstr "CTRL+O"
-
-#: src/HexEditorGui.cpp:33
+#: src/HexEditorGui.cpp:32
 msgid "Open a file"
 msgstr "Apri un file"
 
-#: src/HexEditorGui.cpp:37
+#: src/HexEditorGui.cpp:36
 msgid "Open &Recent"
 msgstr "Apri &Recente"
 
-#: src/HexEditorGui.cpp:39
+#: src/HexEditorGui.cpp:38
 msgid "No Recent File"
 msgstr "Nessun file recente"
 
-#: src/HexEditorGui.cpp:46
-msgid "&Save"
-msgstr "&Salva"
+#: src/HexEditorGui.cpp:45
+msgid "&Save\tCTRL+S"
+msgstr "&Salva/tCTRL+S"
 
-#: src/HexEditorGui.cpp:46
-msgid "CTRL+S"
-msgstr "CTRL+S"
-
-#: src/HexEditorGui.cpp:46
+#: src/HexEditorGui.cpp:45
 msgid "Save modifications"
 msgstr "Salva le Modifiche"
 
-#: src/HexEditorGui.cpp:51
-msgid "Save &As"
-msgstr "S&Alva come"
+#: src/HexEditorGui.cpp:50
+msgid "Save As\tSHIFT+CTRL+S"
+msgstr "Salva &Come\tSHIFT+CTRL+S"
 
-#: src/HexEditorGui.cpp:51
-msgid "SHIFT+CTRL+S"
-msgstr "SHIFT+CTRL+S"
-
-#: src/HexEditorGui.cpp:51
+#: src/HexEditorGui.cpp:50
 msgid "Save current file as..."
 msgstr "Salva il file corrente come..."
 
-#: src/HexEditorGui.cpp:56
-msgid "&Close"
-msgstr "&Chiudi"
+#: src/HexEditorGui.cpp:55
+msgid "&Close\tCTRL+W"
+msgstr "&Chiudi\tCTRL+W"
 
-#: src/HexEditorGui.cpp:56
-msgid "CTRL+W"
-msgstr "CTRL+W"
-
-#: src/HexEditorGui.cpp:56
+#: src/HexEditorGui.cpp:55
 msgid "Close current file"
 msgstr "Chiudi il file corrente"
 
-#: src/HexEditorGui.cpp:63
+#: src/HexEditorGui.cpp:62
 msgid "Import TAGs"
 msgstr "Importa TAGs"
 
-#: src/HexEditorGui.cpp:67
+#: src/HexEditorGui.cpp:66
 msgid "Export TAGs"
 msgstr "Esporta TAGs"
 
-#: src/HexEditorGui.cpp:73
-msgid "&Quit"
-msgstr "&Esci"
+#: src/HexEditorGui.cpp:70
+msgid "Import Template"
+msgstr "Importa Modello"
 
-#: src/HexEditorGui.cpp:73
-msgid "CTRL+Q"
-msgstr "CTRL+Q"
+#: src/HexEditorGui.cpp:76
+msgid "&Quit\tCTRL+Q"
+msgstr "&Esci\tCTRL+Q"
 
-#: src/HexEditorGui.cpp:73
+#: src/HexEditorGui.cpp:76 src/HexEditorCtrl/wxHexCtrl/main.cpp:43
 msgid "Quit the application"
 msgstr "Chiudi l'applicazione"
 
-#: src/HexEditorGui.cpp:76
+#: src/HexEditorGui.cpp:79 src/HexEditorCtrl/wxHexCtrl/main.cpp:44
 msgid "&File"
 msgstr "&File"
 
-#: src/HexEditorGui.cpp:80
-msgid "&Undo"
-msgstr "Ann&Ulla"
+#: src/HexEditorGui.cpp:83
+msgid "&Undo\tCTRL+Z"
+msgstr "Annulla\tCTRL+Z"
 
-#: src/HexEditorGui.cpp:80
-msgid "CTRL+Z"
-msgstr "CTRL+Z"
-
-#: src/HexEditorGui.cpp:80
+#: src/HexEditorGui.cpp:83
 msgid "Undo last operation"
 msgstr "Annulla l'ultima operazione"
 
-#: src/HexEditorGui.cpp:85
-msgid "&Redo"
-msgstr "&Riesegui"
+#: src/HexEditorGui.cpp:88
+msgid "&Redo\tCTRL+Y"
+msgstr "&Riesegui\tCTRL+Y"
 
-#: src/HexEditorGui.cpp:85
-msgid "CTRL+Y"
-msgstr "CTRL+Y"
-
-#: src/HexEditorGui.cpp:85
+#: src/HexEditorGui.cpp:88
 msgid "Reverts last undo"
 msgstr "Inverti l'ultimo annulla"
 
-#: src/HexEditorGui.cpp:92
-msgid "CTRL+C"
-msgstr "CTRL+C"
+#: src/HexEditorGui.cpp:95
+msgid "Copy\tCTRL+C"
+msgstr "&Copia\tCTRL+C"
 
-#: src/HexEditorGui.cpp:92
+#: src/HexEditorGui.cpp:95
 msgid "Copies selection"
 msgstr "Selezione copie"
 
-#: src/HexEditorGui.cpp:97
-msgid "Copy As"
-msgstr "Copia Come"
+#: src/HexEditorGui.cpp:100
+msgid "Copy As\tCTRL+SHIFT+C"
+msgstr "Copia &Come\tCTRL+SHIFT+C"
 
-#: src/HexEditorGui.cpp:97
-msgid "CTRL+SHIFT+C"
-msgstr "CTRL+SHIFT+C"
-
-#: src/HexEditorGui.cpp:97
+#: src/HexEditorGui.cpp:100
 msgid "Copies selection in special format"
 msgstr "Seleziona copie in un formato speciale"
 
-#: src/HexEditorGui.cpp:102
-msgid "CTRL+ALT+S"
-msgstr "CTRL+ALT+S"
-
-#: src/HexEditorGui.cpp:102
+#: src/HexEditorGui.cpp:105
 msgid "Save selections as a file"
 msgstr "Salva le selezioni come file"
 
-#: src/HexEditorGui.cpp:107
-msgid "CTRL+X"
-msgstr "CTRL+X"
+#: src/HexEditorGui.cpp:110
+msgid "Cut\tCTRL+X"
+msgstr "&Taglia\tCTRL+X"
 
-#: src/HexEditorGui.cpp:107
+#: src/HexEditorGui.cpp:110
 msgid "Cuts a selection"
 msgstr "Taglia la selezione"
 
-#: src/HexEditorGui.cpp:112
-msgid "CTRL+V"
-msgstr "CTRL+V"
+#: src/HexEditorGui.cpp:115
+msgid "Paste\tCTRL+V"
+msgstr "&Incolla/tCTRL+V"
 
-#: src/HexEditorGui.cpp:112
+#: src/HexEditorGui.cpp:115
 msgid "Paste clipboard to cursor location"
-msgstr "Incolla gli appunti alla posizione del cursore"
+msgstr "Incolla gli appunti nella posizione del cursore"
 
-#: src/HexEditorGui.cpp:117
+#: src/HexEditorGui.cpp:120
+#, fuzzy
 msgid "Fill selection blocks"
 msgstr "Riempi i blocchi di selezione"
 
-#: src/HexEditorGui.cpp:122
+#: src/HexEditorGui.cpp:125
 msgid "Deletes selection"
 msgstr "Cancella la selezione"
 
-#: src/HexEditorGui.cpp:127
+#: src/HexEditorGui.cpp:130
 msgid "Inserts new bytes to cursor location"
 msgstr "Inserisci nuovi bytes nella posizione del cursore"
 
-#: src/HexEditorGui.cpp:134
-msgid "CTRL+F"
-msgstr "CTRL+F"
+#: src/HexEditorGui.cpp:137
+msgid "Find\tCTRL+F"
+msgstr "&Cerca\tCTRL+F"
 
-#: src/HexEditorGui.cpp:139
-msgid "CTRL+R"
-msgstr "CTRL+R"
+#: src/HexEditorGui.cpp:142
+msgid "Replace\tCTRL+R"
+msgstr "Sostituisci\tCTRL+R"
 
-#: src/HexEditorGui.cpp:144
-msgid "CTRL+G"
-msgstr "CTRL+G"
+#: src/HexEditorGui.cpp:147
+msgid "Go to Offset\tCTRL+G"
+msgstr "Vai all'Offset\tCTRL+G"
 
-#: src/HexEditorGui.cpp:144
+#: src/HexEditorGui.cpp:147
 msgid "Branches the given location"
 msgstr "Deriva la locazione fornita"
 
-#: src/HexEditorGui.cpp:148
+#: src/HexEditorGui.cpp:151
 msgid "&Edit"
 msgstr "&Modifica"
 
-#: src/HexEditorGui.cpp:152
+#: src/HexEditorGui.cpp:155
 msgid "Data Interpreter"
 msgstr "Interprete dei Dati"
 
-#: src/HexEditorGui.cpp:164
+#: src/HexEditorGui.cpp:167
 msgid "TAG Panel"
 msgstr "Pannello dei TAG"
 
-#: src/HexEditorGui.cpp:172
+#: src/HexEditorGui.cpp:175
 msgid "Search Panel"
 msgstr "Pannello di Ricerca"
 
-#: src/HexEditorGui.cpp:176
+#: src/HexEditorGui.cpp:179
 msgid "Comparison Panel"
 msgstr "Pannello del confronto"
 
-#: src/HexEditorGui.cpp:182
+#: src/HexEditorGui.cpp:185
 msgid "Zebra Striping"
 msgstr "Zebra Striping"
 
-#: src/HexEditorGui.cpp:188
+#: src/HexEditorGui.cpp:191
 msgid "Offset Control"
 msgstr "Controllo offset"
 
-#: src/HexEditorGui.cpp:193
+#: src/HexEditorGui.cpp:196
 msgid "Hex Control"
 msgstr "Controllo esadecimale"
 
-#: src/HexEditorGui.cpp:198
+#: src/HexEditorGui.cpp:201
 msgid "Text Control"
 msgstr "Controllo del testo"
 
-#: src/HexEditorGui.cpp:202
+#: src/HexEditorGui.cpp:205
 msgid "&View"
 msgstr "&Visualizza"
 
-#: src/HexEditorGui.cpp:214
+#: src/HexEditorGui.cpp:217
 msgid "XORView Thru"
 msgstr "Visuale XOR"
 
-#: src/HexEditorGui.cpp:214
+#: src/HexEditorGui.cpp:217
 msgid "View your XOR encrypted file without decrypting!"
 msgstr "Visualizza i tuoi file criptati tramite XOR senza decriptare!"
 
-#: src/HexEditorGui.cpp:217
+#: src/HexEditorGui.cpp:221
+msgid "Hex2Color Mode"
+msgstr "Modalità Colori Esadecimali"
+
+#: src/HexEditorGui.cpp:221
+msgid "Colorize HEX values with representing colors."
+msgstr "Colora i valori HEX con colori rappresentativi."
+
+#: src/HexEditorGui.cpp:224
 msgid "Tools"
 msgstr "Strumenti"
 
-#: src/HexEditorGui.cpp:221
+#: src/HexEditorGui.cpp:228
 msgid "Open RAM Device"
 msgstr "Apri Dispositivo RAM"
 
-#: src/HexEditorGui.cpp:226
+#: src/HexEditorGui.cpp:233
+msgid "Open Memory SPD"
+msgstr "Apri memoria SPD"
+
+#: src/HexEditorGui.cpp:233
+msgid "Allow to edit Memory SPD values"
+msgstr "Permetti la modifica dei valori della memoria SPD"
+
+#: src/HexEditorGui.cpp:237
 msgid "Open Disk Device"
 msgstr "Apri Dispositivo Disco"
 
-#: src/HexEditorGui.cpp:228
+#: src/HexEditorGui.cpp:239
 msgid "N/A on this OS (yet)"
 msgstr "Non (ancora) disponibile per questo OS"
 
-#: src/HexEditorGui.cpp:241
+#: src/HexEditorGui.cpp:252
 msgid "Device Image Tools"
 msgstr "Strumenti per l'immagine del dispositivo"
 
-#: src/HexEditorGui.cpp:243 src/HexEditorGui.cpp:1918
+#: src/HexEditorGui.cpp:254 src/HexEditorGui.cpp:2082
 msgid "Backup"
 msgstr "Backup"
 
-#: src/HexEditorGui.cpp:247 src/HexEditorGui.cpp:1980
+#: src/HexEditorGui.cpp:258 src/HexEditorGui.cpp:2138
 msgid "Restore"
 msgstr "Ripristino"
 
-#: src/HexEditorGui.cpp:251 src/HexEditorGui.cpp:2041
+#: src/HexEditorGui.cpp:262 src/HexEditorGui.cpp:2193
 msgid "Erase"
 msgstr "Cancella"
 
-#: src/HexEditorGui.cpp:256
+#: src/HexEditorGui.cpp:267
 msgid "Devices"
 msgstr "Dispositivi"
 
-#: src/HexEditorGui.cpp:260
+#: src/HexEditorGui.cpp:271
 msgid "File Mode"
 msgstr "Modalità file"
 
-#: src/HexEditorGui.cpp:262
+#: src/HexEditorGui.cpp:273
 msgid "Read Only"
 msgstr "Sola lettura"
 
-#: src/HexEditorGui.cpp:268
+#: src/HexEditorGui.cpp:279
 msgid "Writeable"
 msgstr "Scrivibile"
 
-#: src/HexEditorGui.cpp:273
+#: src/HexEditorGui.cpp:284
 msgid "Direct Write"
 msgstr "Scrittura Diretta"
 
-#: src/HexEditorGui.cpp:283 src/HexEditorGui.cpp:912
+#: src/HexEditorGui.cpp:294 src/HexEditorGui.cpp:1108
 msgid "Options"
 msgstr "Opzioni"
 
-#: src/HexEditorGui.cpp:287
+#: src/HexEditorGui.cpp:298
 msgid "Donate"
 msgstr "Dona"
 
-#: src/HexEditorGui.cpp:287
+#: src/HexEditorGui.cpp:298
 msgid "Donate some money to author as a return!"
 msgstr "Dona dei soldi all'autore in cambio!"
 
-#: src/HexEditorGui.cpp:291
+#: src/HexEditorGui.cpp:302
 msgid "Wiki"
-msgstr ""
+msgstr "Wiki"
 
-#: src/HexEditorGui.cpp:291
+#: src/HexEditorGui.cpp:302
 msgid "Documentation page of wxHexEditor"
-msgstr ""
+msgstr "Pagina della documentazione di wxHexEditor"
 
-#: src/HexEditorGui.cpp:295
+#: src/HexEditorGui.cpp:306
 msgid "Bug Reporting"
 msgstr "Report di bug"
 
-#: src/HexEditorGui.cpp:295
+#: src/HexEditorGui.cpp:306
 msgid "Report bugs for smashing them!"
 msgstr "Segnala i bug per schiaccarli!"
 
-#: src/HexEditorGui.cpp:299
-msgid "&About"
-msgstr "&A riguardo"
+#: src/HexEditorGui.cpp:310 src/HexEditorCtrl/wxHexCtrl/main.cpp:48
+msgid "&About\tF1"
+msgstr "&Informazioni su\tF1"
 
-#: src/HexEditorGui.cpp:299
-msgid "F1"
-msgstr "F1"
-
-#: src/HexEditorGui.cpp:299
+#: src/HexEditorGui.cpp:310 src/HexEditorCtrl/wxHexCtrl/main.cpp:48
 msgid "Show info about this application"
 msgstr "Mostra informazioni sull'applicazione"
 
-#: src/HexEditorGui.cpp:302
+#: src/HexEditorGui.cpp:313 src/HexEditorCtrl/wxHexCtrl/main.cpp:49
 msgid "&Help"
-msgstr "&Help"
+msgstr "&Aiuto"
 
-#: src/HexEditorGui.cpp:460
+#: src/HexEditorGui.cpp:318
+msgid "tool"
+msgstr "strumento"
+
+#: src/HexEditorGui.cpp:318
+msgid "New file"
+msgstr "Nuovo file"
+
+#: src/HexEditorGui.cpp:320
+msgid "Open"
+msgstr "Apri"
+
+#: src/HexEditorGui.cpp:322 src/HexEditorGui.cpp:1988
+#: src/HexEditorCtrl/wxHexCtrl/TagDialogGui.cpp:59
+msgid "Save"
+msgstr "Salva"
+
+#: src/HexEditorGui.cpp:324
+msgid "Save as"
+msgstr "Salva come"
+
+#: src/HexEditorGui.cpp:326
+msgid "Close"
+msgstr "Chiudi"
+
+#: src/HexEditorGui.cpp:332
+msgid "Find and Replace"
+msgstr "Trova e Sostituisci"
+
+#: src/HexEditorGui.cpp:338
+msgid "Undo"
+msgstr "Annulla"
+
+#: src/HexEditorGui.cpp:340
+msgid "Redo"
+msgstr "Riesegui"
+
+#: src/HexEditorGui.cpp:348
+msgid "Cut selected block and copies to clipboard"
+msgstr "Taglia il blocco selezionato e copialo negli appunti"
+
+#: src/HexEditorGui.cpp:350
+msgid "Delete selected block"
+msgstr "Cancella il blocco selezionato"
+
+#: src/HexEditorGui.cpp:352
+msgid "Insert block"
+msgstr "Inserisci il Blocco"
+
+#: src/HexEditorGui.cpp:491
 msgid "Unsigned"
 msgstr "Senza segno"
 
-#: src/HexEditorGui.cpp:461
-msgid "Sans"
-msgstr "Sans"
-
-#: src/HexEditorGui.cpp:465
+#: src/HexEditorGui.cpp:496
 msgid "Big Endian"
 msgstr "Big Endian"
 
-#: src/HexEditorGui.cpp:478
+#: src/HexEditorGui.cpp:509
 msgid "Binary"
 msgstr "Binario"
 
-#: src/HexEditorGui.cpp:490
-msgid "00000000"
-msgstr "00000000"
-
-#: src/HexEditorGui.cpp:500
+#: src/HexEditorGui.cpp:529
 msgid "Press enter to make changes!"
 msgstr "Premere Invio per apportare le modifiche!"
 
-#: src/HexEditorGui.cpp:504
+#: src/HexEditorGui.cpp:533 src/HexPanels.cpp:512
 msgid "Edit"
 msgstr "Modifica"
 
-#: src/HexEditorGui.cpp:506
+#: src/HexEditorGui.cpp:535
 msgid "Allow editing by Data Interpreter Panel"
 msgstr "Permetti la modifica dal Pannello dell'Interprete dei Dati"
 
-#: src/HexEditorGui.cpp:513
-msgid "8 bit"
-msgstr "8 bit"
-
-#: src/HexEditorGui.cpp:519 src/HexEditorGui.cpp:530 src/HexEditorGui.cpp:541
-#: src/HexEditorGui.cpp:552 src/HexEditorGui.cpp:563 src/HexEditorGui.cpp:574
-msgid "0"
-msgstr "0"
-
-#: src/HexEditorGui.cpp:524
-msgid "16 bit"
-msgstr "16 bit"
-
-#: src/HexEditorGui.cpp:535
-msgid "32 bit"
-msgstr "32 bit"
-
-#: src/HexEditorGui.cpp:546
-msgid "64 bit"
-msgstr "64 bit"
-
-#: src/HexEditorGui.cpp:557
-msgid "Float"
-msgstr "Float"
-
-#: src/HexEditorGui.cpp:568
-msgid "Double"
-msgstr "Double"
-
-#: src/HexEditorGui.cpp:624
-msgid "Clear"
-msgstr "Ripulire"
-
-#: src/HexEditorGui.cpp:675 src/HexEditorGui.cpp:684
-msgid "INTEL"
-msgstr "INTEL"
-
-#: src/HexEditorGui.cpp:675
-msgid "AMD"
-msgstr "AMD"
-
-#: src/HexEditorGui.cpp:680
-msgid "CPU Vendor"
-msgstr "Produttore CPU"
-
-#: src/HexEditorGui.cpp:684
-msgid "AT&T"
-msgstr "AT&T"
-
-#: src/HexEditorGui.cpp:688
-msgid "Assembly Type"
-msgstr "Tipo di montaggio"
-
-#: src/HexEditorGui.cpp:692
-msgid "16 Bit"
-msgstr "16 Bit"
-
-#: src/HexEditorGui.cpp:692
-msgid "32 Bit"
-msgstr "32 Bit"
-
-#: src/HexEditorGui.cpp:692
-msgid "64 Bit"
-msgstr "64 Bit"
-
-#: src/HexEditorGui.cpp:696
-msgid "Disassembly Bit Mode"
-msgstr "Modalità bit di disassemblaggio"
-
-#: src/HexEditorGui.cpp:748 src/HexEditorGui.cpp:749 src/HexEditorGui.cpp:750
-#: src/HexEditorGui.cpp:751 src/HexEditorGui.cpp:752 src/HexEditorGui.cpp:753
-#: src/HexEditorGui.cpp:754 src/HexEditorGui.cpp:755 src/HexEditorGui.cpp:756
-#: src/HexEditorGui.cpp:757 src/HexEditorGui.cpp:863 src/HexEditorGui.cpp:864
-#: src/HexEditorGui.cpp:865 src/HexEditorGui.cpp:866 src/HexEditorGui.cpp:867
-#: src/HexEditorGui.cpp:868 src/HexEditorGui.cpp:869 src/HexEditorGui.cpp:870
-#: src/HexEditorGui.cpp:871 src/HexEditorGui.cpp:872 src/HexEditorGui.cpp:882
-#: src/HexEditorGui.cpp:883 src/HexEditorGui.cpp:884 src/HexEditorGui.cpp:885
-#: src/HexEditorGui.cpp:886 src/HexEditorGui.cpp:887 src/HexEditorGui.cpp:888
-#: src/HexEditorGui.cpp:889 src/HexEditorGui.cpp:890 src/HexEditorGui.cpp:891
-msgid " "
-msgstr " "
-
-#: src/HexEditorGui.cpp:760
-msgid "Decimal"
-msgstr "Decimal"
-
-#: src/HexEditorGui.cpp:764 src/HexEditorGui.cpp:905 src/HexEditorGui.cpp:1606
-msgid "Hex"
-msgstr "Hex"
-
-#: src/HexEditorGui.cpp:773
-msgid "Previous Sector"
-msgstr "Settore Precedente"
-
-#: src/HexEditorGui.cpp:778
-msgid "Next Sector"
-msgstr "Settore Successivo"
-
-#: src/HexEditorGui.cpp:789
-msgid "From beginning"
-msgstr "Dall'inizio"
-
-#: src/HexEditorGui.cpp:789
-msgid "From here"
-msgstr "Da qui"
-
-#: src/HexEditorGui.cpp:789
-msgid "From end"
-msgstr "Dalla fine"
-
-#: src/HexEditorGui.cpp:791
-msgid "Type of branch"
-msgstr "Tipo di ramo"
-
-#: src/HexEditorGui.cpp:795
-msgid "Go!"
-msgstr "Vai!"
-
-#: src/HexEditorGui.cpp:858
-msgid "Search: "
-msgstr "Cerca:"
-
-#: src/HexEditorGui.cpp:875
-msgid "Replace: "
-msgstr "Sostituisci:"
-
-#: src/HexEditorGui.cpp:905
-msgid "Text"
-msgstr "Testo"
-
-#: src/HexEditorGui.cpp:907
-msgid "Search as"
-msgstr "Cerca come"
-
-#: src/HexEditorGui.cpp:914
-msgid "Match Case"
-msgstr "Maiuscole/minuscole"
-
-#: src/HexEditorGui.cpp:917
-msgid "Search backwards"
-msgstr "Cerca all'indietro"
-
-#: src/HexEditorGui.cpp:920
-msgid "Wrap around"
-msgstr "Ricominciare dall'inizio"
-
-#: src/HexEditorGui.cpp:923
-msgid "As UTF-8"
-msgstr "Come UTF-8"
-
-#: src/HexEditorGui.cpp:942
-msgid "Find All"
-msgstr "Trova tutti"
-
-#: src/HexEditorGui.cpp:945
-msgid "Find Some Bytes"
-msgstr "Trova alcuni Bytes"
-
-#: src/HexEditorGui.cpp:946
-msgid ""
-"This function finds some different values at file. Usefull for finding non-"
-"null sections at disks."
-msgstr "Questa funzione trova diversi valori nel file. Utilizzabile per la ricerca di sezioni non nulle nei dischi."
-
-#: src/HexEditorGui.cpp:960
-msgid "Replace All"
-msgstr "Sostituisci tutto"
-
-#: src/HexEditorGui.cpp:965 src/HexEditorGui.cpp:1168
-#: src/HexEditorGui.cpp:1375 src/HexEditorGui.cpp:1549
-#: src/HexEditorGui.cpp:1618 src/HexEditorGui.cpp:1819
-#: src/HexEditorGui.cpp:1915 src/HexEditorGui.cpp:1977
-#: src/HexEditorGui.cpp:2038 src/HexEditorCtrl/wxHexCtrl/TagDialogGui.cpp:53
-msgid "Cancel"
-msgstr "Annulla"
-
-#: src/HexEditorGui.cpp:1036
-msgid "Download new wxHexEditor"
-msgstr "Scarica il nuovo wxHexEditor"
-
-#: src/HexEditorGui.cpp:1036
-msgid "http://www.wxhexeditor.org"
-msgstr "http://www.wxhexeditor.org"
-
-#: src/HexEditorGui.cpp:1039
-msgid "Do not show this again."
-msgstr "Non mostrare più."
-
-#: src/HexEditorGui.cpp:1074
-msgid "File #1"
-msgstr "File #1"
-
-#: src/HexEditorGui.cpp:1078 src/HexEditorGui.cpp:1085
-#: src/HexEditorGui.cpp:1146 src/HexEditorGui.cpp:1240
-#: src/HexEditorGui.cpp:1906 src/HexEditorGui.cpp:1959
-msgid "Select a file"
-msgstr "Seleziona un file"
-
-#: src/HexEditorGui.cpp:1078 src/HexEditorGui.cpp:1085
-#: src/HexEditorGui.cpp:1240 src/HexEditorGui.cpp:1906
-#: src/HexEditorGui.cpp:1959
-msgid "*"
-msgstr "*"
-
-#: src/HexEditorGui.cpp:1081
-msgid "File #2"
-msgstr "File #2"
-
-#: src/HexEditorGui.cpp:1092
-msgid "Search For"
-msgstr "Cerca per"
-
-#: src/HexEditorGui.cpp:1094
-msgid "Different bytes"
-msgstr "Bytes differenti"
-
-#: src/HexEditorGui.cpp:1098
-msgid "Same bytes"
-msgstr "Bytes identici"
-
-#: src/HexEditorGui.cpp:1107
-msgid "Stop comparison after"
-msgstr "Ferma il confronto dopo"
-
-#: src/HexEditorGui.cpp:1115
-msgid "hits"
-msgstr "risultati di ricerca trovati"
-
-#: src/HexEditorGui.cpp:1125
-msgid "Merge sections if close as"
-msgstr "Unisci sezioni se vicine"
-
-#: src/HexEditorGui.cpp:1133
-msgid "bytes"
-msgstr "bytes"
-
-#: src/HexEditorGui.cpp:1143
-msgid "Save Results to File"
-msgstr "Salva risultati su file"
-
-#: src/HexEditorGui.cpp:1146
-msgid "*.txt"
-msgstr "*.txt"
-
-#: src/HexEditorGui.cpp:1157
-msgid "Connect files for scrolling"
-msgstr "Collegare i file per lo scorrimento"
-
-#: src/HexEditorGui.cpp:1158
-msgid ""
-"With this option enabled, compared files will always show same address "
-"location."
-msgstr "Con questa opzione abilitata, i file confrontati mostreranno sempre la stessa posizione di indirizzo."
-
-#: src/HexEditorGui.cpp:1171
-msgid "Compare"
-msgstr "Confronta"
-
-#: src/HexEditorGui.cpp:1228
-msgid "File To Hash:"
-msgstr "File di Hash:"
-
-#: src/HexEditorGui.cpp:1235
-msgid "Current File"
-msgstr "File corrente"
-
-#: src/HexEditorGui.cpp:1253
-msgid "MD"
-msgstr "MD"
-
-#: src/HexEditorGui.cpp:1255
-msgid "MD2 (slow!)"
-msgstr "MD2 (lento!)"
-
-#: src/HexEditorGui.cpp:1258
-msgid "MD4"
-msgstr "MD4"
-
-#: src/HexEditorGui.cpp:1261
-msgid "MD5"
-msgstr "MD5"
-
-#: src/HexEditorGui.cpp:1268
-msgid "SHA"
-msgstr "SHA"
-
-#: src/HexEditorGui.cpp:1270
-msgid "SHA1"
-msgstr "SHA1"
-
-#: src/HexEditorGui.cpp:1273
-msgid "SHA224"
-msgstr "SHA224"
-
-#: src/HexEditorGui.cpp:1276
-msgid "SHA256"
-msgstr "SHA256"
-
-#: src/HexEditorGui.cpp:1279
-msgid "SHA384"
-msgstr "SHA384"
-
-#: src/HexEditorGui.cpp:1282
-msgid "SHA512"
-msgstr "SHA512"
-
-#: src/HexEditorGui.cpp:1289
-msgid "RipeMD"
-msgstr "RipeMD"
-
-#: src/HexEditorGui.cpp:1291
-msgid "RipeMD128"
-msgstr "RipeMD128"
-
-#: src/HexEditorGui.cpp:1294
-msgid "RipeMD160"
-msgstr "RipeMD160"
-
-#: src/HexEditorGui.cpp:1297
-msgid "RipeMD256"
-msgstr "RipeMD256"
-
-#: src/HexEditorGui.cpp:1300
-msgid "RipeMD320"
-msgstr "RipeMD320"
-
-#: src/HexEditorGui.cpp:1307
-msgid "HAVAL"
-msgstr "HAVAL"
-
-#: src/HexEditorGui.cpp:1309
-msgid "HAVAL128"
-msgstr "HAVAL128"
-
-#: src/HexEditorGui.cpp:1312
-msgid "HAVAL160"
-msgstr "HAVAL160"
-
-#: src/HexEditorGui.cpp:1315
-msgid "HAVAL192"
-msgstr "HAVAL192"
-
-#: src/HexEditorGui.cpp:1318
-msgid "HAVAL224"
-msgstr "HAVAL224"
-
-#: src/HexEditorGui.cpp:1321
-msgid "HAVAL256"
-msgstr "HAVAL256"
-
-#: src/HexEditorGui.cpp:1328
-msgid "TIGER"
-msgstr "TIGER"
-
-#: src/HexEditorGui.cpp:1330
-msgid "TIGER128"
-msgstr "TIGER128"
-
-#: src/HexEditorGui.cpp:1333
-msgid "TIGER160"
-msgstr "TIGER160"
-
-#: src/HexEditorGui.cpp:1336
-msgid "TIGER192"
-msgstr "TIGER192"
-
-#: src/HexEditorGui.cpp:1343
-msgid "Others"
-msgstr "Altri"
-
-#: src/HexEditorGui.cpp:1345
-msgid "ADLER32"
-msgstr "ADLER32"
-
-#: src/HexEditorGui.cpp:1348
-msgid "CRC32"
-msgstr "CRC32"
-
-#: src/HexEditorGui.cpp:1351
-msgid "CRC32B"
-msgstr "CRC32B"
-
-#: src/HexEditorGui.cpp:1354
-msgid "WHIRLPOOL"
-msgstr "WHIRLPOOL"
-
-#: src/HexEditorGui.cpp:1357
-msgid "GOST"
-msgstr "GOST"
-
-#: src/HexEditorGui.cpp:1360
-msgid "SNEFRU128"
-msgstr "SNEFRU128"
-
-#: src/HexEditorGui.cpp:1363
-msgid "SNEFRU256"
-msgstr "SNEFRU256"
-
-#: src/HexEditorGui.cpp:1378
-msgid "Calculate"
-msgstr "Calcola"
-
-#: src/HexEditorGui.cpp:1478
-msgid "Copy As :"
-msgstr "Copia come :"
-
-#: src/HexEditorGui.cpp:1482
-msgid "Full Text"
-msgstr "Testo completo"
-
-#: src/HexEditorGui.cpp:1482
-msgid "Special Hex"
-msgstr "Speciale Hex"
-
-#: src/HexEditorGui.cpp:1482
-msgid "Internet"
-msgstr "Internet"
-
-#: src/HexEditorGui.cpp:1482
-msgid "C/C++ Source"
-msgstr "Sorgente C/C++"
-
-#: src/HexEditorGui.cpp:1482
-msgid "Assembler Source"
-msgstr "Sorgente Assembler"
-
-#: src/HexEditorGui.cpp:1488
-msgid "Option:"
-msgstr "Opzione:"
-
-#: src/HexEditorGui.cpp:1508
-msgid "As BigEndian"
-msgstr "Come BigEndian"
-
-#: src/HexEditorGui.cpp:1514
-msgid "Bytes Per Line"
-msgstr "Bytes per riga"
-
-#: src/HexEditorGui.cpp:1516
-msgid "16"
-msgstr "16"
-
-#: src/HexEditorGui.cpp:1528
-msgid "Include Offset Part"
-msgstr "Includere la parte offset"
-
-#: src/HexEditorGui.cpp:1532
-msgid "Include Hex Part"
-msgstr "Includere la parte esadecimale"
-
-#: src/HexEditorGui.cpp:1536
-msgid "Include Text Part"
-msgstr "Includere la parte del testo"
-
-#: src/HexEditorGui.cpp:1591
-msgid ""
-"For switching XORView Thru mode, all Undo&Redo buffer will reset and non-saved changes will discarded.\n"
-"Also you can't use methods that changes file size (like delete and inject) with XORView Thru mode enabled."
-msgstr "Passando alla modalità \"Visuale XOR\", tutti i buffer Annulla&Ripeti saranno ripristinati e le modifiche non salvata andranno perse.\nInoltre, non puoi usare metodi che cambiano la dimensione del file (come cancella e inietta) con la modalità \"Visuale XOR\" abilitata."
-
-#: src/HexEditorGui.cpp:1598
-msgid "Please enter XOR key as "
-msgstr "Immettere la chiave XOR come"
-
-#: src/HexEditorGui.cpp:1602
+#: src/HexEditorGui.cpp:541 src/HexEditorGui.cpp:1754
 msgid "ASCII"
 msgstr "ASCII"
 
-#: src/HexEditorGui.cpp:1621 src/HexEditorGui.cpp:2088
+#: src/HexEditorGui.cpp:552
+msgid "8 bit"
+msgstr "8 bit"
+
+#: src/HexEditorGui.cpp:563
+msgid "16 bit"
+msgstr "16 bit"
+
+#: src/HexEditorGui.cpp:574
+msgid "32 bit"
+msgstr "32 bit"
+
+#: src/HexEditorGui.cpp:585
+msgid "64 bit"
+msgstr "64 bit"
+
+#: src/HexEditorGui.cpp:596
+msgid "Float"
+msgstr "Float"
+
+#: src/HexEditorGui.cpp:607
+msgid "Double"
+msgstr "Double"
+
+#: src/HexEditorGui.cpp:620
+msgid "Time Machine"
+msgstr "Macchine del tempo"
+
+#: src/HexEditorGui.cpp:634
+msgid "Use local time"
+msgstr "Usa ora locale"
+
+#: src/HexEditorGui.cpp:640
+msgid "UTC"
+msgstr "UTC"
+
+#: src/HexEditorGui.cpp:725
+msgid "exFAT Time & Date"
+msgstr "exFat ora & data"
+
+#: src/HexEditorGui.cpp:736
+msgid "Creation"
+msgstr "Creazione"
+
+#: src/HexEditorGui.cpp:747
+msgid "Modification"
+msgstr "Modifiche"
+
+#: src/HexEditorGui.cpp:758
+msgid "Access"
+msgstr "Accesso"
+
+#: src/HexEditorGui.cpp:824
+msgid "Clear"
+msgstr "Ripulire"
+
+#: src/HexEditorGui.cpp:827
+msgid "Hide"
+msgstr "Nascondi"
+
+#: src/HexEditorGui.cpp:832
+msgid "Convert TAGs"
+msgstr "Converti TAGs"
+
+#: src/HexEditorGui.cpp:884 src/HexEditorGui.cpp:893
+msgid "INTEL"
+msgstr "INTEL"
+
+#: src/HexEditorGui.cpp:884
+msgid "AMD"
+msgstr "AMD"
+
+#: src/HexEditorGui.cpp:889
+msgid "CPU Vendor"
+msgstr "Produttore CPU"
+
+#: src/HexEditorGui.cpp:893
+msgid "AT&T"
+msgstr "AT&T"
+
+#: src/HexEditorGui.cpp:897
+msgid "Assembly Type"
+msgstr "Tipo di montaggio"
+
+#: src/HexEditorGui.cpp:901
+msgid "16 Bit"
+msgstr "16 Bit"
+
+#: src/HexEditorGui.cpp:901
+msgid "32 Bit"
+msgstr "32 Bit"
+
+#: src/HexEditorGui.cpp:901
+msgid "64 Bit"
+msgstr "64 Bit"
+
+#: src/HexEditorGui.cpp:905
+msgid "Disassembly Bit Mode"
+msgstr "Modalità bit di disassemblaggio"
+
+#: src/HexEditorGui.cpp:964
+msgid "Decimal"
+msgstr "Decimale"
+
+#: src/HexEditorGui.cpp:968 src/HexEditorGui.cpp:1101 src/HexEditorGui.cpp:1758
+msgid "Hex"
+msgstr "Hex"
+
+#: src/HexEditorGui.cpp:976
+msgid "Previous Sector"
+msgstr "Settore Precedente"
+
+#: src/HexEditorGui.cpp:981
+msgid "Next Sector"
+msgstr "Settore Successivo"
+
+#: src/HexEditorGui.cpp:991
+msgid "From beginning"
+msgstr "Dall'inizio"
+
+#: src/HexEditorGui.cpp:991
+msgid "From here"
+msgstr "Da qui"
+
+#: src/HexEditorGui.cpp:991
+msgid "From end"
+msgstr "Dalla fine"
+
+#: src/HexEditorGui.cpp:993
+msgid "Type of branch"
+msgstr "Tipo di ramo"
+
+#: src/HexEditorGui.cpp:997
+msgid "Go!"
+msgstr "Vai!"
+
+#: src/HexEditorGui.cpp:1056
+msgid "Search:"
+msgstr "Cerca:"
+
+#: src/HexEditorGui.cpp:1073
+msgid "Replace:"
+msgstr "Sostituisci:"
+
+#: src/HexEditorGui.cpp:1101
+msgid "Text"
+msgstr "Testo"
+
+#: src/HexEditorGui.cpp:1103
+msgid "Search as"
+msgstr "Cerca come"
+
+#: src/HexEditorGui.cpp:1110
+msgid "Match Case"
+msgstr "Maiuscole/minuscole"
+
+#: src/HexEditorGui.cpp:1113
+msgid "Search backwards"
+msgstr "Cerca all'indietro"
+
+#: src/HexEditorGui.cpp:1116
+msgid "Wrap around"
+msgstr "Ricominciare dall'inizio"
+
+#: src/HexEditorGui.cpp:1119
+msgid "As UTF-8"
+msgstr "Come UTF-8"
+
+#: src/HexEditorGui.cpp:1136
+msgid "Find All"
+msgstr "Trova tutti"
+
+#: src/HexEditorGui.cpp:1139
+msgid "Find Some Bytes"
+msgstr "Trova alcuni Bytes"
+
+#: src/HexEditorGui.cpp:1140
+msgid ""
+"This function finds some different values at file. Usefull for finding non-"
+"null sections at disks."
+msgstr ""
+"Questa funzione trova diversi valori nel file. Utilizzabile per la ricerca "
+"di sezioni non nulle nei dischi."
+
+#: src/HexEditorGui.cpp:1154
+msgid "Replace All"
+msgstr "Sostituisci tutto"
+
+#: src/HexEditorGui.cpp:1159 src/HexEditorGui.cpp:1346
+#: src/HexEditorGui.cpp:1540 src/HexEditorGui.cpp:1705
+#: src/HexEditorGui.cpp:1769 src/HexEditorGui.cpp:1985
+#: src/HexEditorGui.cpp:2079 src/HexEditorGui.cpp:2135
+#: src/HexEditorGui.cpp:2190 src/HexEditorCtrl/wxHexCtrl/TagDialogGui.cpp:53
+msgid "Cancel"
+msgstr "Annulla"
+
+#: src/HexEditorGui.cpp:1225
+msgid "Download new wxHexEditor"
+msgstr "Scarica il nuovo wxHexEditor"
+
+#: src/HexEditorGui.cpp:1228
+msgid "Do not show this again."
+msgstr "Non mostrare più."
+
+#: src/HexEditorGui.cpp:1258
+msgid "File #1"
+msgstr "File #1"
+
+#: src/HexEditorGui.cpp:1262 src/HexEditorGui.cpp:1269
+#: src/HexEditorGui.cpp:1326 src/HexEditorGui.cpp:1414
+#: src/HexEditorGui.cpp:2071 src/HexEditorGui.cpp:2118
+msgid "Select a file"
+msgstr "Seleziona un file"
+
+#: src/HexEditorGui.cpp:1265
+msgid "File #2"
+msgstr "File #2"
+
+#: src/HexEditorGui.cpp:1275
+msgid "Search For"
+msgstr "Cerca per"
+
+#: src/HexEditorGui.cpp:1277
+msgid "Different bytes"
+msgstr "Bytes differenti"
+
+#: src/HexEditorGui.cpp:1281
+msgid "Same bytes"
+msgstr "Bytes identici"
+
+#: src/HexEditorGui.cpp:1289
+msgid "Stop comparison after"
+msgstr "Ferma il confronto dopo"
+
+#: src/HexEditorGui.cpp:1297
+msgid "hits"
+msgstr "risultati di ricerca trovati"
+
+#: src/HexEditorGui.cpp:1306
+msgid "Merge sections if close as"
+msgstr "Unisci sezioni se vicine"
+
+#: src/HexEditorGui.cpp:1314
+msgid "bytes"
+msgstr "bytes"
+
+#: src/HexEditorGui.cpp:1323
+msgid "Save Results to File"
+msgstr "Salva risultati su file"
+
+#: src/HexEditorGui.cpp:1336
+msgid "Connect files for scrolling"
+msgstr "Collegare i file per lo scorrimento"
+
+#: src/HexEditorGui.cpp:1337
+msgid ""
+"With this option enabled, compared files will always show same address "
+"location."
+msgstr ""
+"Con questa opzione abilitata, i file confrontati mostreranno sempre la "
+"stessa posizione di indirizzo."
+
+#: src/HexEditorGui.cpp:1349
+msgid "Compare"
+msgstr "Confronta"
+
+#: src/HexEditorGui.cpp:1402
+msgid "File To Hash:"
+msgstr "File di Hash:"
+
+#: src/HexEditorGui.cpp:1409
+msgid "Current File"
+msgstr "File corrente"
+
+#: src/HexEditorGui.cpp:1427
+msgid "(slow!)"
+msgstr "(lento!)"
+
+#: src/HexEditorGui.cpp:1510
+msgid "Others"
+msgstr "Altri"
+
+#: src/HexEditorGui.cpp:1543
+msgid "Calculate"
+msgstr "Calcola"
+
+#: src/HexEditorGui.cpp:1639
+msgid "Copy As :"
+msgstr "Copia come :"
+
+#: src/HexEditorGui.cpp:1643
+msgid "Full Text"
+msgstr "Testo completo"
+
+#: src/HexEditorGui.cpp:1643
+msgid "Special Hex"
+msgstr "Hex Speciale"
+
+#: src/HexEditorGui.cpp:1643
+msgid "Internet"
+msgstr "Internet"
+
+#: src/HexEditorGui.cpp:1643
+msgid "C/C++ Source"
+msgstr "Sorgente C/C++"
+
+#: src/HexEditorGui.cpp:1643
+msgid "Assembler Source"
+msgstr "Sorgente Assembler"
+
+#: src/HexEditorGui.cpp:1649
+msgid "Option:"
+msgstr "Opzione:"
+
+#: src/HexEditorGui.cpp:1668
+msgid "As BigEndian"
+msgstr "Come BigEndian"
+
+#: src/HexEditorGui.cpp:1674
+msgid "Bytes Per Line"
+msgstr "Bytes per riga"
+
+#: src/HexEditorGui.cpp:1686
+msgid "Include Offset Part"
+msgstr "Includere la parte offset"
+
+#: src/HexEditorGui.cpp:1690
+msgid "Include Hex Part"
+msgstr "Includere la parte esadecimale"
+
+#: src/HexEditorGui.cpp:1694
+msgid "Include Text Part"
+msgstr "Includere la parte del testo"
+
+#: src/HexEditorGui.cpp:1742
+msgid ""
+"For switching XORView Thru mode, all Undo&Redo buffer will reset and non-"
+"saved changes will discarded."
+msgstr ""
+"Passando alla modalità \"Visuale XOR\", tutti i buffer Annulla&Ripristina "
+"saranno ripristinati e le modifiche non salvata andranno perse."
+
+#: src/HexEditorGui.cpp:1743
+msgid ""
+"Also you can't use methods that changes file size (like delete and inject) "
+"with XORView Thru mode enabled."
+msgstr ""
+"Inoltre, non puoi usare metodi che cambiano la dimensione del file (come "
+"cancella e inietta) con la modalità \"Visuale XOR\" abilitata."
+
+#: src/HexEditorGui.cpp:1750
+msgid "Please enter XOR key as"
+msgstr "Immettere la chiave XOR come"
+
+#: src/HexEditorGui.cpp:1772 src/HexEditorGui.cpp:2235
 msgid "OK"
 msgstr "OK"
 
-#: src/HexEditorGui.cpp:1659
+#: src/HexEditorGui.cpp:1805
 msgid "Colours"
 msgstr "Colori"
 
-#: src/HexEditorGui.cpp:1666
+#: src/HexEditorGui.cpp:1812
 msgid "Hex Colors:"
 msgstr "Colori Esadecimali:"
 
-#: src/HexEditorGui.cpp:1671
+#: src/HexEditorGui.cpp:1817
 msgid "Foreground Colour"
 msgstr "Colore di Primo Piano"
 
-#: src/HexEditorGui.cpp:1676
+#: src/HexEditorGui.cpp:1822
 msgid "Background Colour"
 msgstr "Colore di Sfondo"
 
-#: src/HexEditorGui.cpp:1681
+#: src/HexEditorGui.cpp:1827
 msgid "Zebra Colour"
 msgstr "Colore Zebra"
 
-#: src/HexEditorGui.cpp:1685
+#: src/HexEditorGui.cpp:1831
 msgid "Selection Colours:"
 msgstr "Colori della Selezione:"
 
-#: src/HexEditorGui.cpp:1690
+#: src/HexEditorGui.cpp:1836
 msgid "Selection Foreground Colour"
 msgstr "Colore di Primo Piano della Selezione"
 
-#: src/HexEditorGui.cpp:1695
+#: src/HexEditorGui.cpp:1841
 msgid "Selection Colour"
 msgstr "Colore della Selezione"
 
-#: src/HexEditorGui.cpp:1699
+#: src/HexEditorGui.cpp:1845
 msgid "Reset"
 msgstr "Ripristina"
 
-#: src/HexEditorGui.cpp:1700
+#: src/HexEditorGui.cpp:1846
 msgid "Reset Colour Values to Default"
 msgstr "Ripristina i colori di Default"
 
-#: src/HexEditorGui.cpp:1713
+#: src/HexEditorGui.cpp:1857
 msgid "Language:"
 msgstr "Lingua:"
 
-#: src/HexEditorGui.cpp:1728
+#: src/HexEditorGui.cpp:1871
 msgid "Character Encoding Family:"
 msgstr "Famiglia di Codifica dei Caratteri:"
 
-#: src/HexEditorGui.cpp:1743
+#: src/HexEditorGui.cpp:1885
 msgid "Character Encoding:"
 msgstr "Codifica dei Caratteri:"
 
-#: src/HexEditorGui.cpp:1752 src/HexPanels.cpp:221
+#: src/HexEditorGui.cpp:1894 src/HexPanels.cpp:377
 msgid "Size:"
 msgstr "Dimensione:"
 
-#: src/HexEditorGui.cpp:1763
+#: src/HexEditorGui.cpp:1904
 msgid "Custom Hex Formating"
 msgstr "Formattazione Hex personalizzata"
 
-#: src/HexEditorGui.cpp:1771
-msgid "xx "
-msgstr "xx "
-
-#: src/HexEditorGui.cpp:1772
-msgid "xxxx "
-msgstr "xxxx "
-
-#: src/HexEditorGui.cpp:1773
-msgid "xx xx xx xx xx xx xx xx  "
-msgstr "xx xx xx xx xx xx xx xx  "
-
-#: src/HexEditorGui.cpp:1774
-msgid "xxxx xxxx xxxx xxxx  "
-msgstr "xxxx xxxx xxxx xxxx  "
-
-#: src/HexEditorGui.cpp:1776
+#: src/HexEditorGui.cpp:1917
 msgid "Recursive custom hex format pattern"
 msgstr "Modello personalizzato formato esadecimale ricorsivo"
 
-#: src/HexEditorGui.cpp:1780
+#: src/HexEditorGui.cpp:1921
 msgid "Enable"
 msgstr "Abilita"
 
-#: src/HexEditorGui.cpp:1789
+#: src/HexEditorGui.cpp:1932
 msgid "Bytes Per Line Limit"
 msgstr "Limite di bytes per riga"
 
-#: src/HexEditorGui.cpp:1806
+#: src/HexEditorGui.cpp:1948 src/HexEditorGui.cpp:1955
+msgid "Fake block size"
+msgstr "Dimensione del blocco falso"
+
+#: src/HexEditorGui.cpp:1949
+msgid "Shows fake block lines for ordinary files."
+msgstr "Mostra false linee di blocco per file ordinari."
+
+#: src/HexEditorGui.cpp:1968
 msgid "Auto show tag panel if tags detected"
 msgstr "Al rilevamento dei tag visualizza il loro pannello"
 
-#: src/HexEditorGui.cpp:1810
-msgid "Make program portable "
-msgstr "Rendere il programma portatile"
+#: src/HexEditorGui.cpp:1972
+msgid "Make program portable"
+msgstr "Rendere il programma portabile"
 
-#: src/HexEditorGui.cpp:1893 src/HexEditorGui.cpp:1955
+#: src/HexEditorGui.cpp:1975
+msgid "Single instance mode"
+msgstr "Modalità ad istanza singola"
+
+#: src/HexEditorGui.cpp:1976
+msgid "Allows only one copy of the program running at a time."
+msgstr "Consente l'esecuzione di una sola copia del programma alla volta."
+
+#: src/HexEditorGui.cpp:1976
+msgid "Opening new files open new tabs on the program."
+msgstr "L'apertura di nuovi file apre nuove schede nel programma."
+
+#: src/HexEditorGui.cpp:2058 src/HexEditorGui.cpp:2114
 msgid "Source :"
 msgstr "Sorgente :"
 
-#: src/HexEditorGui.cpp:1902 src/HexEditorGui.cpp:1962
-#: src/HexEditorGui.cpp:2017
+#: src/HexEditorGui.cpp:2067 src/HexEditorGui.cpp:2121
+#: src/HexEditorGui.cpp:2170
 msgid "Destination :"
 msgstr "Destinazione :"
 
-#: src/HexEditorGui.cpp:2029
-msgid "0x00"
-msgstr "0x00"
-
-#: src/HexEditorGui.cpp:2029
-msgid "0xFF"
-msgstr "0xFF"
-
-#: src/HexEditorGui.cpp:2029
+#: src/HexEditorGui.cpp:2181
 msgid "0xRANDOM"
 msgstr "0xRANDOM"
 
-#: src/HexEditorGui.cpp:2031
-msgid "Erase With "
+#: src/HexEditorGui.cpp:2183
+msgid "Erase With"
 msgstr "Cancella con"
 
-#: src/HexPanels.cpp:219
+#: src/HexPanels.cpp:286 src/HexPanels.cpp:301 src/HexPanels.cpp:307
+#: src/HexPanels.cpp:314 src/HexPanels.cpp:323
+msgid "OUTATIME"
+msgstr "FUORI ORARIO"
+
+#: src/HexPanels.cpp:375
 msgid "Name:"
 msgstr "Nome:"
 
-#: src/HexPanels.cpp:220
+#: src/HexPanels.cpp:376
 msgid "Path:"
 msgstr "Percorso:"
 
-#: src/HexPanels.cpp:222
+#: src/HexPanels.cpp:378
 msgid "Access:"
 msgstr "Accesso:"
 
-#: src/HexPanels.cpp:223
+#: src/HexPanels.cpp:379
 msgid "Device:"
 msgstr "Dispositivo:"
 
-#: src/HexPanels.cpp:225 src/HexPanels.cpp:230
+#: src/HexPanels.cpp:381 src/HexPanels.cpp:385
 msgid "BLOCK"
 msgstr "BLOCCO"
 
-#: src/HexPanels.cpp:225 src/HexPanels.cpp:227
+#: src/HexPanels.cpp:381 src/HexPanels.cpp:383
 msgid "FILE"
 msgstr "FILE"
 
-#: src/HexPanels.cpp:228
+#: src/HexPanels.cpp:383
 msgid "DIRECTORY"
 msgstr "DIRETTORIO"
 
-#: src/HexPanels.cpp:229
+#: src/HexPanels.cpp:384
 msgid "CHARACTER"
 msgstr "CARATTERE"
 
-#: src/HexPanels.cpp:231
+#: src/HexPanels.cpp:386
 msgid "FIFO"
 msgstr "FIFO"
 
-#: src/HexPanels.cpp:232
+#: src/HexPanels.cpp:387
 msgid "LINK"
 msgstr "LINK"
 
-#: src/HexPanels.cpp:233
+#: src/HexPanels.cpp:388
 msgid "SOCKET"
 msgstr "SOCKET"
 
-#: src/HexPanels.cpp:244
-msgid "Sector Size: "
+#: src/HexPanels.cpp:397
+msgid "Sector Size:"
 msgstr "Dimensione del settore:"
 
-#: src/HexPanels.cpp:245
-msgid "Sector Count: "
-msgstr "Numero di settore:"
+#: src/HexPanels.cpp:398
+msgid "Sector Count:"
+msgstr "Conteggio dei settori:"
 
-#: src/HexPanels.cpp:249
+#: src/HexPanels.cpp:402
 msgid "XORKey:"
 msgstr "Chiave XOR:"
+
+#: src/HexPanels.cpp:469
+msgid "There are no undo for this action."
+msgstr "Non è possibile annullare questa azione."
+
+#: src/HexPanels.cpp:469
+msgid "Do you want to delete all tags for this file?"
+msgstr "Vuoi eliminare tutti i tag per questo file?"
 
 #: src/HexEditorCtrl/HexEditorCtrlGui.cpp:39
 msgid "Address"
@@ -2033,6 +2019,14 @@ msgstr "Indirizzo"
 #: src/HexEditorCtrl/HexEditorCtrlGui.cpp:45
 msgid "Byte View"
 msgstr "Vista byte"
+
+#: src/HexEditorCtrl/wxHexCtrl/app.cpp:7
+msgid "Hex Editor Control Application"
+msgstr "Applicazione di controllo dell'editor esadecimale"
+
+#: src/HexEditorCtrl/wxHexCtrl/main.cpp:43
+msgid "&Quit\tAlt-F4"
+msgstr "&Esci\tAlt-F4"
 
 #: src/HexEditorCtrl/wxHexCtrl/TagDialogGui.cpp:33
 msgid "Font Color"
@@ -2049,3 +2043,253 @@ msgstr "Rimuovere"
 #: src/HexEditorCtrl/wxHexCtrl/TagDialogGui.h:53
 msgid "Tag Dialog"
 msgstr "Finestra di dialogo TAG"
+
+#~ msgid "Unix32"
+#~ msgstr "Unix32"
+
+#~ msgid "Fake Block Size"
+#~ msgstr "Dimensione del blocco falso"
+
+#~ msgid "Find and replace"
+#~ msgstr "Trova e Sostituisci"
+
+#~ msgid "16"
+#~ msgstr "16"
+
+#~ msgid ""
+#~ "For switching XORView Thru mode, all Undo&Redo buffer will reset and non-"
+#~ "saved changes will discarded.\n"
+#~ "Also you can't use methods that changes file size (like delete and "
+#~ "inject) with XORView Thru mode enabled."
+#~ msgstr ""
+#~ "Passando alla modalità \"Visuale XOR\", tutti i buffer Annulla&Ripeti "
+#~ "saranno ripristinati e le modifiche non salvata andranno perse.\n"
+#~ "Inoltre, non puoi usare metodi che cambiano la dimensione del file (come "
+#~ "cancella e inietta) con la modalità \"Visuale XOR\" abilitata."
+
+#~ msgid "Showing Page: %"
+#~ msgstr "Visualizza Pagina:"
+
+#~ msgid ""
+#~ "Search and Replace sizes are not equal!\n"
+#~ "Replacing with different size are not supported yet."
+#~ msgstr ""
+#~ "Le dimensioni di cerca e sostituisci sono diverse!\n"
+#~ "La sostituzione con dimensioni diverse non è ancora supportata."
+
+#~ msgid ""
+#~ "WARNING!: Disk space is bigger than the image file. \n"
+#~ "Remaining space will remain untouched."
+#~ msgstr ""
+#~ "ATTENZIONE!: Lo spazio su disco è più grande del file di immagine.\n"
+#~ "Lo spazio restante rimarrà invariato."
+
+#~ msgid "Dump cannot saved as "
+#~ msgstr "Dump non può essere salvato come"
+
+#~ msgid "CopyAs"
+#~ msgstr "CopiaCome"
+
+#~ msgid "New Tag"
+#~ msgstr "Nuovo Tag"
+
+#~ msgid "New File"
+#~ msgstr "Nuovo File"
+
+#~ msgid "Open File"
+#~ msgstr "Apri File"
+
+#~ msgid "Save File"
+#~ msgstr "Salva File"
+
+#~ msgid "SaveAs File"
+#~ msgstr "Salva File con nome"
+
+#~ msgid "Close File"
+#~ msgstr "Chiudi File"
+
+#~ msgid "GoTo"
+#~ msgstr "Vai a"
+
+#~ msgid "Copy Block"
+#~ msgstr "Copia Blocco"
+
+#~ msgid "Paste Block"
+#~ msgstr "Incolla Blocco"
+
+#~ msgid "Cut Block"
+#~ msgstr "Taglia Blocco"
+
+#~ msgid "Delete Block"
+#~ msgstr "Cancella Blocco"
+
+#~ msgid "&New"
+#~ msgstr "&Nuovo"
+
+#~ msgid "&Open"
+#~ msgstr "&Apri"
+
+#~ msgid "&Save"
+#~ msgstr "&Salva"
+
+#~ msgid "Save &As"
+#~ msgstr "S&Alva come"
+
+#~ msgid "CTRL+W"
+#~ msgstr "CTRL+W"
+
+#~ msgid "&Quit"
+#~ msgstr "&Esci"
+
+#~ msgid "&Undo"
+#~ msgstr "Ann&Ulla"
+
+#~ msgid "&Redo"
+#~ msgstr "&Riesegui"
+
+#~ msgid "Copy As"
+#~ msgstr "Copia Come"
+
+#~ msgid "CTRL+ALT+S"
+#~ msgstr "CTRL+ALT+S"
+
+#~ msgid "CTRL+R"
+#~ msgstr "CTRL+R"
+
+#~ msgid "CTRL+G"
+#~ msgstr "CTRL+G"
+
+#~ msgid "F1"
+#~ msgstr "F1"
+
+#~ msgid "Sans"
+#~ msgstr "Sans"
+
+#~ msgid "00000000"
+#~ msgstr "00000000"
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid " "
+#~ msgstr " "
+
+#~ msgid "http://www.wxhexeditor.org"
+#~ msgstr "http://www.wxhexeditor.org"
+
+#~ msgid "*"
+#~ msgstr "*"
+
+#~ msgid "*.txt"
+#~ msgstr "*.txt"
+
+#~ msgid "MD"
+#~ msgstr "MD"
+
+#~ msgid "MD4"
+#~ msgstr "MD4"
+
+#~ msgid "MD5"
+#~ msgstr "MD5"
+
+#~ msgid "SHA"
+#~ msgstr "SHA"
+
+#~ msgid "SHA1"
+#~ msgstr "SHA1"
+
+#~ msgid "SHA224"
+#~ msgstr "SHA224"
+
+#~ msgid "SHA256"
+#~ msgstr "SHA256"
+
+#~ msgid "SHA384"
+#~ msgstr "SHA384"
+
+#~ msgid "SHA512"
+#~ msgstr "SHA512"
+
+#~ msgid "RipeMD"
+#~ msgstr "RipeMD"
+
+#~ msgid "RipeMD128"
+#~ msgstr "RipeMD128"
+
+#~ msgid "RipeMD160"
+#~ msgstr "RipeMD160"
+
+#~ msgid "RipeMD256"
+#~ msgstr "RipeMD256"
+
+#~ msgid "RipeMD320"
+#~ msgstr "RipeMD320"
+
+#~ msgid "HAVAL"
+#~ msgstr "HAVAL"
+
+#~ msgid "HAVAL128"
+#~ msgstr "HAVAL128"
+
+#~ msgid "HAVAL160"
+#~ msgstr "HAVAL160"
+
+#~ msgid "HAVAL192"
+#~ msgstr "HAVAL192"
+
+#~ msgid "HAVAL224"
+#~ msgstr "HAVAL224"
+
+#~ msgid "HAVAL256"
+#~ msgstr "HAVAL256"
+
+#~ msgid "TIGER"
+#~ msgstr "TIGER"
+
+#~ msgid "TIGER128"
+#~ msgstr "TIGER128"
+
+#~ msgid "TIGER160"
+#~ msgstr "TIGER160"
+
+#~ msgid "TIGER192"
+#~ msgstr "TIGER192"
+
+#~ msgid "ADLER32"
+#~ msgstr "ADLER32"
+
+#~ msgid "CRC32"
+#~ msgstr "CRC32"
+
+#~ msgid "CRC32B"
+#~ msgstr "CRC32B"
+
+#~ msgid "WHIRLPOOL"
+#~ msgstr "WHIRLPOOL"
+
+#~ msgid "GOST"
+#~ msgstr "GOST"
+
+#~ msgid "SNEFRU128"
+#~ msgstr "SNEFRU128"
+
+#~ msgid "SNEFRU256"
+#~ msgstr "SNEFRU256"
+
+#~ msgid "xx "
+#~ msgstr "xx "
+
+#~ msgid "xxxx "
+#~ msgstr "xxxx "
+
+#~ msgid "xx xx xx xx xx xx xx xx  "
+#~ msgstr "xx xx xx xx xx xx xx xx  "
+
+#~ msgid "xxxx xxxx xxxx xxxx  "
+#~ msgstr "xxxx xxxx xxxx xxxx  "
+
+#~ msgid "0x00"
+#~ msgstr "0x00"
+
+#~ msgid "0xFF"
+#~ msgstr "0xFF"

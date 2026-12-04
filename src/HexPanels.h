@@ -22,17 +22,17 @@
 *************************************************************************/
 
 
+#include <udis86.h>
 #include "HexEditor.h"
 #include "HexEditorGui.h"
 #include "HexEditorFrame.h"
 #include "HexEditorCtrl/HexEditorCtrl.h"
 #include "HexEditorCtrl/wxHexCtrl/wxHexCtrl.h"
-#include "../udis86/udis86.h"
 
 #ifdef WX_GCH
-#include <wx_pch.h>
+    #include <wx_pch.h>
 #else
-#include <wx/wx.h>
+    #include <wx/wx.h>
 #endif
 
 #ifndef HEXPANELS_H
