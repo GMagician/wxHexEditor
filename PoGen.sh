@@ -16,7 +16,8 @@ if [ -d "$LOCALE_SRC_PATH" ]; then
             [ -e "$po_file" ] || continue
 
             # Update .po file
-            msgmerge --update --backup=none "$po_file" "$POT_FILE" > /dev/null 2>&1
+            msgmerge --update --backup=none "$po_file" "$POT_FILE" 2>/dev/null
+            msgattrib --no-obsolete -o "$po_file" "$po_file"
 
             # Build .-mo file
             base=$(basename "$po_file" .po)
